@@ -87,3 +87,11 @@ De schermen zijn getest in Chromium op 720p, 1080p, 4K en telefoonformaat, en de
 Een herstart van de server beëindigt lopende spellen. `deploy/node_modules.tar.gz` bevat de productiepakketten uit `package-lock.json`, zodat installeren op een kleine server weinig geheugen kost.
 
 Alle tekeningen, geluiden en vragen zijn zelf gemaakt. Jingle Bells en Deck the Halls zijn rechtenvrij. `public/js/nosleep.min.js` is van Rich Tibbett (MIT-licentie).
+
+## Geen browser op de tv? Spiegel een iPhone of iPad
+
+1. Zet op de iPhone of iPad het beeld door met **Synchrone weergave** (bedieningspaneel) en kies de televisie.
+2. Open in Safari het adres met `/tv` en kantel het toestel. Tik op **Nieuw spel starten**; daarmee gaan ook het geluid en het wakker houden aan.
+3. Laat dit toestel zo liggen, aan de lader. De host en de spelers gebruiken een ander toestel.
+
+Meer beeld: kies in Safari *Deel > Zet op beginscherm* en open het spel vanaf het beginscherm, dan verdwijnen de balken.

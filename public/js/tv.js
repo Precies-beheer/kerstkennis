@@ -5,10 +5,21 @@
   var code = KK.param('code').toUpperCase(), saved = KK.store.get('tv') || {}, body = document.body, compat = KK.param('compat') === '1' || (KK.param('compat') !== '0' && KK.store.get('compat') === true);
   var LET = ['A', 'B', 'C', 'D'];
 
+  /* telefoon of tablet als tv-scherm (spiegelen met AirPlay of Chromecast) */
+  var ua = navigator.userAgent, touch = ('ontouchstart' in window || navigator.maxTouchPoints > 1) && /iPhone|iPad|iPod|Android|Macintosh/.test(ua) && !/TV|BRAVIA|AFT/.test(ua), wake = null;
+  if (touch) body.className += ' touch';
   function size() {
-    var w = window.innerWidth, h = window.innerHeight, k = Math.min(w / 1920, h / 1080), s = $('stage'); document.documentElement.style.fontSize = (k * 20) + 'px';
+    /* clientWidth en niet innerWidth: Safari telt anders inhoud mee die nog buiten beeld valt */
+    var d = document.documentElement, w = d.clientWidth || window.innerWidth, h = window.innerHeight * (w / (window.innerWidth || w)), k = Math.min(w / 1920, h / 1080), s = $('stage'); d.style.fontSize = (k * 20) + 'px';
     s.style.left = (w - 1920 * k) / 2 + 'px'; s.style.top = (h - 1080 * k) / 2 + 'px';
+    if (touch) { body.className = body.className.replace(/ ?klein/g, '') + (k < 0.5 ? ' klein' : ''); window.scrollTo(0, 0); }
   }
+  window.addEventListener('orientationchange', function () { setTimeout(size, 150); setTimeout(size, 700); });
+  function awake() {
+    if (!touch) return;
+    try { if (navigator.wakeLock && window.isSecureContext) { navigator.wakeLock.request('screen').then(function () {}, function () {}); return; } if (!wake && window.NoSleep) wake = new window.NoSleep(); if (wake) { var p = wake.enable(); if (p && p['catch']) p['catch'](function () {}); } } catch (e) { /* niet erg */ }
+  }
+  document.addEventListener('click', awake);
   window.addEventListener('resize', size); size();
   function setCompat(on) { compat = on; KK.store.set('compat', on); body.className = body.className.replace(/ ?compat/g, '') + (on ? ' compat' : ''); snow(); lastFoot = ''; foot(); }
   function snow() {
@@ -188,5 +199,5 @@
   s.on('state', function (x) { st = x; code = x.code; draw(); });
   s.on('react', function (x) { if (compat || !st) return; var f = $('fly'), d = document.createElement('div'); if (f.childNodes.length > 25) return; d.className = 'fl'; d.style.left = 6 + Math.random() * 82 + '%'; d.innerHTML = esc(x.e) + av(P(x.id).avatar); f.appendChild(d); setTimeout(function () { f.removeChild(d); }, 3300); });
   s.on('gone', function (r) { code = ''; saved = {}; KK.store.set('tv', null); try { history.replaceState(null, '', location.pathname); } catch (e) { /* oud */ } start(r.reason); });
-  document.addEventListener('visibilitychange', music);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden && wake) awake(); music(); });
 })();
