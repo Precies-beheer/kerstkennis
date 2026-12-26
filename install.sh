@@ -23,7 +23,8 @@ case "$(uname -m)" in
   *) stop "onbekend type processor: $(uname -m)";;
 esac
 if [ -f $DIR/app/.env ]; then P=$(sed -n 's/^PORT=//p' $DIR/app/.env); PORT=${P:-$PORT}; fi
-if ! systemctl is-active -q kerstkennis && ss -Htln "sport = :$PORT" | grep -q .; then stop "poort $PORT is al in gebruik door iets anders. Kies een andere: PORT=3091 bash install.sh"; fi
+BEZET=$(ss -Htln "sport = :$PORT" 2>/dev/null || true)
+if ! systemctl is-active -q kerstkennis && [ -n "$BEZET" ]; then stop "poort $PORT is al in gebruik door iets anders. Kies een andere: PORT=3091 bash install.sh"; fi
 
 mkdir -p $DIR; T=$(mktemp -d $DIR/tijdelijk.XXXX); trap 'rm -rf "$T"' EXIT
 if [ "$($DIR/node -v 2>/dev/null || true)" != "$NODE" ]; then
@@ -41,15 +42,16 @@ $DIR/node "$T/app/scripts/check-questions.js" > "$T/check.txt" 2>&1 || { tail -5
 
 echo "3/4 Dienst instellen..."
 id kerstkennis >/dev/null 2>&1 || useradd --system --no-create-home --shell /usr/sbin/nologin kerstkennis
-rm -rf $DIR/oud; if [ -d $DIR/app ]; then mv $DIR/app $DIR/oud; fi; mv "$T/app" $DIR/app; chown -R root:root $DIR/app; chmod -R a+rX $DIR/app; chmod 755 $DIR $DIR/node
+rm -rf $DIR/oud; if [ -d $DIR/app ]; then mv $DIR/app $DIR/oud; fi; mv "$T/app" $DIR/app; chown -R root:root $DIR/app $DIR/node; chmod -R a+rX $DIR/app; chmod 755 $DIR $DIR/node
 cp $DIR/app/deploy/kerstkennis.service /etc/systemd/system/kerstkennis.service
 systemctl daemon-reload; systemctl enable -q kerstkennis; systemctl restart kerstkennis
-if command -v ufw >/dev/null && ufw status | grep -q "Status: active" && ! ufw status | grep -qE "^$PORT/tcp +ALLOW"; then ufw allow "$PORT/tcp" comment KerstKennis; touch $DIR/ufw-toegevoegd; fi
+MUUR=$(ufw status 2>/dev/null || true)
+if [[ "$MUUR" == *"Status: active"* ]] && ! grep -qE "^$PORT(/tcp)? +ALLOW" <<<"$MUUR"; then ufw allow "$PORT/tcp" comment KerstKennis; touch $DIR/ufw-toegevoegd; fi
 
 echo "4/4 Controleren..."
 BP=$(sed -n 's/^BASE_PATH=//p' $DIR/app/.env); ok=
 for _ in $(seq 1 20); do if curl -fsS "http://127.0.0.1:$PORT$BP/health" 2>/dev/null; then ok=1; break; fi; sleep 1; done; echo
 if [ -z "$ok" ]; then journalctl -u kerstkennis -n 15 --no-pager; stop "het spel start niet. Stuur de regels hierboven door."; fi
-IP=$(curl -4fsS -m 5 https://ifconfig.me 2>/dev/null || hostname -I | awk '{print $1}')
+IP=$(hostname -I | awk '{print $1}')
 echo; free -m | sed -n '1,2p'; echo
 echo "KLAAR! Open op de televisie:  http://$IP:$PORT$BP/tv"
