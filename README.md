@@ -88,6 +88,10 @@ Een herstart van de server beëindigt lopende spellen. `deploy/node_modules.tar.
 
 Alle tekeningen, geluiden en vragen zijn zelf gemaakt. Jingle Bells en Deck the Halls zijn rechtenvrij. `public/js/nosleep.min.js` is van Rich Tibbett (MIT-licentie).
 
+## Spelen zonder tv
+
+Open `/host` op je telefoon, kies **Nieuw spel maken** en laat de rest de QR-code op jouw telefoon scannen, of deel de uitnodiging via WhatsApp. Vragen, straffen, stand, finale en prijzen staan dan op alle telefoons. Geluid klinkt op de telefoon van de host als je dat aanzet. Koppel je later alsnog een tv, dan schakelt het spel vanzelf om.
+
 ## Geen browser op de tv? Spiegel een iPhone of iPad
 
 1. Zet op de iPhone of iPad het beeld door met **Synchrone weergave** (bedieningspaneel) en kies de televisie.

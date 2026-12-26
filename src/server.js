@@ -72,7 +72,7 @@ function createApp(o = {}) {
     return `${proto === 'https' ? 'https' : 'http'}://${host}${BASE}`;
   };
   const find = (c) => (typeof c === 'string' ? games.get(c.trim().toUpperCase()) : null);
-  const NOGAME = 'Dit spel bestaat niet (meer). Controleer de code op de televisie.';
+  const NOGAME = 'Dit spel bestaat niet (meer). Controleer de spelcode.';
 
   function create() {
     if (games.size >= 200) return null;
@@ -107,6 +107,8 @@ function createApp(o = {}) {
       const f = mustFind(a.code); if (f.error) return f;
       s.data.tvOwner = sameToken(a.token, f.g.tvToken); f.g.attach(s, 'tv'); return { ok: true, code: f.g.code, urls: urls(f.g) };
     });
+    // uitnodiging voor spelers, voor de host die zonder tv speelt
+    on('urls', () => { const g = s.data.game; return g ? { ok: true, code: g.code, urls: urls(g) } : { error: 'Je bent niet verbonden met een spel.' }; });
     // QR voor de host, alleen voor het scherm dat het spel maakte of voor de host zelf
     on('pair', () => {
       const g = s.data.game; if (!g || !(s.data.tvOwner || s.data.isHost)) return { error: 'Dit kan alleen op het scherm waarop het spel is gemaakt.' };
@@ -152,7 +154,8 @@ function createApp(o = {}) {
     act('react', (g, p, a) => {
       if (!['🎉', '😂', '😱', '👏', '😭', '😈'].includes(a.e)) return 'Onbekende reactie.';
       if (!allow('r' + p.id, 4, 4000)) return null;
-      for (const x of g.sockets) if (x.data.role === 'tv') x.emit('react', { id: p.id, e: a.e }); return null;
+      const tv = g.tvOnline(); // zonder tv zien de telefoons elkaars reacties
+      for (const x of g.sockets) if (!tv || x.data.role === 'tv') x.emit('react', { id: p.id, e: a.e }); return null;
     });
     on('host', (a) => {
       const g = s.data.game; if (!g || !s.data.isHost) return { error: 'Alleen de host kan dit doen.' };

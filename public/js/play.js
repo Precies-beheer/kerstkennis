@@ -43,7 +43,7 @@
   // ---- schermen buiten het spel ----
   function begin() {
     var L = '<div class="logo" style="margin-top:4vh"><span>Kerst</span><b>Kennis</b><i>De Grote Familiequiz</i></div>';
-    if (hostPage) L += '<div class="card"><h3>Spel organiseren</h3><p>Staat het tv-scherm al aan? Scan daar de <b>host-QR-code</b> met de camera van je telefoon.</p><p class="small">Anders maak je hier een nieuw spel en open je daarna op de tv het tv-scherm met de spelcode.</p><button class="btn red big" data-a="maak">Nieuw spel maken</button></div>';
+    if (hostPage) L += '<div class="card"><h3>Spel organiseren</h3><p><b>Zonder tv:</b> maak hier een nieuw spel. Iedereen speelt op zijn eigen telefoon.</p><p class="small"><b>Met tv:</b> open het tv-scherm op de televisie en scan daar de host-QR-code.</p><button class="btn red big" data-a="maak">Nieuw spel maken</button></div>';
     return L + '<div class="card"><label for="cd">Meedoen? Vul de spelcode in</label><input class="code" id="cd" maxlength="4" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" placeholder="CODE" value="' + esc(ui.code || '') + '"><button class="btn gold big" data-a="code">Verder</button></div>';
   }
   function naam() {
@@ -63,7 +63,7 @@
   function lobby() {
     var m = me(), h = '';
     if (st.host) h += hostLobby();
-    else h += '<div class="center">' + (m ? '<div style="width:46%;margin:0 auto 10px" class="pop">' + window.avatarSvg(m.avatar) + '</div><div class="title">Hoi ' + esc(m.name) + '!</div><p>Je doet mee. Kijk op de televisie.<br>De host start het spel zodra iedereen er is.</p>' : '') + '</div>';
+    else h += '<div class="center">' + (m ? '<div style="width:46%;margin:0 auto 10px" class="pop">' + window.avatarSvg(m.avatar) + '</div><div class="title">Hoi ' + esc(m.name) + '!</div><p>Je doet mee.' + (st.tv ? ' Kijk op de televisie.' : '') + '<br>De host start het spel zodra iedereen er is.</p>' : '') + '</div>';
     if (!st.host) h += '<div class="card"><h3>Al binnen: ' + st.players.length + '</h3>' + st.players.map(function (p) { return '<div class="row' + (p.id === st.me ? ' me' : '') + '"><div class="av">' + window.avatarSvg(p.avatar) + '</div><div class="n">' + esc(p.name) + '</div></div>'; }).join('') + '</div>' + react() + '<button class="btn ghost" style="margin-top:14px" data-a="weg">' + (ui.sure === 'weg' ? 'Tik nog een keer om te stoppen' : 'Spel verlaten') + '</button>';
     return h;
   }
@@ -76,15 +76,21 @@
       return '<div class="row' + (p.online ? '' : ' off') + '"><div class="av">' + window.avatarSvg(p.avatar) + '</div><div class="n">' + esc(p.name) + (p.online ? '' : ' <span class="small">(even weg)</span>') + '</div>' + (p.bot || p.id === st.me ? '' : '<button data-a="relink" data-v="' + p.id + '">' + (KK.has(g.relink, p.id) ? 'Mag opnieuw ✓' : 'Ander toestel') + '</button>') + '<button data-a="kick" data-v="' + p.id + '">' + (ui.sure === 'kick' + p.id ? 'Zeker?' : '✕') + '</button></div>';
     }).join('');
   }
+  /* zonder tv nodigt de host de spelers uit vanaf de telefoon */
+  function invite() {
+    var u = ui.inv && ui.inv.code === st.code ? ui.inv.urls : null;
+    if (!u) { if (!ui.invBusy) { ui.invBusy = true; KK.socket.emit('urls', {}, function (r) { ui.invBusy = false; if (r.ok) { ui.inv = r; draw(); } }); } return ''; }
+    return '<div class="qrbox" style="margin-top:8px">' + u.playQr + '</div><p style="margin:0 0 10px">Laat iedereen deze code scannen,<br>of ga naar <b>' + esc(u.short) + '</b></p><a class="btn green" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent('Doe mee met KerstKennis! ' + u.play) + '">Uitnodiging delen via WhatsApp</a><button class="btn ghost" data-a="snd">' + (snd ? '🔔 Geluid op deze telefoon staat aan' : '🔕 Zet geluid op deze telefoon aan') + '</button><div class="small">Je speelt zonder tv. Toch een tv? Open daar /tv en vul de spelcode in.</div>';
+  }
   function hostLobby() {
     var s = st.host.settings, bots = st.players.filter(function (p) { return p.bot; }).length;
-    var h = '<div class="card" style="text-align:center"><div class="small">Spelcode</div><div style="font-size:44px;font-weight:900;letter-spacing:8px;color:#ffd25e;line-height:1.1">' + st.code + '</div><div class="small">Tv-scherm: ' + esc(location.host + KK.base) + '/tv</div></div>';
+    var h = '<div class="card" style="text-align:center"><div class="small">Spelcode</div><div style="font-size:44px;font-weight:900;letter-spacing:8px;color:#ffd25e;line-height:1.1">' + st.code + '</div>' + (st.tv ? '<div class="small">✓ Tv-scherm verbonden</div>' : invite()) + '</div>';
     h += '<button class="btn green big" data-a="start"' + (st.players.length < 2 ? ' disabled' : '') + '>▶ Start het spel (' + st.players.length + ')</button>';
     if (!st.me) h += '<button class="btn gold" data-a="ookmee">Zelf ook meespelen</button>';
-    h += '<div class="card"><h3>Spelers</h3>' + (people() || '<p>Nog niemand. Laat iedereen de QR-code op de tv scannen.</p>') + '<div class="pair" style="margin-top:10px"><button class="btn ghost" data-a="bot">🤖 Bot erbij</button>' + (bots ? '<button class="btn ghost" data-a="nobots">Alle bots weg</button>' : '<button class="btn ghost" data-a="bot5">🤖 Vijf bots</button>') + '</div></div>';
+    h += '<div class="card"><h3>Spelers</h3>' + (people() || '<p>Nog niemand. Laat iedereen de QR-code ' + (st.tv ? 'op de tv' : 'hierboven') + ' scannen.</p>') + '<div class="pair" style="margin-top:10px"><button class="btn ghost" data-a="bot">🤖 Bot erbij</button>' + (bots ? '<button class="btn ghost" data-a="nobots">Alle bots weg</button>' : '<button class="btn ghost" data-a="bot5">🤖 Vijf bots</button>') + '</div></div>';
     h += '<div class="card"><h3>Instellingen</h3>' + S('Lengte (ongeveer ' + st.host.estimate + ' minuten)', seg('length', [['kort', 'Kort<br>10'], ['normaal', 'Normaal<br>20'], ['lang', 'Lang<br>35'], ['marathon', 'Marathon<br>50']], s.length)) + S('Tijd per vraag', seg('time', [[15, '15 s'], [20, '20 s'], [25, '25 s'], [30, '30 s']], s.time)) + S('Moeilijkheid', seg('difficulty', [['makkelijk', 'Makkelijk'], ['gemengd', 'Gemengd'], ['moeilijk', 'Moeilijk']], s.difficulty)) + S('Straffen', seg('penalties', JA, s.penalties)) + (s.penalties ? S('Hoe vaak straffen', seg('penFreq', [['weinig', 'Af en toe'], ['normaal', 'Normaal'], ['veel', 'Heel vaak']], s.penFreq)) : '') + (ui.more ? '' : '<button class="btn ghost" data-a="more">Meer instellingen</button>');
     if (ui.more) {
-      h += S('Geluid op tv', seg('sound', JA, s.sound)) + S('Kerstmuziek op tv', seg('music', JA, s.music)) + S('Doorgaan naar de volgende vraag', seg('auto', [[true, 'Automatisch'], [false, 'Zelf tikken']], s.auto)) + S('Speciale rondes', seg('specials', JA, s.specials)) + S('Kerstboomfinale', seg('finale', JA, s.finale)) + S('Sneltest (alles versneld, om te proberen)', seg('fast', JA, s.fast));
+      h += (st.tv ? S('Geluid op tv', seg('sound', JA, s.sound)) : '') + S('Kerstmuziek', seg('music', JA, s.music)) + S('Doorgaan naar de volgende vraag', seg('auto', [[true, 'Automatisch'], [false, 'Zelf tikken']], s.auto)) + S('Speciale rondes', seg('specials', JA, s.specials)) + S('Kerstboomfinale', seg('finale', JA, s.finale)) + S('Sneltest (alles versneld, om te proberen)', seg('fast', JA, s.fast));
       h += S('Categorieën (groen doet mee)', '<div class="seg">' + st.host.categories.map(function (c, i) { return '<button class="cat' + (KK.has(s.excluded, c) ? '' : ' on') + '" data-a="cat" data-v="' + i + '">' + esc(c) + '</button>'; }).join('') + '</div>');
     }
     return h + '</div>' + pairBox();
@@ -114,11 +120,15 @@
       return '<button data-a="target" data-v="' + x.id + '"' + (full ? ' disabled' : '') + '>' + window.avatarSvg(x.avatar) + esc(x.name) + '<small>' + (safe ? 'komt even bij' : full ? 'heeft genoeg' : x.rank === 1 && st.qNo > 1 ? '👑 koploper' : '&nbsp;') + '</small></button>';
     }).join('') + '</div><button class="btn ghost" style="margin-top:10px" data-a="terug">Andere kaart</button>'; return h;
   }
+  function pname(id) { return esc((KK.find(st.players, id) || {}).name || '?'); }
+  function news() {
+    if (st.tv) return ''; return '<div class="card" style="margin-top:14px"><h3>De straffen zijn verdeeld</h3>' + st.d.news.map(function (n) { return '<div class="row' + (n.to === st.me || n.from === st.me ? ' me' : '') + '"><div style="font-size:26px;margin-right:10px">' + (n.kind === 'schild' ? '🛡️' : n.kind === 'karma' ? '🔁' : n.fx.map(function (x) { return KK.pw(x).icon; }).join('')) + '</div><div class="n">' + esc(n.text) + '</div></div>'; }).join('') + '</div>';
+  }
   function penaltyReveal() {
     var f = st.d.fx || [], sh = st.d.shield, mine = st.me ? st.d.news.filter(function (n) { return n.to === st.me && (n.kind === 'raak' || n.kind === 'dubbel') || n.from === st.me && n.kind === 'karma'; }) : [];
-    if (f.length) return '<div class="center pop"><div class="emo">' + f.map(function (x) { return KK.pw(x).icon; }).join(' ') + '</div><div class="title">' + (f.length > 1 ? 'Au! Twee straffen voor jou!' : 'Oei! Jij krijgt ' + KK.pw(f[0]).name.toLowerCase() + '!') + '</div>' + mine.map(function (n) { return '<p>' + esc(n.text) + '</p>'; }).join('') + '<p class="small">' + f.map(function (x) { return KK.pw(x).desc; }).join('. ') + '.</p></div>';
-    if (sh === 'schild' || sh === 'karma') return wait(KK.pw(sh).icon, KK.pw(sh).name + ' beschermt je!', 'Lekker rustig antwoorden.');
-    return wait('😅', 'Jij ontsnapt deze keer!', 'Kijk op de tv wie de klos is.');
+    if (f.length) return '<div class="center pop"><div class="emo">' + f.map(function (x) { return KK.pw(x).icon; }).join(' ') + '</div><div class="title">' + (f.length > 1 ? 'Au! Twee straffen voor jou!' : 'Oei! Jij krijgt ' + KK.pw(f[0]).name.toLowerCase() + '!') + '</div>' + mine.map(function (n) { return '<p>' + esc(n.text) + '</p>'; }).join('') + '<p class="small">' + f.map(function (x) { return KK.pw(x).desc; }).join('. ') + '.</p></div>' + news();
+    if (sh === 'schild' || sh === 'karma') return wait(KK.pw(sh).icon, KK.pw(sh).name + ' beschermt je!', 'Lekker rustig antwoorden.') + news();
+    return (st.me ? wait('😅', 'Jij ontsnapt deze keer!', st.tv ? 'Kijk op de tv wie de klos is.' : '') : '') + news();
   }
   function wager() {
     var d = st.d; if (!st.me) return wait('🎲', 'Alles of niets', waitTxt());
@@ -151,23 +161,33 @@
       var t = r.ok ? (d.type === 'schatten' ? 'Het dichtst bij!' : ['Goed zo!', 'Helemaal goed!', 'Knap hoor!', 'Hatsikidee!'][st.no % 4]) : r.txt === null ? 'Geen antwoord' : r.part ? r.part + ' van de 4 goed' : d.type === 'schatten' && r.pts > 0 ? 'Aardig in de buurt!' : ['Helaas!', 'Net niet!', 'Volgende keer beter!', 'Jammer joh!'][st.no % 4];
       h += '<div class="res pop ' + (r.ok || r.pts > 0 ? 'ok' : 'no') + '"><div class="big"><b>' + (r.ok ? '🎉 ' : '') + t + '</b></div>' + (st.fin ? (r.ok ? '<div class="pts">' + (d.fastest === st.me ? '+3' : '+2') + ' 🎄</div>' + (d.fastest === st.me ? 'Snelste goede antwoord!' : 'Verdiepingen omhoog') : '') : '<div class="pts">' + (r.pts > 0 ? '+' : r.pts < 0 ? '-' : '') + num(Math.abs(r.pts)) + '</div>' + (m && m.streak > 1 ? '🔥 ' + m.streak + ' op rij goed' : '')) + (d.type === 'schatten' && r.txt !== null ? '<div>Jouw gok: ' + esc(KK.show(+r.txt, d)) + '</div>' : '') + '</div>';
     }
-    return h + '<div class="fact"><div class="small">Het juiste antwoord' + (d.type === 'volgorde' ? ' (van boven naar beneden)' : '') + '</div>' + a + '</div><div class="fact">💡 ' + esc(d.fact) + '</div>' + next() + react();
+    return h + '<div class="fact"><div class="small">Het juiste antwoord' + (d.type === 'volgorde' ? ' (van boven naar beneden)' : '') + '</div>' + a + '</div>' + who() + '<div class="fact">💡 ' + esc(d.fact) + '</div>' + next() + react();
+  }
+  function who() {
+    if (st.tv) return ''; var d = st.d, l = st.players.filter(function (p) { return d.res[p.id]; }), h = '';
+    if (d.quip) h += '<div style="color:#ffe08a;font-weight:800">' + esc(d.quip) + '</div>';
+    if (d.type === 'schatten') { l = l.filter(function (p) { return d.res[p.id].txt !== null; }).sort(function (a, b) { return Math.abs(d.res[a.id].txt - d.answer) - Math.abs(d.res[b.id].txt - d.answer); }); h += l.slice(0, 5).map(function (p, i) { return '<div>' + (i + 1) + '. ' + esc(p.name) + ': <b>' + esc(KK.show(+d.res[p.id].txt, d)) + '</b></div>'; }).join(''); }
+    else { l = l.filter(function (p) { return d.res[p.id].ok; }).sort(function (a, b) { return d.res[a.id].ms - d.res[b.id].ms; }); if (l.length) h += '<div><b>Goed (' + l.length + '):</b> ' + l.map(function (p) { return (p.id === d.fastest ? '⚡' : '') + esc(p.name); }).join(', ') + '</div>'; }
+    return h ? '<div class="fact">' + h + '</div>' : '';
   }
   function next() { return st.host && st.waiting ? '<button class="btn gold big" data-a="next">Volgende ▶</button>' : ''; }
   function board() { var r = st.players.slice().sort(function (a, b) { return a.rank - b.rank; }); return '<div class="title">Tussenstand</div>' + next() + r.map(function (p) { return '<div class="row' + (p.id === st.me ? ' me' : '') + '"><div class="p">' + p.rank + '</div><div class="av">' + window.avatarSvg(p.avatar) + '</div><div class="n">' + esc(p.name) + '</div>' + num(p.score) + '</div>'; }).join('') + react(); }
   function levels(l) { var h = '<div class="lvl">', i; for (i = 1; i <= st.fin.top; i++) h += '<i class="' + (i <= l ? 'on' : '') + (i === st.fin.top ? ' top' : '') + '"></i>'; return h + '</div>'; }
-  function tree() { var m = me(), mv = m && st.d.moves[m.id]; if (!m) return wait('🎄', 'Wie klimt het hoogst?') + next(); return '<div class="center"><div style="width:38%;margin:0 auto" class="pop">' + window.avatarSvg(m.avatar) + '</div><div class="title">' + (st.fin.winner === m.id ? 'JE HEBT DE KERSTSTER! 🌟' : 'Verdieping ' + m.level + ' van ' + st.fin.top) + '</div>' + levels(m.level) + '<p>' + (st.fin.winner && st.fin.winner !== m.id ? esc((KK.find(st.players, st.fin.winner) || {}).name || '') + ' is als eerste boven!' : mv && mv.to > mv.from ? mv.to - mv.from + ' verdiepingen omhoog!' : 'Je blijft even zitten waar je zit.') + '</p></div>' + next() + react(); }
+  function climbers() {
+    if (st.tv) return ''; return '<div class="card" style="margin-top:12px"><h3>🎄 Wie zit waar in de boom?</h3>' + st.players.slice().sort(function (a, b) { return (b.id === st.fin.winner) - (a.id === st.fin.winner) || b.level - a.level || a.rank - b.rank; }).map(function (p) { return '<div class="row' + (p.id === st.me ? ' me' : '') + '"><div class="av">' + window.avatarSvg(p.avatar) + '</div><div class="n">' + esc(p.name) + '<div class="lift"><i style="width:' + p.level / st.fin.top * 100 + '%"></i></div></div><div class="p" style="width:auto;margin:0 0 0 10px">' + (p.id === st.fin.winner ? '🌟' : p.level + '/' + st.fin.top) + '</div></div>'; }).join('') + '</div>';
+  }
+  function tree() { var m = me(), mv = m && st.d.moves[m.id]; if (!m) return wait('🎄', st.fin.winner ? pname(st.fin.winner) + ' heeft de kerstster!' : 'Wie klimt het hoogst?') + next() + climbers(); return '<div class="center"><div style="width:38%;margin:0 auto" class="pop">' + window.avatarSvg(m.avatar) + '</div><div class="title">' + (st.fin.winner === m.id ? 'JE HEBT DE KERSTSTER! 🌟' : 'Verdieping ' + m.level + ' van ' + st.fin.top) + '</div>' + levels(m.level) + '<p>' + (st.fin.winner && st.fin.winner !== m.id ? esc((KK.find(st.players, st.fin.winner) || {}).name || '') + ' is als eerste boven!' : mv && mv.to > mv.from ? mv.to - mv.from + ' verdiepingen omhoog!' : 'Je blijft even zitten waar je zit.') + '</p></div>' + next() + climbers() + react(); }
   function podium() {
     var i = -1, f = st.d.final, a, m = me(); f.forEach(function (x, k) { if (x.id === st.me) i = k; }); a = st.d.awards.filter(function (x) { return x.id === st.me; })[0];
     var h = st.host ? '<button class="btn gold big" data-a="again">🔁 Nog een spel met deze spelers</button>' : '';
     if (m && i >= 0) h += '<div class="center"><div style="width:42%;margin:0 auto 8px" class="pop">' + window.avatarSvg(m.avatar) + '</div><div class="title">' + (i === 0 ? '👑 Jij hebt gewonnen!' : 'Je bent ' + (i + 1) + 'e geworden!') + '</div><p>' + num(m.score) + ' punten</p>' + (a ? '<div class="card"><div class="emo">' + a.icon + '</div><div class="big"><b>' + esc(a.title) + '</b></div>' + esc(a.why) + '</div>' : '') + '</div>';
     else h += wait('🏆', 'Het spel is afgelopen');
-    return h + '<div class="card"><h3>Einduitslag</h3>' + f.map(function (x, k) { var p = KK.find(st.players, x.id); return p ? '<div class="row' + (x.id === st.me ? ' me' : '') + '"><div class="p">' + (k + 1) + '</div><div class="av">' + window.avatarSvg(p.avatar) + '</div><div class="n">' + esc(p.name) + '</div>' + num(x.score) + '</div>' : ''; }).join('') + '</div>' + react();
+    return h + '<div class="card"><h3>Einduitslag</h3>' + f.map(function (x, k) { var p = KK.find(st.players, x.id); return p ? '<div class="row' + (x.id === st.me ? ' me' : '') + '"><div class="p">' + (k + 1) + '</div><div class="av">' + window.avatarSvg(p.avatar) + '</div><div class="n">' + esc(p.name) + '</div>' + num(x.score) + '</div>' : ''; }).join('') + '</div>' + (st.tv ? '' : '<div class="card"><h3>De prijzen</h3>' + st.d.awards.map(function (x) { return '<div class="row' + (x.id === st.me ? ' me' : '') + '"><div style="font-size:28px;margin-right:10px">' + x.icon + '</div><div class="n">' + pname(x.id) + ': ' + esc(x.title) + '<div class="small" style="font-weight:400">' + esc(x.why) + '</div></div></div>'; }).join('') + '</div>') + react();
   }
   var DRAW = { lobby: lobby, vote: vote, category: category, penalty: penalty, penaltyReveal: penaltyReveal, wager: wager, question: question, reveal: reveal, scoreboard: board, tree: tree, podium: podium,
     intro: function () { return wait('🎬', 'Daar gaan we!', 'Goed = 1.000 punten. Snel zijn geeft een klein beetje extra. Om de paar vragen mag je elkaar dwarszitten!'); },
     memory: function () { return bar() + '<div class="center"><div class="title">Onthoud deze reeks!</div><div class="seq">' + st.d.seq.map(function (x) { return '<span>' + x + '</span>'; }).join('') + '</div></div>'; },
-    finaleIntro: function () { var m = me(); return '<div class="center"><div class="emo">🎄</div><div class="title">De grote finale!</div><p>Klim naar de kerstster. Goed is twee verdiepingen omhoog, de snelste krijgt er een extra.</p>' + (m ? '<div class="title">Jij start op verdieping ' + m.level + '</div>' + levels(m.level) : '') + '</div>'; } };
+    finaleIntro: function () { var m = me(); return '<div class="center"><div class="emo">🎄</div><div class="title">De grote finale!</div><p>Klim naar de kerstster. Goed is twee verdiepingen omhoog, de snelste krijgt er een extra.</p>' + (m ? '<div class="title">Jij start op verdieping ' + m.level + '</div>' + levels(m.level) : '') + '</div>' + climbers(); } };
 
   function topbar() {
     if (view !== 'spel' || !st) { if (lastTop) { $('top').innerHTML = lastTop = ''; } return; }
@@ -180,17 +200,25 @@
     var h = '<div><button class="btn gold big" data-a="panel">← Terug naar het spel</button>';
     if (run) h += '<div class="pair">' + (st.paused ? '<button class="btn green big" data-a="h" data-v="resume">▶ Hervat</button>' : '<button class="btn big" data-a="h" data-v="pause">⏸ Pauze</button>') + '<button class="btn big" data-a="h" data-v="next">Volgende ▶</button></div><div class="pair"><button class="btn ghost" data-a="h" data-v="skip">Vraag overslaan</button>' + (st.fin ? '' : '<button class="btn ghost" data-a="h" data-v="board">Toon tussenstand</button>') + '</div><div class="pair">' + (st.fin ? '' : '<button class="btn ghost" data-a="h" data-v="finale">' + (st.host.goFinale ? 'Finale komt eraan ✓' : 'Nu naar de finale') + '</button>') + '<button class="btn red" data-a="end">' + (ui.sure === 'end' ? 'Zeker weten? Tik nog eens' : 'Spel beëindigen') + '</button></div>';
     else h += '<button class="btn green big" data-a="again">Nieuw spel met deze spelers</button>';
-    h += '<div class="card">' + S('Straffen', seg('penalties', JA, s.penalties)) + S('Hoe vaak straffen', seg('penFreq', [['weinig', 'Af en toe'], ['normaal', 'Normaal'], ['veel', 'Heel vaak']], s.penFreq)) + S('Tijd per vraag', seg('time', [[15, '15 s'], [20, '20 s'], [25, '25 s'], [30, '30 s']], s.time)) + S('Geluid op tv', seg('sound', JA, s.sound)) + S('Doorgaan', seg('auto', [[true, 'Automatisch'], [false, 'Zelf tikken']], s.auto)) + '</div><div class="card"><h3>Stand en spelers</h3>' + st.players.slice().sort(function (a, b) { return a.rank - b.rank; }).map(function (p) { return p.rank + '. ' + esc(p.name) + ': ' + num(p.score); }).join('<br>') + '<div style="height:12px"></div>' + people() + '</div>' + pairBox() + '</div>';
+    h += '<div class="card">' + S('Straffen', seg('penalties', JA, s.penalties)) + S('Hoe vaak straffen', seg('penFreq', [['weinig', 'Af en toe'], ['normaal', 'Normaal'], ['veel', 'Heel vaak']], s.penFreq)) + S('Tijd per vraag', seg('time', [[15, '15 s'], [20, '20 s'], [25, '25 s'], [30, '30 s']], s.time)) + (st.tv ? S('Geluid op tv', seg('sound', JA, s.sound)) : '') + S('Doorgaan', seg('auto', [[true, 'Automatisch'], [false, 'Zelf tikken']], s.auto)) + '</div><div class="card"><h3>Stand en spelers</h3>' + st.players.slice().sort(function (a, b) { return a.rank - b.rank; }).map(function (p) { return p.rank + '. ' + esc(p.name) + ': ' + num(p.score); }).join('<br>') + '<div style="height:12px"></div>' + people() + '</div>' + pairBox() + '</div>';
     if (h !== lastPanel) { var y = e.scrollTop; lastPanel = h; e.innerHTML = h; e.className = 'open'; e.scrollTop = y; }
   }
   function over() { var o = $('over'), on = view === 'spel' && st && st.paused; if (on && !o.className) { o.className = 'open'; o.innerHTML = '<div class="emo">☕</div><div class="title">Pauze</div><p>' + 'We gaan zo weer verder.</p>' + (st.host ? '<button class="btn green big" data-a="h" data-v="resume">▶ Hervat het spel</button><button class="btn ghost" data-a="panel">Host-menu</button>' : ''); } else if (!on && o.className) o.className = o.innerHTML = ''; }
 
+  /* zonder tv klinkt het spel op de telefoon van de host */
+  function stage() {
+    var p = st.phase; if (st.tv || !st.host) return;
+    sound({ intro: 'start', category: 'category', vote: 'category', wager: 'category', memory: 'category', question: 'question', penalty: 'penalty', scoreboard: 'board', finaleIntro: 'finale', tree: st.fin && st.fin.winner ? 'winner' : 'climb', podium: 'winner' }[p] || '');
+  }
+  function music() { SFX.music(!!(snd && st && st.host && !st.tv && st.music && view === 'spel' && (st.phase === 'lobby' || st.phase === 'podium') && !document.hidden)); }
+  document.addEventListener('visibilitychange', function () { music(); });
   function draw(force) {
     if (view === 'begin') { topbar(); return set(begin(), force); }
     if (view === 'naam') { topbar(); return set(naam(), force); }
     if (view !== 'spel' || !st) return;
-    var fresh = st.no !== lastNo; topbar(); panel(); over();
+    var fresh = st.no !== lastNo; topbar(); panel(); over(); music();
     if (fresh) {
+      stage(); secs = -1;
       lastNo = st.no; Straf.stop(); ui.card = null; ui.two = []; ui.val = ''; ui.ord = []; delete ui.sent; ui.sure = null; $('app').scrollTop = 0;
       if (st.phase === 'penaltyReveal' && st.d.fx && st.d.fx.length) { sound('penalty'); buzz([80, 60, 160]); }
       if (st.phase === 'reveal' && st.me && st.d.res[st.me]) { sound(st.d.res[st.me].ok ? 'good' : 'bad'); buzz(st.d.res[st.me].ok ? 60 : [30, 40, 30]); }
@@ -203,9 +231,11 @@
     } else set((DRAW[st.phase] || function () { return ''; })(), force);
     ticker();
   }
+  var secs = -1;
   function ticker() {
     var tb = $('tb'); if (!tb || !st || !st.endsAt) return; var l = KK.left(st), tot = st.endsAt - st.startedAt; if (ui.tot && ui.totNo === st.no) tot = ui.tot; else { ui.tot = tot; ui.totNo = st.no; }
-    tb.firstChild.style.width = Math.min(100, l / tot * 100) + '%'; tb.className = 'tbar' + (l < 5000 ? ' hot' : ''); var s = $('sec'); if (s) s.textContent = Math.ceil(l / 1000) + ' s';
+    tb.firstChild.style.width = Math.min(100, l / tot * 100) + '%'; tb.className = 'tbar' + (l < 5000 ? ' hot' : ''); var s = $('sec'), n = Math.ceil(l / 1000); if (s) s.textContent = n + ' s';
+    if (n !== secs) { if (!st.tv && st.host && st.phase === 'question' && !st.paused && secs > 0 && n > 0 && n <= 5) sound('last'); secs = n; }
   }
   setInterval(ticker, 200);
 
@@ -229,7 +259,7 @@
     kick: function (v) { sure('kick' + v, function () { host('kick', { id: v }); }); }, relink: function (v) { host('relink', { id: v }); toast('Deze speler kan nu drie minuten lang met dezelfde naam op een ander toestel meedoen.'); },
     pair: function () { send('pair', {}, function (r) { if (r.ok) { ui.pair = r; draw(); } }); },
     panel: function () { ui.panel = !ui.panel; ui.pair = null; panel(); }, h: function (v) { host(v); if (v !== 'pause') { ui.panel = false; panel(); } }, next: function () { host('next'); }, end: function () { sure('end', function () { host('end'); ui.panel = false; }); }, again: function () { host('again'); ui.panel = false; },
-    snd: function () { snd = !snd; KK.store.set('geluid', snd); noSleep(); if (snd) SFX.unlock(function () { SFX.play('join'); }); buzz(40); topbar(); },
+    snd: function () { snd = !snd; KK.store.set('geluid', snd); noSleep(); if (snd) SFX.unlock(function () { SFX.play('join'); music(); }); else music(); buzz(40); topbar(); if (st && st.phase === 'lobby') draw(); },
     vote: function (v) { send('vote', { i: +v }); }, wager: function (v) { send('wager', { pct: +v }); }, react: function (v) { send('react', { e: v }); },
     card: function (v) { if (v === 'schild' || v === 'karma') pen(v); else { ui.card = v; ui.two = []; draw(); } }, lief: function () { pen(null); }, terug: function () { ui.card = null; ui.two = []; draw(); },
     two: function (v) { var i = ui.two.indexOf(v); if (i >= 0) ui.two.splice(i, 1); else ui.two.push(v); draw(); }, target: function (v) { pen(ui.card, ui.two, v); },
@@ -237,12 +267,16 @@
     key: function (v) { if (ui.sent !== undefined) return; if (v === 'OK') { if (!ui.val) return toast('Typ eerst een getal.'); return answer(+ui.val); } if (v === '⌫') ui.val = ui.val.slice(0, -1); else if (ui.val.length < 12) ui.val = (ui.val === '0' ? '' : ui.val) + v; patchQuestion(); },
     ord: function (v) { if (ui.sent !== undefined) return; v = +v; var i = ui.ord.indexOf(v); if (i >= 0) ui.ord = ui.ord.slice(0, i); else ui.ord.push(v); if (ui.ord.length === 3) for (i = 0; i < 4; i++) if (ui.ord.indexOf(i) < 0) { ui.ord.push(i); break; } patchQuestion(); }, ordok: function () { if (ui.ord.length === 4) answer(ui.ord.slice()); }
   };
-  document.addEventListener('click', function (e) { var b = e.target; while (b && b !== document && !(b.getAttribute && b.getAttribute('data-a'))) b = b.parentNode; if (!b || b === document || b.disabled) return; if (snd) SFX.unlock(); var f = ACT[b.getAttribute('data-a')]; if (f) f(b.getAttribute('data-v'), b); });
+  document.addEventListener('click', function (e) { var b = e.target; while (b && b !== document && !(b.getAttribute && b.getAttribute('data-a'))) b = b.parentNode; if (!b || b === document || b.disabled) return; if (snd && !SFX.on) SFX.unlock(music); var f = ACT[b.getAttribute('data-a')]; if (f) f(b.getAttribute('data-v'), b); });
   document.addEventListener('keydown', function (e) { if (e.keyCode === 13 && e.target.id === 'cd') ACT.code(); else if (e.keyCode === 13 && e.target.id === 'nm') e.target.blur(); });
   document.addEventListener('gesturestart', function (e) { e.preventDefault(); });
 
   var s = KK.connect({ onconnect: onconnect });
   s.on('state', function (x) { st = x; if (!st.host) ui.panel = false; if (view === 'spel') draw(); });
+  s.on('react', function (x) {
+    if (!st || st.tv || view !== 'spel' || st.phase === 'question' || st.phase === 'penalty') return; var f = $('fly'), d = document.createElement('div'), p = KK.find(st.players, x.id); if (f.childNodes.length > 14) return;
+    d.className = 'fl'; d.style.left = 6 + Math.random() * 72 + '%'; d.innerHTML = esc(x.e) + '<small>' + esc(p ? p.name : '') + '</small>'; f.appendChild(d); setTimeout(function () { f.removeChild(d); }, 2700);
+  });
   s.on('kicked', function (r) { toast(r.reason); if (sess.host) { sess.player = null; save(); resume(); } else { sess = {}; save(); st = null; try { history.replaceState(null, '', KK.base + '/play'); } catch (e) { /* oud */ } urlCode = ''; Straf.stop(); $('over').className = ''; screen('begin'); } });
   s.on('gone', function (r) { toast(r.reason); sess = {}; save(); st = null; urlCode = ''; Straf.stop(); $('over').className = ''; screen('begin'); });
 })();

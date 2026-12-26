@@ -79,3 +79,5 @@ input.code{letter-spacing:10px;text-transform:uppercase;font-size:34px}input:foc
 .title,.pw b,.fact{overflow-wrap:break-word;word-wrap:break-word;-webkit-hyphens:auto;hyphens:auto}.pw>div:last-child{min-width:0}
 @media (max-width:340px){.title{font-size:24px}.pw b{font-size:18px}}
 @media (max-height:620px){.ans.low{min-height:54px!important}.q{font-size:19px;margin-bottom:8px}.ans{min-height:54px}.answers{min-height:250px}.ans .txt{font-size:19px}.keypad button{height:48px}.disp{min-height:52px;font-size:28px;padding:6px}.emo{font-size:52px}}
+#fly{position:fixed;top:0;left:0;right:0;bottom:0;pointer-events:none;overflow:hidden;z-index:20}.fl{position:absolute;bottom:70px;font-size:46px;text-align:center;line-height:1;animation:floatup 2.6s linear both}.fl small{display:block;font-size:14px;font-weight:800;margin-top:4px;text-shadow:0 1px 4px #000}@keyframes floatup{0%{transform:translateY(0);opacity:0}10%{opacity:1}70%{opacity:1}100%{transform:translateY(-55vh);opacity:0}}
+.lift{height:9px;border-radius:5px;background:rgba(255,255,255,.18);margin-top:4px;overflow:hidden}.lift i{display:block;height:100%;background:#2fbf62;border-radius:5px}

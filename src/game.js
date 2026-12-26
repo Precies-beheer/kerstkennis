@@ -74,6 +74,7 @@ class Game {
       this.addPlayer(pick(names), pick(avs), true);
     }
   }
+  tvOnline() { for (const s of this.sockets) if (s.data.role === 'tv') return true; return false; }
   hostOnline() { for (const s of this.sockets) if (s.data.isHost) return true; return false; }
 
   // ---- verloop ----
@@ -457,7 +458,7 @@ class Game {
     const v = {
       code: this.code, phase: this.phase, no: this.phaseNo, now: Date.now(), startedAt: this.startedAt, endsAt: this.endsAt, paused: this.paused, pausedAt: this.paused ? this.pausedAt : 0, waiting: !!this.waiting,
       qNo: this.qNo, qTotal: this.qTotal, kind: r.kind || null, fin: this.fin ? { no: this.fin.no, max: FINALE_MAX, top: TOP, winner: this.fin.winner } : null,
-      sound: this.settings.sound, music: this.settings.music, compactFast: this.settings.fast, hostOnline: this.hostOnline(), hasHost: this.hostTokens.size > 0,
+      sound: this.settings.sound, music: this.settings.music, compactFast: this.settings.fast, hostOnline: this.hostOnline(), hasHost: this.hostTokens.size > 0, tv: this.tvOnline(),
       players: this.list().map((p) => ({ id: p.id, name: p.name, avatar: p.avatar, bot: p.bot, online: this.isOnline(p), score: p.score, level: p.level, streak: p.streak, rank: rank[p.id], done: !!(this.done && this.done.has(p.id)) })),
       me: me ? me.id : null, d: this.data(role, me)
     };
