@@ -35,8 +35,15 @@ if [ "$($DIR/node -v 2>/dev/null || true)" != "$NODE" ]; then
 fi
 echo "2/4 Spel ophalen..."
 mkdir "$T/app"
-curl -fsSL --retry 3 -o "$T/app.tgz" "https://codeload.github.com/$REPO/tar.gz/refs/heads/main" || stop "het spel ophalen mislukt. Staat de repository op openbaar?"
-tar -xzf "$T/app.tgz" -C "$T/app" --strip-components=1; tar -xzf "$T/app/deploy/node_modules.tar.gz" -C "$T/app"
+HIER=$(cd "$(dirname "${BASH_SOURCE[0]:-/}")" && pwd)
+if [ -f "$HIER/deploy/node_modules.tar.gz" ] && [ "$HIER" != $DIR/app ]; then
+  # script staat in een gedownloade kopie van het spel: gebruik die
+  tar -C "$HIER" --exclude=.git --exclude=node_modules --exclude=shots --exclude=.env -cf - . | tar -xf - -C "$T/app"
+else
+  curl -fsSL --retry 3 -o "$T/app.tgz" "https://codeload.github.com/$REPO/tar.gz/refs/heads/main" || stop "het spel ophalen mislukt. Staat de repository op openbaar?"
+  tar -xzf "$T/app.tgz" -C "$T/app" --strip-components=1
+fi
+tar -xzf "$T/app/deploy/node_modules.tar.gz" -C "$T/app"
 if [ -f $DIR/app/.env ]; then cp $DIR/app/.env "$T/app/.env"; else sed "s/^PORT=.*/PORT=$PORT/" "$T/app/.env.example" > "$T/app/.env"; fi
 $DIR/node "$T/app/scripts/check-questions.js" > "$T/check.txt" 2>&1 || { tail -5 "$T/check.txt"; stop "er zit een fout in de vragen. Het oude spel blijft gewoon draaien."; }
 
