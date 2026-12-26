@@ -1,0 +1,226 @@
+[
+  {
+    "id": "minecraft-roblox-en-fortnite-001",
+    "categorie": "Minecraft, Roblox en Fortnite",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Waaruit is de wereld in Minecraft opgebouwd?",
+    "antwoorden": [
+      "Blokken",
+      "Bollen",
+      "Kaarten",
+      "Legpuzzels"
+    ],
+    "juist": "Blokken",
+    "weetje": "Een standaardblok in Minecraft is één bij één bij één meter."
+  },
+  {
+    "id": "minecraft-roblox-en-fortnite-002",
+    "categorie": "Minecraft, Roblox en Fortnite",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk groen monster in Minecraft ontploft?",
+    "antwoorden": [
+      "De creeper",
+      "De zombie",
+      "De enderman",
+      "De slime"
+    ],
+    "juist": "De creeper",
+    "weetje": "De creeper ontstond door een mislukt model van een varken."
+  },
+  {
+    "id": "minecraft-roblox-en-fortnite-003",
+    "categorie": "Minecraft, Roblox en Fortnite",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat blijft er in Fortnite Battle Royale over aan het eind?",
+    "antwoorden": [
+      "Eén winnaar of team",
+      "Alle spelers",
+      "Twee kampen",
+      "Niemand"
+    ],
+    "juist": "Eén winnaar of team",
+    "weetje": "Een potje begint vaak met honderd spelers."
+  },
+  {
+    "id": "minecraft-roblox-en-fortnite-004",
+    "categorie": "Minecraft, Roblox en Fortnite",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat ontstaat in Minecraft als water een stilstaand lavabronblok raakt?",
+    "antwoorden": [
+      "Obsidiaan",
+      "Diamant",
+      "Zandsteen",
+      "IJzer"
+    ],
+    "juist": "Obsidiaan",
+    "weetje": "Van obsidiaan bouw je een poort naar de Nether."
+  },
+  {
+    "id": "minecraft-roblox-en-fortnite-005",
+    "categorie": "Minecraft, Roblox en Fortnite",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoe heet het geld in Roblox?",
+    "antwoorden": [
+      "Robux",
+      "V-Bucks",
+      "Minecoins",
+      "Gems"
+    ],
+    "juist": "Robux",
+    "weetje": "V-Bucks horen bij Fortnite."
+  },
+  {
+    "id": "minecraft-roblox-en-fortnite-006",
+    "categorie": "Minecraft, Roblox en Fortnite",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoe heet het geld in Fortnite?",
+    "antwoorden": [
+      "V-Bucks",
+      "Robux",
+      "Rupees",
+      "Simoleons"
+    ],
+    "juist": "V-Bucks",
+    "weetje": "Simoleons gebruik je in De Sims."
+  },
+  {
+    "id": "minecraft-roblox-en-fortnite-007",
+    "categorie": "Minecraft, Roblox en Fortnite",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Waarmee spring je in Fortnite naar het eiland?",
+    "antwoorden": [
+      "De Battle Bus",
+      "Een raket",
+      "Een onderzeeër",
+      "Een trein"
+    ],
+    "juist": "De Battle Bus",
+    "weetje": "De bus hangt aan een blauwe luchtballon."
+  },
+  {
+    "id": "minecraft-roblox-en-fortnite-008",
+    "categorie": "Minecraft, Roblox en Fortnite",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welke eindbaas woont in The End in Minecraft?",
+    "antwoorden": [
+      "De Ender Dragon",
+      "De Wither",
+      "De Warden",
+      "Herobrine"
+    ],
+    "juist": "De Ender Dragon",
+    "weetje": "Als je hem verslaat, krijg je een drakenei."
+  },
+  {
+    "id": "minecraft-roblox-en-fortnite-009",
+    "categorie": "Minecraft, Roblox en Fortnite",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat krimpt er steeds tijdens een potje Fortnite?",
+    "antwoorden": [
+      "De veilige zone",
+      "Je personage",
+      "Je rugzak",
+      "De Battle Bus"
+    ],
+    "juist": "De veilige zone",
+    "weetje": "De storm dwingt spelers naar elkaar toe."
+  },
+  {
+    "id": "minecraft-roblox-en-fortnite-010",
+    "categorie": "Minecraft, Roblox en Fortnite",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk dier kun je in Minecraft temmen met botten?",
+    "antwoorden": [
+      "Een wolf",
+      "Een kat",
+      "Een paard",
+      "Een vos"
+    ],
+    "juist": "Een wolf",
+    "weetje": "Een getemde wolf krijgt een halsband."
+  },
+  {
+    "id": "minecraft-roblox-en-fortnite-011",
+    "categorie": "Minecraft, Roblox en Fortnite",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Van welk materiaal maak je sterker gereedschap dan diamant in Minecraft?",
+    "antwoorden": [
+      "Netheriet",
+      "Goud",
+      "IJzer",
+      "Smaragd"
+    ],
+    "juist": "Netheriet",
+    "weetje": "Netheriet drijft zelfs op lava."
+  },
+  {
+    "id": "minecraft-roblox-en-fortnite-012",
+    "categorie": "Minecraft, Roblox en Fortnite",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "In welk land werd Minecraft ontwikkeld?",
+    "antwoorden": [
+      "Zweden",
+      "Verenigde Staten",
+      "Japan",
+      "Nederland"
+    ],
+    "juist": "Zweden",
+    "weetje": "De maker Markus Persson heeft als bijnaam Notch."
+  },
+  {
+    "id": "minecraft-roblox-en-fortnite-013",
+    "categorie": "Minecraft, Roblox en Fortnite",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat kun je in Roblox zelf maken?",
+    "antwoorden": [
+      "Spellen",
+      "Schoenen die je thuisgestuurd krijgt",
+      "Echte robots",
+      "Televisieseries"
+    ],
+    "juist": "Spellen",
+    "weetje": "Bijna alle spellen op Roblox zijn door gebruikers gemaakt."
+  },
+  {
+    "id": "minecraft-roblox-en-fortnite-014",
+    "categorie": "Minecraft, Roblox en Fortnite",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk bedrijf maakt Fortnite?",
+    "antwoorden": [
+      "Epic Games",
+      "Mojang",
+      "Nintendo",
+      "Valve"
+    ],
+    "juist": "Epic Games",
+    "weetje": "Epic maakt ook de Unreal Engine, waarmee veel games worden gebouwd."
+  }
+]

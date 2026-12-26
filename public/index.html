@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KerstKennis – De Grote Familiequiz</title>
+<link rel="icon" href="%BASE%/icon.svg"><link rel="stylesheet" href="%BASE%/css/play.css?%V%"></head>
+<body class="home"><div class="wrap">
+<div class="logo"><span>Kerst</span><b>Kennis</b><i>De Grote Familiequiz</i></div>
+<form id="f" class="card"><label for="code">Meedoen met een spel</label><input id="code" class="code" maxlength="4" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" placeholder="CODE"><button class="btn gold big">Meedoen</button></form>
+<a class="btn red big" href="%BASE%/tv">📺 Dit is het tv-scherm</a>
+<a class="btn big" href="%BASE%/host">🎅 Ik organiseer een spel</a>
+<p class="small">Open het tv-scherm op de televisie of op een laptop met HDMI-kabel. Daar verschijnen de QR-codes. Werkt iets niet? Kijk op de <a href="%BASE%/diagnose">testpagina</a>.</p>
+</div>
+<script>document.getElementById('f').onsubmit=function(){var c=document.getElementById('code').value.replace(/[^a-z]/gi,'').toUpperCase();if(c.length===4)location.href='%BASE%/play?code='+c;else document.getElementById('code').focus();return false;};</script>
+</body></html>

@@ -1,0 +1,258 @@
+[
+  {
+    "id": "merken-en-bekende-producten-001",
+    "categorie": "Merken en bekende producten",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk Zweeds bedrijf verkoopt meubels die je zelf in elkaar zet?",
+    "antwoorden": [
+      "IKEA",
+      "Leen Bakker",
+      "Jysk",
+      "Volvo"
+    ],
+    "juist": "IKEA",
+    "weetje": "De eerste letters staan voor Ingvar Kamprad, Elmtaryd en Agunnaryd."
+  },
+  {
+    "id": "merken-en-bekende-producten-002",
+    "categorie": "Merken en bekende producten",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk automerk heeft vier ringen als logo?",
+    "antwoorden": [
+      "Audi",
+      "BMW",
+      "Opel",
+      "Toyota"
+    ],
+    "juist": "Audi",
+    "weetje": "De ringen staan voor vier merken die samengingen."
+  },
+  {
+    "id": "merken-en-bekende-producten-003",
+    "categorie": "Merken en bekende producten",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk fruit staat in het logo van de maker van de iPhone?",
+    "antwoorden": [
+      "Een appel",
+      "Een peer",
+      "Een kers",
+      "Een citroen"
+    ],
+    "juist": "Een appel",
+    "weetje": "Er is een hapje uit de appel genomen."
+  },
+  {
+    "id": "merken-en-bekende-producten-004",
+    "categorie": "Merken en bekende producten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Uit welk land komt LEGO?",
+    "antwoorden": [
+      "Denemarken",
+      "Duitsland",
+      "Zweden",
+      "Nederland"
+    ],
+    "juist": "Denemarken",
+    "weetje": "De naam komt van 'leg godt', ofwel: speel goed."
+  },
+  {
+    "id": "merken-en-bekende-producten-005",
+    "categorie": "Merken en bekende producten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welk Nederlands bedrijf begon in 1891 met gloeilampen in Eindhoven?",
+    "antwoorden": [
+      "Philips",
+      "Unilever",
+      "Daf",
+      "Akzo"
+    ],
+    "juist": "Philips",
+    "weetje": "De voetbalclub PSV staat voor Philips Sport Vereniging."
+  },
+  {
+    "id": "merken-en-bekende-producten-006",
+    "categorie": "Merken en bekende producten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welk dier staat in het logo van Lacoste?",
+    "antwoorden": [
+      "Een krokodil",
+      "Een paard",
+      "Een poema",
+      "Een haai"
+    ],
+    "juist": "Een krokodil",
+    "weetje": "René Lacoste was een tennisser met de bijnaam De Krokodil."
+  },
+  {
+    "id": "merken-en-bekende-producten-007",
+    "categorie": "Merken en bekende producten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke supermarkt had een hamster als bekende actiemascotte?",
+    "antwoorden": [
+      "Albert Heijn",
+      "Jumbo",
+      "Aldi",
+      "Plus"
+    ],
+    "juist": "Albert Heijn",
+    "weetje": "Hamsteren betekent veel inslaan, en dat doen hamsters ook."
+  },
+  {
+    "id": "merken-en-bekende-producten-008",
+    "categorie": "Merken en bekende producten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk sportmerk heeft de 'swoosh' als logo?",
+    "antwoorden": [
+      "Nike",
+      "Adidas",
+      "Puma",
+      "Reebok"
+    ],
+    "juist": "Nike",
+    "weetje": "Nike is de Griekse godin van de overwinning."
+  },
+  {
+    "id": "merken-en-bekende-producten-009",
+    "categorie": "Merken en bekende producten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Uit welk land komt het automerk Ferrari?",
+    "antwoorden": [
+      "Italië",
+      "Spanje",
+      "Frankrijk",
+      "Duitsland"
+    ],
+    "juist": "Italië",
+    "weetje": "Op het logo staat een steigerend paard."
+  },
+  {
+    "id": "merken-en-bekende-producten-010",
+    "categorie": "Merken en bekende producten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welke winkel is beroemd om de rookworst en Jip en Janneke-spullen?",
+    "antwoorden": [
+      "HEMA",
+      "V&D",
+      "Blokker",
+      "Zeeman"
+    ],
+    "juist": "HEMA",
+    "weetje": "HEMA opende in 1926 de eerste winkel."
+  },
+  {
+    "id": "merken-en-bekende-producten-011",
+    "categorie": "Merken en bekende producten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welk chocolademerk heeft een berg in het logo en driehoekige stukken?",
+    "antwoorden": [
+      "Toblerone",
+      "Milka",
+      "Côte d'Or",
+      "Lindt"
+    ],
+    "juist": "Toblerone",
+    "weetje": "Jarenlang zat er een beer verstopt in de berg op de verpakking."
+  },
+  {
+    "id": "merken-en-bekende-producten-012",
+    "categorie": "Merken en bekende producten",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoe heette Google in het allereerste begin?",
+    "antwoorden": [
+      "BackRub",
+      "Yahoo",
+      "Searchy",
+      "WebBook"
+    ],
+    "juist": "BackRub",
+    "weetje": "In 1997 kreeg de zoekmachine de naam Google."
+  },
+  {
+    "id": "merken-en-bekende-producten-013",
+    "categorie": "Merken en bekende producten",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Waar staat de naam HEMA oorspronkelijk voor?",
+    "antwoorden": [
+      "Eenheidsprijzen Maatschappij Amsterdam",
+      "Handel en Markt",
+      "Het Magazijn",
+      "Huis en Mode Amsterdam"
+    ],
+    "juist": "Eenheidsprijzen Maatschappij Amsterdam",
+    "weetje": "Voluit: Hollandsche Eenheidsprijzen Maatschappij Amsterdam. Alles kostte er vaste bedragen."
+  },
+  {
+    "id": "merken-en-bekende-producten-014",
+    "categorie": "Merken en bekende producten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welk Nederlands chocolademerk heeft expres ongelijke stukken?",
+    "antwoorden": [
+      "Tony's Chocolonely",
+      "Verkade",
+      "Droste",
+      "De Ruijter"
+    ],
+    "juist": "Tony's Chocolonely",
+    "weetje": "De ongelijke stukken staan voor de oneerlijke verdeling in de chocoladewereld."
+  },
+  {
+    "id": "merken-en-bekende-producten-015",
+    "categorie": "Merken en bekende producten",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke kleur heeft het bekende logo van Coca-Cola vooral?",
+    "antwoorden": [
+      "Rood met wit",
+      "Blauw met geel",
+      "Groen met wit",
+      "Zwart met goud"
+    ],
+    "juist": "Rood met wit",
+    "weetje": "Coca-Cola werd in 1886 bedacht door een apotheker."
+  },
+  {
+    "id": "merken-en-bekende-producten-016",
+    "categorie": "Merken en bekende producten",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk bedrijf heeft een gele M als logo?",
+    "antwoorden": [
+      "McDonald's",
+      "Burger King",
+      "KFC",
+      "Subway"
+    ],
+    "juist": "McDonald's",
+    "weetje": "De gele bogen waren eerst een onderdeel van het gebouw zelf."
+  }
+]

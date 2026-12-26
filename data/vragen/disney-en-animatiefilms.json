@@ -1,0 +1,242 @@
+[
+  {
+    "id": "disney-en-animatiefilms-001",
+    "categorie": "Disney en animatiefilms",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoe heet de sneeuwpop uit Frozen?",
+    "antwoorden": [
+      "Olaf",
+      "Sven",
+      "Kristoff",
+      "Hans"
+    ],
+    "juist": "Olaf",
+    "weetje": "Sven is het rendier."
+  },
+  {
+    "id": "disney-en-animatiefilms-002",
+    "categorie": "Disney en animatiefilms",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk dier is Nemo?",
+    "antwoorden": [
+      "Een clownvis",
+      "Een goudvis",
+      "Een haai",
+      "Een zeepaardje"
+    ],
+    "juist": "Een clownvis",
+    "weetje": "Clownvissen leven beschermd tussen de tentakels van zeeanemonen."
+  },
+  {
+    "id": "disney-en-animatiefilms-003",
+    "categorie": "Disney en animatiefilms",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wie verliest op het bal haar glazen muiltje?",
+    "antwoorden": [
+      "Assepoester",
+      "Sneeuwwitje",
+      "Doornroosje",
+      "Belle"
+    ],
+    "juist": "Assepoester",
+    "weetje": "Disney maakte er in 1950 een tekenfilm van."
+  },
+  {
+    "id": "disney-en-animatiefilms-004",
+    "categorie": "Disney en animatiefilms",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoe heet de vader van Simba in De Leeuwenkoning?",
+    "antwoorden": [
+      "Mufasa",
+      "Scar",
+      "Zazu",
+      "Rafiki"
+    ],
+    "juist": "Mufasa",
+    "weetje": "Scar is de gemene oom."
+  },
+  {
+    "id": "disney-en-animatiefilms-005",
+    "categorie": "Disney en animatiefilms",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welke cowboy is de hoofdpersoon in Toy Story?",
+    "antwoorden": [
+      "Woody",
+      "Buzz",
+      "Rex",
+      "Andy"
+    ],
+    "juist": "Woody",
+    "weetje": "Toy Story uit 1995 was de eerste volledig computergemaakte bioscoopfilm."
+  },
+  {
+    "id": "disney-en-animatiefilms-006",
+    "categorie": "Disney en animatiefilms",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Hoeveel dwergen helpen Sneeuwwitje?",
+    "antwoorden": [
+      "7",
+      "6",
+      "8",
+      "5"
+    ],
+    "juist": "7",
+    "weetje": "De film uit 1937 was de eerste lange tekenfilm van Disney."
+  },
+  {
+    "id": "disney-en-animatiefilms-007",
+    "categorie": "Disney en animatiefilms",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "In welke film spelen emoties als Plezier en Verdriet de hoofdrol?",
+    "antwoorden": [
+      "Binnenstebuiten",
+      "Coco",
+      "Soul",
+      "Up"
+    ],
+    "juist": "Binnenstebuiten",
+    "weetje": "In het Engels heet de film Inside Out."
+  },
+  {
+    "id": "disney-en-animatiefilms-008",
+    "categorie": "Disney en animatiefilms",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke kleur heeft de jurk van Belle op het bal?",
+    "antwoorden": [
+      "Goudgeel",
+      "Blauw",
+      "Roze",
+      "Groen"
+    ],
+    "juist": "Goudgeel",
+    "weetje": "Belle en het Beest kwam uit in 1991."
+  },
+  {
+    "id": "disney-en-animatiefilms-009",
+    "categorie": "Disney en animatiefilms",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoe heet het eilandmeisje dat de oceaan oversteekt?",
+    "antwoorden": [
+      "Vaiana",
+      "Mulan",
+      "Raya",
+      "Merida"
+    ],
+    "juist": "Vaiana",
+    "weetje": "In Amerika heet ze Moana."
+  },
+  {
+    "id": "disney-en-animatiefilms-010",
+    "categorie": "Disney en animatiefilms",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat is Shrek?",
+    "antwoorden": [
+      "Een oger",
+      "Een draak",
+      "Een trol",
+      "Een reus"
+    ],
+    "juist": "Een oger",
+    "weetje": "Zijn beste vriend is een pratende ezel."
+  },
+  {
+    "id": "disney-en-animatiefilms-011",
+    "categorie": "Disney en animatiefilms",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Wie vervult de drie wensen in Aladdin?",
+    "antwoorden": [
+      "De Geest",
+      "Jafar",
+      "Abu",
+      "Iago"
+    ],
+    "juist": "De Geest",
+    "weetje": "Robin Williams sprak in het Engels de stem van de Geest in."
+  },
+  {
+    "id": "disney-en-animatiefilms-012",
+    "categorie": "Disney en animatiefilms",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat groeit er als Pinokkio liegt?",
+    "antwoorden": [
+      "Zijn neus",
+      "Zijn oren",
+      "Zijn voeten",
+      "Zijn haar"
+    ],
+    "juist": "Zijn neus",
+    "weetje": "Pinokkio is bedacht door de Italiaan Carlo Collodi."
+  },
+  {
+    "id": "disney-en-animatiefilms-013",
+    "categorie": "Disney en animatiefilms",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke rat wil in Parijs kok worden?",
+    "antwoorden": [
+      "Remy",
+      "Stuart",
+      "Gus",
+      "Bernard"
+    ],
+    "juist": "Remy",
+    "weetje": "De film Ratatouille kwam uit in 2007."
+  },
+  {
+    "id": "disney-en-animatiefilms-014",
+    "categorie": "Disney en animatiefilms",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welk rijmend toverwoord uit een Disneyfilm wordt gezongen door Mary Poppins?",
+    "antwoorden": [
+      "Supercalifragilisticexpialidocious",
+      "Bibbidi-bobbidi-boo",
+      "Hakuna matata",
+      "Abracadabra"
+    ],
+    "juist": "Supercalifragilisticexpialidocious",
+    "weetje": "Bibbidi-bobbidi-boo hoort bij Assepoester."
+  },
+  {
+    "id": "disney-en-animatiefilms-015",
+    "categorie": "Disney en animatiefilms",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welke familie heeft magische krachten in de film Encanto?",
+    "antwoorden": [
+      "Madrigal",
+      "Rivera",
+      "Parr",
+      "Robinson"
+    ],
+    "juist": "Madrigal",
+    "weetje": "De film speelt zich af in Colombia."
+  }
+]

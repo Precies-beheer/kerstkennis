@@ -1,0 +1,258 @@
+[
+  {
+    "id": "de-jaren-60-en-70-001",
+    "categorie": "De jaren 60 en 70",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Op welke manier luisterde je in de jaren 60 thuis vooral naar een album?",
+    "antwoorden": [
+      "Op een langspeelplaat",
+      "Op een cd",
+      "Op een minidisc",
+      "Op een mp3-speler"
+    ],
+    "juist": "Op een langspeelplaat",
+    "weetje": "Een lp draait met 33 en een derde toeren per minuut."
+  },
+  {
+    "id": "de-jaren-60-en-70-002",
+    "categorie": "De jaren 60 en 70",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke vorm hadden de broekspijpen in de jaren 70 vaak?",
+    "antwoorden": [
+      "Wijd uitlopend",
+      "Strak om de enkel",
+      "Boven de knie",
+      "Met knopen aan de zijkant"
+    ],
+    "juist": "Wijd uitlopend",
+    "weetje": "Ze stonden bekend als olifantspijpen."
+  },
+  {
+    "id": "de-jaren-60-en-70-003",
+    "categorie": "De jaren 60 en 70",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wat gebeurde er op autoloze zondagen in 1973?",
+    "antwoorden": [
+      "Je mocht niet autorijden",
+      "De winkels waren open",
+      "De benzine was gratis",
+      "Auto's reden links"
+    ],
+    "juist": "Je mocht niet autorijden",
+    "weetje": "De oorzaak was de oliecrisis."
+  },
+  {
+    "id": "de-jaren-60-en-70-004",
+    "categorie": "De jaren 60 en 70",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "In welk jaar landden mensen voor het eerst op de maan?",
+    "antwoorden": [
+      "1969",
+      "1961",
+      "1972",
+      "1965"
+    ],
+    "juist": "1969",
+    "weetje": "De missie heette Apollo 11."
+  },
+  {
+    "id": "de-jaren-60-en-70-005",
+    "categorie": "De jaren 60 en 70",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welk beroemd muziekfestival vond in 1969 plaats in Amerika?",
+    "antwoorden": [
+      "Woodstock",
+      "Live Aid",
+      "Pinkpop",
+      "Glastonbury"
+    ],
+    "juist": "Woodstock",
+    "weetje": "Er kwamen naar schatting 400.000 bezoekers."
+  },
+  {
+    "id": "de-jaren-60-en-70-006",
+    "categorie": "De jaren 60 en 70",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welk feest met Beatrix vond plaats op 10 maart 1966?",
+    "antwoorden": [
+      "Haar huwelijk met Claus",
+      "Haar inhuldiging",
+      "De doop van Willem-Alexander",
+      "Haar twaalfenhalfjarig huwelijk"
+    ],
+    "juist": "Haar huwelijk met Claus",
+    "weetje": "Bij de rijtoer in Amsterdam gooiden provo's rookbommen."
+  },
+  {
+    "id": "de-jaren-60-en-70-007",
+    "categorie": "De jaren 60 en 70",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke wereldberoemde band ging in 1970 uit elkaar?",
+    "antwoorden": [
+      "The Beatles",
+      "The Rolling Stones",
+      "Queen",
+      "ABBA"
+    ],
+    "juist": "The Beatles",
+    "weetje": "Let It Be verscheen in datzelfde jaar."
+  },
+  {
+    "id": "de-jaren-60-en-70-008",
+    "categorie": "De jaren 60 en 70",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welk Nederlands popfestival begon in 1970 in Geleen?",
+    "antwoorden": [
+      "Pinkpop",
+      "Lowlands",
+      "Parkpop",
+      "Dynamo Open Air"
+    ],
+    "juist": "Pinkpop",
+    "weetje": "Pinkpop verhuisde later naar Landgraaf."
+  },
+  {
+    "id": "de-jaren-60-en-70-009",
+    "categorie": "De jaren 60 en 70",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Wat was in de jaren 70 een populaire danszaal met glitterbol?",
+    "antwoorden": [
+      "De discotheek",
+      "De karaokebar",
+      "De escaperoom",
+      "De loungeclub"
+    ],
+    "juist": "De discotheek",
+    "weetje": "Saturday Night Fever uit 1977 maakte disco nog populairder."
+  },
+  {
+    "id": "de-jaren-60-en-70-010",
+    "categorie": "De jaren 60 en 70",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoe was het televisiebeeld in Nederland begin jaren 60?",
+    "antwoorden": [
+      "Zwart-wit",
+      "In kleur",
+      "Blauwgroen",
+      "In 3D"
+    ],
+    "juist": "Zwart-wit",
+    "weetje": "Kleurentelevisie begon in Nederland officieel in 1967."
+  },
+  {
+    "id": "de-jaren-60-en-70-011",
+    "categorie": "De jaren 60 en 70",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wie was de Nederlandse koningin in de jaren 60 en 70?",
+    "antwoorden": [
+      "Juliana",
+      "Beatrix",
+      "Wilhelmina",
+      "Máxima"
+    ],
+    "juist": "Juliana",
+    "weetje": "Juliana was koningin van 1948 tot 1980."
+  },
+  {
+    "id": "de-jaren-60-en-70-012",
+    "categorie": "De jaren 60 en 70",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welk speeltje met twee harde balletjes aan een touwtje was een rage rond 1971?",
+    "antwoorden": [
+      "Klik-klak",
+      "Jojo",
+      "Diabolo",
+      "Hoelahoep"
+    ],
+    "juist": "Klik-klak",
+    "weetje": "Je liet de balletjes boven en onder je hand tegen elkaar slaan."
+  },
+  {
+    "id": "de-jaren-60-en-70-013",
+    "categorie": "De jaren 60 en 70",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welk land won de WK-finale van 1974 tegen Nederland?",
+    "antwoorden": [
+      "West-Duitsland",
+      "Brazilië",
+      "Argentinië",
+      "Italië"
+    ],
+    "juist": "West-Duitsland",
+    "weetje": "Het werd 2-1 in München."
+  },
+  {
+    "id": "de-jaren-60-en-70-014",
+    "categorie": "De jaren 60 en 70",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke man was president van Amerika toen hij in 1963 werd vermoord?",
+    "antwoorden": [
+      "John F. Kennedy",
+      "Richard Nixon",
+      "Ronald Reagan",
+      "Jimmy Carter"
+    ],
+    "juist": "John F. Kennedy",
+    "weetje": "Hij werd neergeschoten in Dallas."
+  },
+  {
+    "id": "de-jaren-60-en-70-015",
+    "categorie": "De jaren 60 en 70",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Hoe heette de korte rok die in de jaren 60 populair werd?",
+    "antwoorden": [
+      "De minirok",
+      "De tutu",
+      "De kilt",
+      "De petticoat"
+    ],
+    "juist": "De minirok",
+    "weetje": "De Britse ontwerpster Mary Quant maakte hem beroemd."
+  },
+  {
+    "id": "de-jaren-60-en-70-016",
+    "categorie": "De jaren 60 en 70",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke groep met vier Zweden brak door in de jaren 70?",
+    "antwoorden": [
+      "ABBA",
+      "Boney M.",
+      "Bee Gees",
+      "Roxette"
+    ],
+    "juist": "ABBA",
+    "weetje": "De naam bestaat uit de eerste letters van hun voornamen."
+  }
+]

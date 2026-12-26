@@ -1,0 +1,290 @@
+[
+  {
+    "id": "geschiedenis-001",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk beroemd schip zonk na een botsing met een ijsberg?",
+    "antwoorden": [
+      "Titanic",
+      "Batavia",
+      "Mayflower",
+      "Lusitania"
+    ],
+    "juist": "Titanic",
+    "weetje": "De Titanic zonk tijdens zijn allereerste reis."
+  },
+  {
+    "id": "geschiedenis-002",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wie was de eerste mens op de maan?",
+    "antwoorden": [
+      "Neil Armstrong",
+      "Buzz Aldrin",
+      "Joeri Gagarin",
+      "John Glenn"
+    ],
+    "juist": "Neil Armstrong",
+    "weetje": "Buzz Aldrin stapte ongeveer twintig minuten later uit."
+  },
+  {
+    "id": "geschiedenis-003",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wie bouwden de beroemde piramides bij Gizeh?",
+    "antwoorden": [
+      "De Egyptenaren",
+      "De Romeinen",
+      "De Grieken",
+      "De Vikingen"
+    ],
+    "juist": "De Egyptenaren",
+    "weetje": "De grote piramide is ongeveer 4.500 jaar oud."
+  },
+  {
+    "id": "geschiedenis-004",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk land schonk het Vrijheidsbeeld aan de Verenigde Staten?",
+    "antwoorden": [
+      "Frankrijk",
+      "Engeland",
+      "Spanje",
+      "Nederland"
+    ],
+    "juist": "Frankrijk",
+    "weetje": "Het stalen geraamte werd ontworpen door Gustave Eiffel."
+  },
+  {
+    "id": "geschiedenis-005",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "In welk jaar werd Nederland bevrijd van de Duitse bezetting?",
+    "antwoorden": [
+      "1945",
+      "1944",
+      "1946",
+      "1943"
+    ],
+    "juist": "1945",
+    "weetje": "Het zuiden werd al deels in 1944 bevrijd."
+  },
+  {
+    "id": "geschiedenis-006",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "In welk jaar viel de Berlijnse Muur?",
+    "antwoorden": [
+      "1989",
+      "1985",
+      "1991",
+      "1979"
+    ],
+    "juist": "1989",
+    "weetje": "De muur stond er ruim 28 jaar."
+  },
+  {
+    "id": "geschiedenis-007",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke schrijfster hield haar dagboek bij in het Achterhuis?",
+    "antwoorden": [
+      "Anne Frank",
+      "Annie M.G. Schmidt",
+      "Hella Haasse",
+      "Etty Hillesum"
+    ],
+    "juist": "Anne Frank",
+    "weetje": "Ze noemde haar dagboek 'Kitty'."
+  },
+  {
+    "id": "geschiedenis-008",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Waar begonnen de Olympische Spelen van de oudheid?",
+    "antwoorden": [
+      "Griekenland",
+      "Italië",
+      "Egypte",
+      "Turkije"
+    ],
+    "juist": "Griekenland",
+    "weetje": "Ze werden gehouden in Olympia, ter ere van de god Zeus."
+  },
+  {
+    "id": "geschiedenis-009",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoe heetten de vechters in Romeinse arena's?",
+    "antwoorden": [
+      "Gladiatoren",
+      "Samoerai",
+      "Musketiers",
+      "Farao's"
+    ],
+    "juist": "Gladiatoren",
+    "weetje": "In het Colosseum pasten naar schatting 50.000 toeschouwers of meer."
+  },
+  {
+    "id": "geschiedenis-010",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welke Nederlandse koningin vluchtte in 1940 naar Londen?",
+    "antwoorden": [
+      "Wilhelmina",
+      "Juliana",
+      "Beatrix",
+      "Emma"
+    ],
+    "juist": "Wilhelmina",
+    "weetje": "Via Radio Oranje sprak ze het volk toe."
+  },
+  {
+    "id": "geschiedenis-011",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke schilder maakte De Nachtwacht?",
+    "antwoorden": [
+      "Rembrandt van Rijn",
+      "Johannes Vermeer",
+      "Vincent van Gogh",
+      "Frans Hals"
+    ],
+    "juist": "Rembrandt van Rijn",
+    "weetje": "Het schilderij stelt eigenlijk geen nacht voor. Het werd donker door oude vernis."
+  },
+  {
+    "id": "geschiedenis-012",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Wie was de eerste vrouwelijke premier van het Verenigd Koninkrijk?",
+    "antwoorden": [
+      "Margaret Thatcher",
+      "Theresa May",
+      "Angela Merkel",
+      "Indira Gandhi"
+    ],
+    "juist": "Margaret Thatcher",
+    "weetje": "Haar bijnaam was The Iron Lady."
+  },
+  {
+    "id": "geschiedenis-013",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "In welk jaar kregen Nederlandse vrouwen het algemeen kiesrecht?",
+    "antwoorden": [
+      "1919",
+      "1901",
+      "1945",
+      "1930"
+    ],
+    "juist": "1919",
+    "weetje": "In 1922 mochten vrouwen voor het eerst landelijk stemmen."
+  },
+  {
+    "id": "geschiedenis-014",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Waarmee betaalde de VOC vaak voor specerijen in Azië?",
+    "antwoorden": [
+      "Zilver",
+      "Papiergeld",
+      "IJzer",
+      "Schelpen uit de Noordzee"
+    ],
+    "juist": "Zilver",
+    "weetje": "Er ging heel veel zilver uit Europa en Amerika naar Azië."
+  },
+  {
+    "id": "geschiedenis-015",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat droeg een ridder als bescherming in een gevecht?",
+    "antwoorden": [
+      "Een harnas",
+      "Een toga",
+      "Een kimono",
+      "Een cape van zijde"
+    ],
+    "juist": "Een harnas",
+    "weetje": "Een compleet harnas woog vaak zo'n 20 tot 25 kilo."
+  },
+  {
+    "id": "geschiedenis-016",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Van welk volk was Julius Caesar?",
+    "antwoorden": [
+      "De Romeinen",
+      "De Grieken",
+      "De Vikingen",
+      "De Egyptenaren"
+    ],
+    "juist": "De Romeinen",
+    "weetje": "De maand juli is naar hem genoemd."
+  },
+  {
+    "id": "geschiedenis-017",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Waarmee reisden Vikingen vooral naar andere landen?",
+    "antwoorden": [
+      "Schepen",
+      "Karren met ezels",
+      "Luchtballonnen",
+      "Kamelen"
+    ],
+    "juist": "Schepen",
+    "weetje": "Hoorns op hun helmen droegen ze trouwens niet. Dat is later verzonnen."
+  },
+  {
+    "id": "geschiedenis-018",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Met welk gebaar werd Winston Churchill beroemd?",
+    "antwoorden": [
+      "Het V-teken",
+      "Een duim omhoog",
+      "Een vuist",
+      "Een handkus"
+    ],
+    "juist": "Het V-teken",
+    "weetje": "De V stond voor victory, ofwel overwinning."
+  }
+]

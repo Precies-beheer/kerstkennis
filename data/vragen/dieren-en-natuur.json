@@ -1,0 +1,306 @@
+[
+  {
+    "id": "dieren-en-natuur-001",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoeveel harten heeft een octopus?",
+    "antwoorden": [
+      "3",
+      "1",
+      "2",
+      "8"
+    ],
+    "juist": "3",
+    "weetje": "Twee harten pompen bloed door de kieuwen en één door de rest van het lichaam."
+  },
+  {
+    "id": "dieren-en-natuur-002",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk dier is het snelste landdier?",
+    "antwoorden": [
+      "Het jachtluipaard",
+      "De leeuw",
+      "Het paard",
+      "De struisvogel"
+    ],
+    "juist": "Het jachtluipaard",
+    "weetje": "Een jachtluipaard kan kort ongeveer 100 kilometer per uur halen."
+  },
+  {
+    "id": "dieren-en-natuur-003",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "In welk sprookje blijkt een vogeltje eigenlijk een zwaan te zijn?",
+    "antwoorden": [
+      "Het lelijke eendje",
+      "De gelaarsde kat",
+      "Repelsteeltje",
+      "De kikkerkoning"
+    ],
+    "juist": "Het lelijke eendje",
+    "weetje": "Het sprookje is van Hans Christian Andersen."
+  },
+  {
+    "id": "dieren-en-natuur-004",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk dier maakt honing?",
+    "antwoorden": [
+      "De bij",
+      "De wesp",
+      "De mier",
+      "De vlinder"
+    ],
+    "juist": "De bij",
+    "weetje": "Voor één potje honing bezoeken bijen naar schatting miljoenen bloemen."
+  },
+  {
+    "id": "dieren-en-natuur-005",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk zoogdier kan actief vliegen?",
+    "antwoorden": [
+      "De vleermuis",
+      "De vliegende eekhoorn",
+      "De suikereekhoorn",
+      "De buidelrat"
+    ],
+    "juist": "De vleermuis",
+    "weetje": "De vliegende eekhoorn kan alleen zweven, niet echt vliegen."
+  },
+  {
+    "id": "dieren-en-natuur-006",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk dier produceert kubusvormige poep?",
+    "antwoorden": [
+      "De wombat",
+      "De koala",
+      "De egel",
+      "De schildpad"
+    ],
+    "juist": "De wombat",
+    "weetje": "De darmwand van de wombat vormt de blokjes."
+  },
+  {
+    "id": "dieren-en-natuur-007",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke kleur heeft de tong van een giraffe meestal?",
+    "antwoorden": [
+      "Donkerpaars tot zwart",
+      "Felroze",
+      "Groen",
+      "Geel"
+    ],
+    "juist": "Donkerpaars tot zwart",
+    "weetje": "Die donkere kleur beschermt mogelijk tegen zonnebrand."
+  },
+  {
+    "id": "dieren-en-natuur-008",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoeveel poten heeft een kreeft?",
+    "antwoorden": [
+      "10",
+      "8",
+      "6",
+      "12"
+    ],
+    "juist": "10",
+    "weetje": "De twee scharen tellen mee, want dat zijn ook poten."
+  },
+  {
+    "id": "dieren-en-natuur-009",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoe heet een groep wolven?",
+    "antwoorden": [
+      "Een roedel",
+      "Een zwerm",
+      "Een school",
+      "Een kudde"
+    ],
+    "juist": "Een roedel",
+    "weetje": "Een roedel is meestal gewoon een familie."
+  },
+  {
+    "id": "dieren-en-natuur-010",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welke vogel legt haar eieren in andermans nest?",
+    "antwoorden": [
+      "De koekoek",
+      "De merel",
+      "De ooievaar",
+      "De specht"
+    ],
+    "juist": "De koekoek",
+    "weetje": "Het koekoeksjong duwt de andere eieren vaak uit het nest."
+  },
+  {
+    "id": "dieren-en-natuur-011",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat eet een reuzenpanda bijna alleen?",
+    "antwoorden": [
+      "Bamboe",
+      "Eucalyptus",
+      "Vis",
+      "Noten"
+    ],
+    "juist": "Bamboe",
+    "weetje": "Een panda eet er wel tien tot vijftien uur per dag aan."
+  },
+  {
+    "id": "dieren-en-natuur-012",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke boom verliest in de winter zijn naalden?",
+    "antwoorden": [
+      "De lariks",
+      "De spar",
+      "De den",
+      "De hulst"
+    ],
+    "juist": "De lariks",
+    "weetje": "De lariks is een van de weinige naaldbomen die in de herfst kaal worden."
+  },
+  {
+    "id": "dieren-en-natuur-013",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat is het grootste dier dat ooit geleefd heeft, voor zover bekend?",
+    "antwoorden": [
+      "De blauwe vinvis",
+      "De olifant",
+      "De Tyrannosaurus",
+      "De potvis"
+    ],
+    "juist": "De blauwe vinvis",
+    "weetje": "Een blauwe vinvis kan meer dan 25 meter lang worden."
+  },
+  {
+    "id": "dieren-en-natuur-014",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke dieren houden soms elkaars poot vast als ze slapen?",
+    "antwoorden": [
+      "Zeeotters",
+      "Bevers",
+      "Wasberen",
+      "Stokstaartjes"
+    ],
+    "juist": "Zeeotters",
+    "weetje": "Zo drijven ze op het water niet uit elkaar."
+  },
+  {
+    "id": "dieren-en-natuur-015",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoeveel ogen hebben de meeste spinnen?",
+    "antwoorden": [
+      "8",
+      "2",
+      "4",
+      "6"
+    ],
+    "juist": "8",
+    "weetje": "Toch zien veel spinnen best slecht."
+  },
+  {
+    "id": "dieren-en-natuur-016",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welke felblauwe vogel wordt een 'vliegend juweel' genoemd?",
+    "antwoorden": [
+      "De ijsvogel",
+      "De pimpelmees",
+      "De fazant",
+      "De roodborst"
+    ],
+    "juist": "De ijsvogel",
+    "weetje": "De ijsvogel duikt razendsnel in het water om visjes te vangen."
+  },
+  {
+    "id": "dieren-en-natuur-017",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoeveel poten heeft een spin?",
+    "antwoorden": [
+      "8",
+      "6",
+      "10",
+      "12"
+    ],
+    "juist": "8",
+    "weetje": "Een spin is daarom geen insect. Insecten hebben er zes."
+  },
+  {
+    "id": "dieren-en-natuur-018",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoe heet een baby van een schaap?",
+    "antwoorden": [
+      "Een lam",
+      "Een kalf",
+      "Een veulen",
+      "Een big"
+    ],
+    "juist": "Een lam",
+    "weetje": "Lammetjes worden in Nederland vooral in het voorjaar geboren."
+  },
+  {
+    "id": "dieren-en-natuur-019",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke vogel kan zijn kop heel ver draaien?",
+    "antwoorden": [
+      "De uil",
+      "De eend",
+      "De kip",
+      "De meeuw"
+    ],
+    "juist": "De uil",
+    "weetje": "Een uil draait zijn kop tot ongeveer 270 graden."
+  }
+]

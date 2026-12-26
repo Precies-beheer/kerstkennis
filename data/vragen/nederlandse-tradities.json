@@ -1,0 +1,274 @@
+[
+  {
+    "id": "nederlandse-tradities-001",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Op welke dag vieren we Koningsdag meestal?",
+    "antwoorden": [
+      "27 april",
+      "30 april",
+      "5 mei",
+      "26 april"
+    ],
+    "juist": "27 april",
+    "weetje": "Valt 27 april op een zondag, dan vieren we Koningsdag op zaterdag de 26e."
+  },
+  {
+    "id": "nederlandse-tradities-002",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat zit er van oudsher op beschuit bij een geboorte?",
+    "antwoorden": [
+      "Muisjes",
+      "Hagelslag",
+      "Vlokken",
+      "Kokos"
+    ],
+    "juist": "Muisjes",
+    "weetje": "Muisjes zijn anijszaadjes met een laagje suiker."
+  },
+  {
+    "id": "nederlandse-tradities-003",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat zet je op 5 december voor Sinterklaas klaar?",
+    "antwoorden": [
+      "Je schoen",
+      "Je pet",
+      "Je broodtrommel",
+      "Je rugzak"
+    ],
+    "juist": "Je schoen",
+    "weetje": "Een wortel of wat hooi voor het paard hoort er traditioneel bij."
+  },
+  {
+    "id": "nederlandse-tradities-004",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welk feest vieren kinderen op 11 november met lampionnen?",
+    "antwoorden": [
+      "Sint-Maarten",
+      "Driekoningen",
+      "Luilak",
+      "Palmpasen"
+    ],
+    "juist": "Sint-Maarten",
+    "weetje": "Sint Maarten deelde volgens het verhaal zijn mantel met een bedelaar."
+  },
+  {
+    "id": "nederlandse-tradities-005",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoe heet de beroemde schaatstocht door Friesland?",
+    "antwoorden": [
+      "De Elfstedentocht",
+      "De Merentocht",
+      "De Friese Vier",
+      "De Noorderronde"
+    ],
+    "juist": "De Elfstedentocht",
+    "weetje": "De laatste Elfstedentocht was op 4 januari 1997."
+  },
+  {
+    "id": "nederlandse-tradities-006",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "In welke stad is de bekende wandelvierdaagse?",
+    "antwoorden": [
+      "Nijmegen",
+      "Arnhem",
+      "Apeldoorn",
+      "Venlo"
+    ],
+    "juist": "Nijmegen",
+    "weetje": "Op de laatste dag krijgen de wandelaars gladiolen."
+  },
+  {
+    "id": "nederlandse-tradities-007",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Wat gooien we op Nieuwjaarsdag traditioneel in zee?",
+    "antwoorden": [
+      "Onszelf, bij de nieuwjaarsduik",
+      "Oliebollen",
+      "Oude kerstbomen",
+      "Lege flessen met een wens"
+    ],
+    "juist": "Onszelf, bij de nieuwjaarsduik",
+    "weetje": "De duik in Scheveningen trekt elk jaar duizenden deelnemers."
+  },
+  {
+    "id": "nederlandse-tradities-008",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat wordt er op 4 mei om 20.00 uur gehouden?",
+    "antwoorden": [
+      "Twee minuten stilte",
+      "Een vuurwerkshow",
+      "Een kaarsenoptocht",
+      "Een nationaal ontbijt"
+    ],
+    "juist": "Twee minuten stilte",
+    "weetje": "We herdenken dan de slachtoffers van oorlogen en vredesmissies."
+  },
+  {
+    "id": "nederlandse-tradities-009",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wat hing je vroeger buiten als er een baby was geboren?",
+    "antwoorden": [
+      "Een ooievaar of geboortebord",
+      "Een oranje vlag",
+      "Een klomp met stro",
+      "Een krans van stro"
+    ],
+    "juist": "Een ooievaar of geboortebord",
+    "weetje": "De ooievaar zou volgens het verhaal de baby brengen."
+  },
+  {
+    "id": "nederlandse-tradities-010",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Op welke dag viel Koninginnedag van 1949 tot en met 2013?",
+    "antwoorden": [
+      "30 april",
+      "31 augustus",
+      "27 april",
+      "31 januari"
+    ],
+    "juist": "30 april",
+    "weetje": "30 april was de verjaardag van koningin Juliana."
+  },
+  {
+    "id": "nederlandse-tradities-011",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Hoe heet de derde dinsdag in september?",
+    "antwoorden": [
+      "Prinsjesdag",
+      "Budgetdag",
+      "Kroondag",
+      "Ridderdag"
+    ],
+    "juist": "Prinsjesdag",
+    "weetje": "De koning leest dan de troonrede voor en de minister van Financiën toont het koffertje."
+  },
+  {
+    "id": "nederlandse-tradities-012",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat hangt er vaak uit als iemand geslaagd is voor het eindexamen?",
+    "antwoorden": [
+      "Een vlag met een schooltas",
+      "Een slinger van schriften",
+      "Een boek aan een touw",
+      "Een gele ballon"
+    ],
+    "juist": "Een vlag met een schooltas",
+    "weetje": "De versleten schooltas gaat aan de vlaggenstok."
+  },
+  {
+    "id": "nederlandse-tradities-013",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat eten we in Nederland vooral op oudejaarsavond?",
+    "antwoorden": [
+      "Oliebollen",
+      "Pannenkoeken",
+      "Paasstol",
+      "Beschuit met muisjes"
+    ],
+    "juist": "Oliebollen",
+    "weetje": "Een appelflap of appelbeignet hoort er vaak ook bij."
+  },
+  {
+    "id": "nederlandse-tradities-014",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat is een 'surprise' bij Sinterklaas?",
+    "antwoorden": [
+      "Een zelfgemaakt verstopt cadeau",
+      "Een onverwacht bezoek",
+      "Een chocoladeletter",
+      "Een liedje bij de deur"
+    ],
+    "juist": "Een zelfgemaakt verstopt cadeau",
+    "weetje": "Er hoort meestal een plagerig gedicht bij."
+  },
+  {
+    "id": "nederlandse-tradities-015",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "In welke stad eindigt het Bloemencorso van de Bollenstreek?",
+    "antwoorden": [
+      "Haarlem",
+      "Breda",
+      "Tilburg",
+      "Deventer"
+    ],
+    "juist": "Haarlem",
+    "weetje": "Het Bloemencorso Bollenstreek rijdt van Noordwijk naar Haarlem."
+  },
+  {
+    "id": "nederlandse-tradities-016",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke kleur dragen veel mensen op Koningsdag?",
+    "antwoorden": [
+      "Oranje",
+      "Rood",
+      "Paars",
+      "Groen"
+    ],
+    "juist": "Oranje",
+    "weetje": "Die kleur komt van de familienaam Oranje-Nassau."
+  },
+  {
+    "id": "nederlandse-tradities-017",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wat koop je vaak in de winkel als letter rond Sinterklaas?",
+    "antwoorden": [
+      "Chocolade",
+      "Drop",
+      "Kaas",
+      "Zeep"
+    ],
+    "juist": "Chocolade",
+    "weetje": "Letters van banket bestaan ook, vooral de M en de S."
+  }
+]

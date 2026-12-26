@@ -1,0 +1,290 @@
+[
+  {
+    "id": "muziek-001",
+    "categorie": "Muziek",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke band zong Bohemian Rhapsody?",
+    "antwoorden": [
+      "Queen",
+      "The Beatles",
+      "The Rolling Stones",
+      "U2"
+    ],
+    "juist": "Queen",
+    "weetje": "Het nummer duurt bijna zes minuten en staat vaak bovenaan de Top 2000."
+  },
+  {
+    "id": "muziek-002",
+    "categorie": "Muziek",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoeveel snaren heeft een gewone gitaar?",
+    "antwoorden": [
+      "6",
+      "4",
+      "5",
+      "8"
+    ],
+    "juist": "6",
+    "weetje": "Een basgitaar heeft er meestal vier."
+  },
+  {
+    "id": "muziek-003",
+    "categorie": "Muziek",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Uit welk land komt ABBA?",
+    "antwoorden": [
+      "Zweden",
+      "Noorwegen",
+      "Denemarken",
+      "Finland"
+    ],
+    "juist": "Zweden",
+    "weetje": "ABBA won in 1974 het Songfestival met Waterloo."
+  },
+  {
+    "id": "muziek-004",
+    "categorie": "Muziek",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welke Nederlandse zanger zong Bloed, Zweet en Tranen?",
+    "antwoorden": [
+      "André Hazes",
+      "Lee Towers",
+      "Koos Alberts",
+      "Willeke Alberti"
+    ],
+    "juist": "André Hazes",
+    "weetje": "Het lied klinkt nog altijd in de Johan Cruijff ArenA."
+  },
+  {
+    "id": "muziek-005",
+    "categorie": "Muziek",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Wie zong Thriller?",
+    "antwoorden": [
+      "Michael Jackson",
+      "Prince",
+      "Stevie Wonder",
+      "Lionel Richie"
+    ],
+    "juist": "Michael Jackson",
+    "weetje": "Thriller is een van de best verkochte albums aller tijden."
+  },
+  {
+    "id": "muziek-006",
+    "categorie": "Muziek",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welke zangeres heeft fans die 'Swifties' heten?",
+    "antwoorden": [
+      "Taylor Swift",
+      "Ariana Grande",
+      "Billie Eilish",
+      "Dua Lipa"
+    ],
+    "juist": "Taylor Swift",
+    "weetje": "Tijdens haar Eras Tour ruilden fans vriendschapsarmbandjes."
+  },
+  {
+    "id": "muziek-007",
+    "categorie": "Muziek",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welke Nederlandse band scoorde een wereldhit met Venus?",
+    "antwoorden": [
+      "Shocking Blue",
+      "Golden Earring",
+      "Earth and Fire",
+      "Focus"
+    ],
+    "juist": "Shocking Blue",
+    "weetje": "Venus bereikte in 1970 de eerste plaats in Amerika."
+  },
+  {
+    "id": "muziek-008",
+    "categorie": "Muziek",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke Nederlandse band maakte Radar Love?",
+    "antwoorden": [
+      "Golden Earring",
+      "Doe Maar",
+      "Het Goede Doel",
+      "BZN"
+    ],
+    "juist": "Golden Earring",
+    "weetje": "Radar Love kwam uit in 1973 en is een echte autorijklassieker."
+  },
+  {
+    "id": "muziek-009",
+    "categorie": "Muziek",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Met welk nummer won Duncan Laurence het Songfestival?",
+    "antwoorden": [
+      "Arcade",
+      "Calm After the Storm",
+      "Birds of a Feather",
+      "De Diepte"
+    ],
+    "juist": "Arcade",
+    "weetje": "Hij won in 2019 in Tel Aviv."
+  },
+  {
+    "id": "muziek-010",
+    "categorie": "Muziek",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk instrument bespeelt een drummer?",
+    "antwoorden": [
+      "Slagwerk",
+      "Een blaasinstrument",
+      "Een snaarinstrument",
+      "Een toetsinstrument"
+    ],
+    "juist": "Slagwerk",
+    "weetje": "Een drumstel heeft meestal een basdrum, een snaredrum, toms en bekkens."
+  },
+  {
+    "id": "muziek-011",
+    "categorie": "Muziek",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wie won in 1959 het Songfestival met Een Beetje?",
+    "antwoorden": [
+      "Teddy Scholten",
+      "Corry Brokken",
+      "Lenny Kuhr",
+      "Greetje Kauffeld"
+    ],
+    "juist": "Teddy Scholten",
+    "weetje": "Corry Brokken won twee jaar eerder met Net Als Toen."
+  },
+  {
+    "id": "muziek-012",
+    "categorie": "Muziek",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke componist schreef Für Elise?",
+    "antwoorden": [
+      "Ludwig van Beethoven",
+      "Wolfgang Amadeus Mozart",
+      "Johann Sebastian Bach",
+      "Frédéric Chopin"
+    ],
+    "juist": "Ludwig van Beethoven",
+    "weetje": "Wie Elise precies was, is nog altijd een raadsel."
+  },
+  {
+    "id": "muziek-013",
+    "categorie": "Muziek",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoeveel leden hadden The Beatles in hun beroemdste bezetting?",
+    "antwoorden": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "juist": "4",
+    "weetje": "John, Paul, George en Ringo kwamen uit Liverpool."
+  },
+  {
+    "id": "muziek-014",
+    "categorie": "Muziek",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat doet een dirigent?",
+    "antwoorden": [
+      "Een orkest leiden",
+      "Een piano stemmen",
+      "Kaartjes verkopen",
+      "Violen bouwen"
+    ],
+    "juist": "Een orkest leiden",
+    "weetje": "Het stokje van een dirigent heet een baton."
+  },
+  {
+    "id": "muziek-015",
+    "categorie": "Muziek",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welke zanger had de bijnaam The King?",
+    "antwoorden": [
+      "Elvis Presley",
+      "Frank Sinatra",
+      "Johnny Cash",
+      "Chuck Berry"
+    ],
+    "juist": "Elvis Presley",
+    "weetje": "Zijn landgoed Graceland is een drukbezocht museum."
+  },
+  {
+    "id": "muziek-016",
+    "categorie": "Muziek",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk instrument heeft zwarte en witte toetsen?",
+    "antwoorden": [
+      "De piano",
+      "De viool",
+      "De trompet",
+      "De harp"
+    ],
+    "juist": "De piano",
+    "weetje": "Een mondharmonica heeft geen toetsen, maar gaatjes."
+  },
+  {
+    "id": "muziek-017",
+    "categorie": "Muziek",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke zanger werd wereldberoemd met Purple Rain?",
+    "antwoorden": [
+      "Prince",
+      "David Bowie",
+      "Sting",
+      "Elton John"
+    ],
+    "juist": "Prince",
+    "weetje": "Hij kwam uit Minneapolis en bespeelde heel veel instrumenten."
+  },
+  {
+    "id": "muziek-018",
+    "categorie": "Muziek",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welk instrument trek je uit en duw je weer in om muziek te maken?",
+    "antwoorden": [
+      "De accordeon",
+      "De harp",
+      "De trommel",
+      "De triangel"
+    ],
+    "juist": "De accordeon",
+    "weetje": "De accordeon heeft de bijnaam trekzak."
+  }
+]

@@ -1,0 +1,290 @@
+[
+  {
+    "id": "films-en-televisie-001",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoe heet de tovenaarsschool van Harry Potter?",
+    "antwoorden": [
+      "Zweinstein",
+      "Zwadderich",
+      "Goudgrijp",
+      "Beauxbatons"
+    ],
+    "juist": "Zweinstein",
+    "weetje": "In het Engels heet de school Hogwarts."
+  },
+  {
+    "id": "films-en-televisie-002",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk dier is Sonic?",
+    "antwoorden": [
+      "Een egel",
+      "Een vos",
+      "Een kat",
+      "Een konijn"
+    ],
+    "juist": "Een egel",
+    "weetje": "Zijn beste vriend Tails is een vos met twee staarten."
+  },
+  {
+    "id": "films-en-televisie-003",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "In welke film zeggen ze 'May the Force be with you'?",
+    "antwoorden": [
+      "Star Wars",
+      "Star Trek",
+      "The Matrix",
+      "Avatar"
+    ],
+    "juist": "Star Wars",
+    "weetje": "De eerste Star Wars-film kwam uit in 1977."
+  },
+  {
+    "id": "films-en-televisie-004",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke acteur speelt Forrest Gump?",
+    "antwoorden": [
+      "Tom Hanks",
+      "Tom Cruise",
+      "Brad Pitt",
+      "Robin Williams"
+    ],
+    "juist": "Tom Hanks",
+    "weetje": "Hij won er een Oscar mee."
+  },
+  {
+    "id": "films-en-televisie-005",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk schip staat centraal in de film met Jack en Rose?",
+    "antwoorden": [
+      "Titanic",
+      "Poseidon",
+      "Black Pearl",
+      "Bounty"
+    ],
+    "juist": "Titanic",
+    "weetje": "De film won in 1998 elf Oscars."
+  },
+  {
+    "id": "films-en-televisie-006",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welke acteur was de eerste James Bond in de bioscoopfilms?",
+    "antwoorden": [
+      "Sean Connery",
+      "Roger Moore",
+      "Pierce Brosnan",
+      "Timothy Dalton"
+    ],
+    "juist": "Sean Connery",
+    "weetje": "Zijn eerste Bondfilm was Dr. No uit 1962."
+  },
+  {
+    "id": "films-en-televisie-007",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welke superheld komt uit Wakanda?",
+    "antwoorden": [
+      "Black Panther",
+      "Iron Man",
+      "Thor",
+      "Spider-Man"
+    ],
+    "juist": "Black Panther",
+    "weetje": "Wakanda is een verzonnen land in Afrika."
+  },
+  {
+    "id": "films-en-televisie-008",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "In welke serie drinken zes vrienden koffie bij Central Perk?",
+    "antwoorden": [
+      "Friends",
+      "Seinfeld",
+      "How I Met Your Mother",
+      "Cheers"
+    ],
+    "juist": "Friends",
+    "weetje": "Friends liep van 1994 tot 2004."
+  },
+  {
+    "id": "films-en-televisie-009",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoe heet het meisje met nummer 011 in Stranger Things?",
+    "antwoorden": [
+      "Eleven",
+      "Max",
+      "Robin",
+      "Nancy"
+    ],
+    "juist": "Eleven",
+    "weetje": "Ze houdt enorm veel van wafels."
+  },
+  {
+    "id": "films-en-televisie-010",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk dier is de hoofdrolspeler in Jaws?",
+    "antwoorden": [
+      "Een haai",
+      "Een krokodil",
+      "Een orka",
+      "Een inktvis"
+    ],
+    "juist": "Een haai",
+    "weetje": "De mechanische haai ging tijdens de opnames voortdurend kapot."
+  },
+  {
+    "id": "films-en-televisie-011",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welke actrice speelde Maria in The Sound of Music?",
+    "antwoorden": [
+      "Julie Andrews",
+      "Audrey Hepburn",
+      "Doris Day",
+      "Grace Kelly"
+    ],
+    "juist": "Julie Andrews",
+    "weetje": "Julie Andrews speelde ook Mary Poppins."
+  },
+  {
+    "id": "films-en-televisie-012",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Wie regisseerde E.T. en Jurassic Park?",
+    "antwoorden": [
+      "Steven Spielberg",
+      "George Lucas",
+      "James Cameron",
+      "Tim Burton"
+    ],
+    "juist": "Steven Spielberg",
+    "weetje": "Jurassic Park kwam uit in 1993."
+  },
+  {
+    "id": "films-en-televisie-013",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoe heet de prijs die een film in Hollywood kan winnen?",
+    "antwoorden": [
+      "Oscar",
+      "Emmy",
+      "Grammy",
+      "Tony"
+    ],
+    "juist": "Oscar",
+    "weetje": "De Emmy is voor televisie, de Grammy voor muziek en de Tony voor theater."
+  },
+  {
+    "id": "films-en-televisie-014",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wie is de aartsvijand van Batman met een groene haardos?",
+    "antwoorden": [
+      "The Joker",
+      "The Penguin",
+      "Lex Luthor",
+      "Loki"
+    ],
+    "juist": "The Joker",
+    "weetje": "De Joker verscheen in 1940 in het eerste Batman-stripboek."
+  },
+  {
+    "id": "films-en-televisie-015",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wie speelde de zwerver met bolhoed en wandelstok?",
+    "antwoorden": [
+      "Charlie Chaplin",
+      "Buster Keaton",
+      "Stan Laurel",
+      "Oliver Hardy"
+    ],
+    "juist": "Charlie Chaplin",
+    "weetje": "Zijn personage heette The Tramp."
+  },
+  {
+    "id": "films-en-televisie-016",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke kleur hebben de Smurfen?",
+    "antwoorden": [
+      "Blauw",
+      "Groen",
+      "Geel",
+      "Rood"
+    ],
+    "juist": "Blauw",
+    "weetje": "De Smurfen werden in 1958 bedacht door de Belg Peyo."
+  },
+  {
+    "id": "films-en-televisie-017",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wie is de beste vriend van Asterix?",
+    "antwoorden": [
+      "Obelix",
+      "Idefix",
+      "Panoramix",
+      "Lucky Luke"
+    ],
+    "juist": "Obelix",
+    "weetje": "Obelix viel als kind in de ketel met toverdrank."
+  },
+  {
+    "id": "films-en-televisie-018",
+    "categorie": "Films en televisie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welke collie speelde in een beroemde tv-serie?",
+    "antwoorden": [
+      "Lassie",
+      "Rex",
+      "Beethoven",
+      "Rintintin"
+    ],
+    "juist": "Lassie",
+    "weetje": "De eerste Lassie werd gespeeld door een mannetjeshond, Pal."
+  }
+]

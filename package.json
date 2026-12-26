@@ -1,0 +1,23 @@
+{
+  "name": "kerstkennis",
+  "version": "1.0.0",
+  "description": "KerstKennis - De Grote Familiequiz: multiplayer partygame voor tv en smartphone",
+  "private": true,
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node scripts/check-questions.js",
+    "test": "node scripts/check-questions.js && node --test test/spel.test.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3",
+    "qrcode-generator": "^2.0.4",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.4"
+  }
+}

@@ -1,0 +1,274 @@
+[
+  {
+    "id": "wetenschap-en-technologie-001",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke planeet staat het dichtst bij de zon?",
+    "antwoorden": [
+      "Mercurius",
+      "Venus",
+      "Mars",
+      "Aarde"
+    ],
+    "juist": "Mercurius",
+    "weetje": "Toch is Venus heter, door de dikke dampkring."
+  },
+  {
+    "id": "wetenschap-en-technologie-002",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Bij hoeveel graden Celsius bevriest zoet water?",
+    "antwoorden": [
+      "0",
+      "10",
+      "-10",
+      "4"
+    ],
+    "juist": "0",
+    "weetje": "Zout water bevriest pas bij een lagere temperatuur."
+  },
+  {
+    "id": "wetenschap-en-technologie-003",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welke planeet heeft opvallende, brede ringen?",
+    "antwoorden": [
+      "Saturnus",
+      "Mars",
+      "Venus",
+      "Mercurius"
+    ],
+    "juist": "Saturnus",
+    "weetje": "De ringen bestaan vooral uit ijs en brokken steen."
+  },
+  {
+    "id": "wetenschap-en-technologie-004",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk gas halen planten uit de lucht om te groeien?",
+    "antwoorden": [
+      "Koolstofdioxide",
+      "Stikstof",
+      "Helium",
+      "Methaan"
+    ],
+    "juist": "Koolstofdioxide",
+    "weetje": "Daarbij maken ze zuurstof."
+  },
+  {
+    "id": "wetenschap-en-technologie-005",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welk metaal is vloeibaar bij kamertemperatuur?",
+    "antwoorden": [
+      "Kwik",
+      "Lood",
+      "Tin",
+      "Zink"
+    ],
+    "juist": "Kwik",
+    "weetje": "Daarom zat kwik vroeger in thermometers."
+  },
+  {
+    "id": "wetenschap-en-technologie-006",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wie bedacht de relativiteitstheorie?",
+    "antwoorden": [
+      "Albert Einstein",
+      "Isaac Newton",
+      "Nikola Tesla",
+      "Galileo Galilei"
+    ],
+    "juist": "Albert Einstein",
+    "weetje": "Zijn formule E = mc² is wereldberoemd."
+  },
+  {
+    "id": "wetenschap-en-technologie-007",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Waar staat het scheikundige symbool Au voor?",
+    "antwoorden": [
+      "Goud",
+      "Zilver",
+      "Aluminium",
+      "Koper"
+    ],
+    "juist": "Goud",
+    "weetje": "Het komt van het Latijnse woord aurum."
+  },
+  {
+    "id": "wetenschap-en-technologie-008",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat meet je met een schaal van Richter?",
+    "antwoorden": [
+      "De kracht van aardbevingen",
+      "De windsnelheid",
+      "De temperatuur",
+      "De geluidssterkte"
+    ],
+    "juist": "De kracht van aardbevingen",
+    "weetje": "Tegenwoordig gebruiken wetenschappers meestal de momentmagnitudeschaal."
+  },
+  {
+    "id": "wetenschap-en-technologie-009",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Waar staat 'gps' voor?",
+    "antwoorden": [
+      "Global Positioning System",
+      "General Phone Signal",
+      "Ground Path Service",
+      "Geo Point Search"
+    ],
+    "juist": "Global Positioning System",
+    "weetje": "Je telefoon rekent met signalen van satellieten."
+  },
+  {
+    "id": "wetenschap-en-technologie-010",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat is sneller?",
+    "antwoorden": [
+      "Licht",
+      "Geluid",
+      "Een straaljager",
+      "Een raket"
+    ],
+    "juist": "Licht",
+    "weetje": "Daarom zie je de bliksem voordat je de donder hoort."
+  },
+  {
+    "id": "wetenschap-en-technologie-011",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wie ontdekte in 1928 penicilline?",
+    "antwoorden": [
+      "Alexander Fleming",
+      "Louis Pasteur",
+      "Marie Curie",
+      "Robert Koch"
+    ],
+    "juist": "Alexander Fleming",
+    "weetje": "Hij merkte op dat een schimmel bacteriën doodde."
+  },
+  {
+    "id": "wetenschap-en-technologie-012",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke planeet draait om de zon terwijl hij bijna op zijn kant ligt?",
+    "antwoorden": [
+      "Uranus",
+      "Jupiter",
+      "Neptunus",
+      "Mars"
+    ],
+    "juist": "Uranus",
+    "weetje": "De as van Uranus staat ongeveer 98 graden gekanteld."
+  },
+  {
+    "id": "wetenschap-en-technologie-013",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Wat is het meest voorkomende element in het heelal?",
+    "antwoorden": [
+      "Waterstof",
+      "Zuurstof",
+      "IJzer",
+      "Koolstof"
+    ],
+    "juist": "Waterstof",
+    "weetje": "Sterren zoals de zon bestaan er grotendeels uit."
+  },
+  {
+    "id": "wetenschap-en-technologie-014",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoeveel planeten heeft ons zonnestelsel?",
+    "antwoorden": [
+      "8",
+      "9",
+      "7",
+      "10"
+    ],
+    "juist": "8",
+    "weetje": "Tot 2006 telde Pluto als negende mee."
+  },
+  {
+    "id": "wetenschap-en-technologie-015",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke Nederlandse uitvinding uit 1963 werd wereldberoemd?",
+    "antwoorden": [
+      "Het cassettebandje",
+      "De videorecorder",
+      "De magnetron",
+      "De rekenmachine"
+    ],
+    "juist": "Het cassettebandje",
+    "weetje": "Philips presenteerde het compacte cassettebandje in Berlijn."
+  },
+  {
+    "id": "wetenschap-en-technologie-016",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Waarmee kijk je naar verre sterren?",
+    "antwoorden": [
+      "Een telescoop",
+      "Een microscoop",
+      "Een barometer",
+      "Een kompas"
+    ],
+    "juist": "Een telescoop",
+    "weetje": "Ruimtetelescoop James Webb vloog in 2021 de ruimte in."
+  },
+  {
+    "id": "wetenschap-en-technologie-017",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoe lang duurt één rondje van de aarde om de zon?",
+    "antwoorden": [
+      "Een jaar",
+      "Een dag",
+      "Een maand",
+      "Een week"
+    ],
+    "juist": "Een jaar",
+    "weetje": "Precies gezegd ongeveer 365 en een kwart dag. Daarom bestaat het schrikkeljaar."
+  }
+]

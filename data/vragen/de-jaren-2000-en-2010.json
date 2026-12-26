@@ -1,0 +1,226 @@
+[
+  {
+    "id": "de-jaren-2000-en-2010-001",
+    "categorie": "De jaren 2000 en 2010",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke munt kregen we in 2002 in onze portemonnee?",
+    "antwoorden": [
+      "De euro",
+      "De gulden",
+      "De dollar",
+      "De frank"
+    ],
+    "juist": "De euro",
+    "weetje": "Op 1 januari 2002 kwamen de munten en biljetten in omloop."
+  },
+  {
+    "id": "de-jaren-2000-en-2010-002",
+    "categorie": "De jaren 2000 en 2010",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk speeltje draaide in 2017 tussen ieders vingers?",
+    "antwoorden": [
+      "De fidget spinner",
+      "De jojo",
+      "De pop-it",
+      "De loomband"
+    ],
+    "juist": "De fidget spinner",
+    "weetje": "Op veel scholen werden ze al snel verboden."
+  },
+  {
+    "id": "de-jaren-2000-en-2010-003",
+    "categorie": "De jaren 2000 en 2010",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welk Nederlands sociaal netwerk met krabbels was populair?",
+    "antwoorden": [
+      "Hyves",
+      "MySpace",
+      "Partyflock",
+      "Facebook"
+    ],
+    "juist": "Hyves",
+    "weetje": "Hyves stopte als sociaal netwerk in 2013."
+  },
+  {
+    "id": "de-jaren-2000-en-2010-004",
+    "categorie": "De jaren 2000 en 2010",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk spel liet mensen in 2016 buiten op zoek gaan naar monstertjes?",
+    "antwoorden": [
+      "Pokémon GO",
+      "Angry Birds",
+      "Candy Crush",
+      "Clash of Clans"
+    ],
+    "juist": "Pokémon GO",
+    "weetje": "Ook in Kijkduin liepen duizenden spelers rond."
+  },
+  {
+    "id": "de-jaren-2000-en-2010-005",
+    "categorie": "De jaren 2000 en 2010",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "In welk jaar werd Willem-Alexander koning?",
+    "antwoorden": [
+      "2013",
+      "2010",
+      "2015",
+      "2002"
+    ],
+    "juist": "2013",
+    "weetje": "Hij was de eerste Nederlandse koning sinds 1890."
+  },
+  {
+    "id": "de-jaren-2000-en-2010-006",
+    "categorie": "De jaren 2000 en 2010",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Wie werd in 2009 de eerste zwarte president van de VS?",
+    "antwoorden": [
+      "Barack Obama",
+      "Colin Powell",
+      "Jesse Jackson",
+      "Bill Clinton"
+    ],
+    "juist": "Barack Obama",
+    "weetje": "Zijn leus was 'Yes we can'."
+  },
+  {
+    "id": "de-jaren-2000-en-2010-007",
+    "categorie": "De jaren 2000 en 2010",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke Zuid-Koreaanse zanger scoorde met Gangnam Style?",
+    "antwoorden": [
+      "Psy",
+      "Rain",
+      "Jungkook",
+      "G-Dragon"
+    ],
+    "juist": "Psy",
+    "weetje": "Het was de eerste YouTube-video met een miljard weergaven."
+  },
+  {
+    "id": "de-jaren-2000-en-2010-008",
+    "categorie": "De jaren 2000 en 2010",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat maakte je rond 2014 van gekleurde elastiekjes?",
+    "antwoorden": [
+      "Armbandjes",
+      "Vliegers",
+      "Katapulten",
+      "Muurstickers"
+    ],
+    "juist": "Armbandjes",
+    "weetje": "Het heette loomen."
+  },
+  {
+    "id": "de-jaren-2000-en-2010-009",
+    "categorie": "De jaren 2000 en 2010",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke uitdaging uit 2014 had met ijswater te maken?",
+    "antwoorden": [
+      "Ice Bucket Challenge",
+      "Cold Shower Day",
+      "Mannequin Challenge",
+      "Snowball Run"
+    ],
+    "juist": "Ice Bucket Challenge",
+    "weetje": "De actie haalde veel geld op voor onderzoek naar de ziekte ALS."
+  },
+  {
+    "id": "de-jaren-2000-en-2010-010",
+    "categorie": "De jaren 2000 en 2010",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke Nederlandse vrouwenploeg won in 2017 het EK?",
+    "antwoorden": [
+      "De voetbalsters",
+      "De hockeysters",
+      "De handbalsters",
+      "De volleybalsters"
+    ],
+    "juist": "De voetbalsters",
+    "weetje": "De finale tegen Denemarken eindigde in 4-2."
+  },
+  {
+    "id": "de-jaren-2000-en-2010-011",
+    "categorie": "De jaren 2000 en 2010",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke IJslandse vulkaan legde in 2010 het vliegverkeer stil?",
+    "antwoorden": [
+      "Eyjafjallajökull",
+      "Hekla",
+      "Katla",
+      "Askja"
+    ],
+    "juist": "Eyjafjallajökull",
+    "weetje": "Bijna niemand buiten IJsland kan het goed uitspreken."
+  },
+  {
+    "id": "de-jaren-2000-en-2010-012",
+    "categorie": "De jaren 2000 en 2010",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke dwergplaneet verloor in 2006 zijn status als planeet?",
+    "antwoorden": [
+      "Pluto",
+      "Neptunus",
+      "Ceres",
+      "Mercurius"
+    ],
+    "juist": "Pluto",
+    "weetje": "Sindsdien telt ons zonnestelsel acht planeten."
+  },
+  {
+    "id": "de-jaren-2000-en-2010-013",
+    "categorie": "De jaren 2000 en 2010",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk land won in 2010 de WK-finale van Nederland?",
+    "antwoorden": [
+      "Spanje",
+      "Duitsland",
+      "Brazilië",
+      "Italië"
+    ],
+    "juist": "Spanje",
+    "weetje": "Iniesta scoorde in de verlenging het enige doelpunt."
+  },
+  {
+    "id": "de-jaren-2000-en-2010-014",
+    "categorie": "De jaren 2000 en 2010",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welk gebouw werd in 2010 geopend als hoogste ter wereld?",
+    "antwoorden": [
+      "Burj Khalifa",
+      "Taipei 101",
+      "Shanghai Tower",
+      "Empire State Building"
+    ],
+    "juist": "Burj Khalifa",
+    "weetje": "Het gebouw in Dubai is ruim 828 meter hoog."
+  }
+]

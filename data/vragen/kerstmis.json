@@ -1,0 +1,258 @@
+[
+  {
+    "id": "kerstmis-001",
+    "categorie": "Kerstmis",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "In welke film wordt Kevin met kerst alleen thuis gelaten?",
+    "antwoorden": [
+      "Home Alone",
+      "Elf",
+      "The Grinch",
+      "Love Actually"
+    ],
+    "juist": "Home Alone",
+    "weetje": "De film kwam uit in 1990 en werd een enorme kersthit."
+  },
+  {
+    "id": "kerstmis-002",
+    "categorie": "Kerstmis",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welke kleur heeft de neus van Rudolf?",
+    "antwoorden": [
+      "Rood",
+      "Zwart",
+      "Goud",
+      "Blauw"
+    ],
+    "juist": "Rood",
+    "weetje": "Rudolf werd in 1939 bedacht voor een boekje van een Amerikaans warenhuis."
+  },
+  {
+    "id": "kerstmis-003",
+    "categorie": "Kerstmis",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat hangen Amerikanen met kerst aan de open haard?",
+    "antwoorden": [
+      "Sokken",
+      "Handschoenen",
+      "Mutsen",
+      "Slippers"
+    ],
+    "juist": "Sokken",
+    "weetje": "De kerstman stopt daar volgens de traditie de cadeautjes in."
+  },
+  {
+    "id": "kerstmis-004",
+    "categorie": "Kerstmis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke stad krijgt elk jaar een kerstboom van Oslo als dank?",
+    "antwoorden": [
+      "Londen",
+      "Amsterdam",
+      "Parijs",
+      "New York"
+    ],
+    "juist": "Londen",
+    "weetje": "Noorwegen bedankt zo voor de hulp in de Tweede Wereldoorlog. De boom staat op Trafalgar Square."
+  },
+  {
+    "id": "kerstmis-005",
+    "categorie": "Kerstmis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "In welk land klonk het lied Stille Nacht voor het eerst?",
+    "antwoorden": [
+      "Oostenrijk",
+      "Duitsland",
+      "Zwitserland",
+      "Nederland"
+    ],
+    "juist": "Oostenrijk",
+    "weetje": "Dat was op kerstavond 1818 in het dorp Oberndorf."
+  },
+  {
+    "id": "kerstmis-006",
+    "categorie": "Kerstmis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke artiest zingt All I Want for Christmas Is You?",
+    "antwoorden": [
+      "Mariah Carey",
+      "Whitney Houston",
+      "Celine Dion",
+      "Madonna"
+    ],
+    "juist": "Mariah Carey",
+    "weetje": "Het nummer kwam uit in 1994."
+  },
+  {
+    "id": "kerstmis-007",
+    "categorie": "Kerstmis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke geschenken brachten de drie wijzen?",
+    "antwoorden": [
+      "Goud, wierook en mirre",
+      "Goud, zilver en brons",
+      "Brood, wijn en olie",
+      "Zijde, zout en goud"
+    ],
+    "juist": "Goud, wierook en mirre",
+    "weetje": "Mirre is een geurige hars."
+  },
+  {
+    "id": "kerstmis-008",
+    "categorie": "Kerstmis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Onder welke plant geef je elkaar met kerst een kus?",
+    "antwoorden": [
+      "De maretak",
+      "De hulst",
+      "De kerstster",
+      "De klimop"
+    ],
+    "juist": "De maretak",
+    "weetje": "De maretak heet ook wel mistletoe of vogellijm."
+  },
+  {
+    "id": "kerstmis-009",
+    "categorie": "Kerstmis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke groep zong Last Christmas?",
+    "antwoorden": [
+      "Wham!",
+      "ABBA",
+      "Queen",
+      "Take That"
+    ],
+    "juist": "Wham!",
+    "weetje": "Last Christmas kwam uit in 1984, met George Michael als zanger."
+  },
+  {
+    "id": "kerstmis-010",
+    "categorie": "Kerstmis",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "In welk land eten veel mensen met kerst kip van KFC?",
+    "antwoorden": [
+      "Japan",
+      "China",
+      "Brazilië",
+      "India"
+    ],
+    "juist": "Japan",
+    "weetje": "Dat komt door een reclamecampagne uit de jaren zeventig."
+  },
+  {
+    "id": "kerstmis-011",
+    "categorie": "Kerstmis",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wie schreef A Christmas Carol, over de vrek Scrooge?",
+    "antwoorden": [
+      "Charles Dickens",
+      "Mark Twain",
+      "Hans Christian Andersen",
+      "Jane Austen"
+    ],
+    "juist": "Charles Dickens",
+    "weetje": "Het verhaal verscheen in 1843 en was meteen een succes."
+  },
+  {
+    "id": "kerstmis-012",
+    "categorie": "Kerstmis",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoe heet het groene wezen dat kerst wil stelen?",
+    "antwoorden": [
+      "De Grinch",
+      "Shrek",
+      "Gremlin",
+      "Oscar"
+    ],
+    "juist": "De Grinch",
+    "weetje": "De Grinch komt uit een boek van Dr. Seuss uit 1957."
+  },
+  {
+    "id": "kerstmis-013",
+    "categorie": "Kerstmis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Uit welk land komt de traditie van de kerstboom in huis vooral?",
+    "antwoorden": [
+      "Duitsland",
+      "Verenigde Staten",
+      "Rusland",
+      "Italië"
+    ],
+    "juist": "Duitsland",
+    "weetje": "In de negentiende eeuw verspreidde het gebruik zich over Europa."
+  },
+  {
+    "id": "kerstmis-014",
+    "categorie": "Kerstmis",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoeveel kaarsen staan er meestal op een adventskrans?",
+    "antwoorden": [
+      "4",
+      "3",
+      "7",
+      "12"
+    ],
+    "juist": "4",
+    "weetje": "Elke adventszondag gaat er een extra kaars aan."
+  },
+  {
+    "id": "kerstmis-015",
+    "categorie": "Kerstmis",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoeveel dagen kerst vieren we in Nederland officieel?",
+    "antwoorden": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "juist": "2",
+    "weetje": "In veel landen bestaat tweede kerstdag niet als vrije dag."
+  },
+  {
+    "id": "kerstmis-016",
+    "categorie": "Kerstmis",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoeveel rendieren trekken de slee, met Rudolf erbij?",
+    "antwoorden": [
+      "9",
+      "8",
+      "7",
+      "12"
+    ],
+    "juist": "9",
+    "weetje": "De eerste acht werden al genoemd in een gedicht uit 1823."
+  }
+]

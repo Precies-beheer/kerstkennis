@@ -1,0 +1,692 @@
+[
+  {
+    "id": "waar-of-niet-waar-001",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "makkelijk",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Dieren en natuur",
+    "vraag": "Een tomaat is botanisch gezien een vrucht.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "In de keuken noemen we hem toch gewoon groente."
+  },
+  {
+    "id": "waar-of-niet-waar-002",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "makkelijk",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Aardrijkskunde",
+    "vraag": "De Chinese Muur is met het blote oog vanaf de maan te zien.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "De muur is daarvoor veel te smal. Dit is een hardnekkig fabeltje."
+  },
+  {
+    "id": "waar-of-niet-waar-003",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Dieren en natuur",
+    "vraag": "Een goudvis heeft een geheugen van drie seconden.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "Goudvissen kunnen dingen maandenlang onthouden."
+  },
+  {
+    "id": "waar-of-niet-waar-004",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Eten en drinken",
+    "vraag": "Honing kan bij goede opslag duizenden jaren eetbaar blijven.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Archeologen vonden in Egyptische graven potten met heel oude honing."
+  },
+  {
+    "id": "waar-of-niet-waar-005",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Dieren en natuur",
+    "vraag": "Struisvogels steken bij gevaar hun kop in het zand.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "Ze leggen hun kop plat op de grond of rennen hard weg."
+  },
+  {
+    "id": "waar-of-niet-waar-006",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "makkelijk",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Wetenschap en technologie",
+    "vraag": "Een dag op Venus duurt langer dan een jaar op Venus.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Venus draait extreem langzaam om zijn as."
+  },
+  {
+    "id": "waar-of-niet-waar-007",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Grappige feiten",
+    "vraag": "In Zwitserland mag je niet zomaar één cavia houden.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Cavia's zijn sociale dieren en moeten daar gezelschap hebben."
+  },
+  {
+    "id": "waar-of-niet-waar-008",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Lichaam en gezondheid",
+    "vraag": "Mensen gebruiken maar tien procent van hun hersenen.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "Hersenscans laten zien dat we vrijwel alle delen gebruiken."
+  },
+  {
+    "id": "waar-of-niet-waar-009",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Dieren en natuur",
+    "vraag": "Een ijsbeer heeft een zwarte huid onder zijn vacht.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "De haren zelf zijn doorzichtig en lijken wit."
+  },
+  {
+    "id": "waar-of-niet-waar-010",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "makkelijk",
+    "type": "waarnietwaar",
+    "doelgroep": "jong",
+    "onderwerp": "Dieren en natuur",
+    "vraag": "Vleermuizen zijn blind.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "Ze kunnen gewoon zien, maar veel soorten jagen met geluid."
+  },
+  {
+    "id": "waar-of-niet-waar-011",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Aardrijkskunde",
+    "vraag": "Het Koninkrijk der Nederlanden grenst aan Frankrijk.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Op het eiland Sint-Maarten loopt een grens tussen beide landen."
+  },
+  {
+    "id": "waar-of-niet-waar-012",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "volwassen",
+    "onderwerp": "Geschiedenis",
+    "vraag": "Napoleon was voor zijn tijd opvallend klein.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "Met ongeveer 1,68 meter was hij voor zijn tijd vrij gemiddeld."
+  },
+  {
+    "id": "waar-of-niet-waar-013",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Grappige feiten",
+    "vraag": "Een groep kraaien heet in het Engels 'a murder'.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Kraaien kunnen ook menselijke gezichten onthouden."
+  },
+  {
+    "id": "waar-of-niet-waar-014",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "makkelijk",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Wetenschap en technologie",
+    "vraag": "Bliksem slaat nooit twee keer op dezelfde plek in.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "De Empire State Building wordt jaarlijks zo'n twintig keer geraakt."
+  },
+  {
+    "id": "waar-of-niet-waar-015",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "moeilijk",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Geschiedenis",
+    "vraag": "Cleopatra leefde dichter bij de maanlanding dan bij de bouw van de grote piramide.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "De piramide was in haar tijd al ongeveer 2.500 jaar oud."
+  },
+  {
+    "id": "waar-of-niet-waar-016",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "oud",
+    "onderwerp": "Nederland",
+    "vraag": "De Nederlandse vlag is altijd rood, wit en blauw geweest.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "De oude Prinsenvlag had een oranje baan in plaats van een rode."
+  },
+  {
+    "id": "waar-of-niet-waar-017",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "makkelijk",
+    "type": "waarnietwaar",
+    "doelgroep": "jong",
+    "onderwerp": "Dieren en natuur",
+    "vraag": "Een zeepaardvader draagt de baby's in zijn buidel.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Het vrouwtje legt haar eitjes in de buidel van het mannetje."
+  },
+  {
+    "id": "waar-of-niet-waar-018",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Lichaam en gezondheid",
+    "vraag": "Van naar buiten gaan met nat haar krijg je griep.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "Griep krijg je van een virus, niet van nat haar."
+  },
+  {
+    "id": "waar-of-niet-waar-019",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "volwassen",
+    "onderwerp": "Geschiedenis",
+    "vraag": "De Eiffeltoren zou eigenlijk na twintig jaar worden afgebroken.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "De toren bleef staan omdat hij handig was als radiomast."
+  },
+  {
+    "id": "waar-of-niet-waar-020",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "makkelijk",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Eten en drinken",
+    "vraag": "Bananen zijn een klein beetje radioactief.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Dat komt door kalium. Het is volkomen onschuldig."
+  },
+  {
+    "id": "waar-of-niet-waar-021",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Aardrijkskunde",
+    "vraag": "De Grote Oceaan is kleiner dan de Atlantische Oceaan.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "De Grote Oceaan is juist ongeveer twee keer zo groot."
+  },
+  {
+    "id": "waar-of-niet-waar-022",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "jong",
+    "onderwerp": "TikTok, gaming en internet",
+    "vraag": "De eerste computerspelfiguur Mario heette meteen al Mario.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "In Donkey Kong uit 1981 heette hij Jumpman."
+  },
+  {
+    "id": "waar-of-niet-waar-023",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Logica en raadsels",
+    "vraag": "Er zijn meer mogelijke schaakpartijen dan je ooit kunt spelen.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Het geschatte aantal is groter dan het aantal atomen in het zichtbare heelal."
+  },
+  {
+    "id": "waar-of-niet-waar-024",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "moeilijk",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Geschiedenis",
+    "vraag": "Oxford gaf al les voordat het rijk van de Azteken bestond.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "In Oxford werd rond 1096 al lesgegeven. De stad Tenochtitlan werd rond 1325 gesticht."
+  },
+  {
+    "id": "waar-of-niet-waar-025",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Dieren en natuur",
+    "vraag": "Een pasgeboren kangoeroe is ongeveer zo groot als een boon.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Daarna groeit hij maanden verder in de buidel."
+  },
+  {
+    "id": "waar-of-niet-waar-026",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "makkelijk",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Dieren en natuur",
+    "vraag": "Een spin is een insect.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "Insecten hebben zes poten, spinnen hebben er acht."
+  },
+  {
+    "id": "waar-of-niet-waar-027",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "oud",
+    "onderwerp": "Nederlandse televisieprogramma's",
+    "vraag": "Televisiekijkers in Nederland hadden tot 1964 maar één Nederlandse zender.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Nederland 2 begon op 1 oktober 1964."
+  },
+  {
+    "id": "waar-of-niet-waar-028",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Lichaam en gezondheid",
+    "vraag": "Je haar groeit na het scheren dikker terug.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "Het lijkt stugger omdat de haarpunt recht is afgesneden."
+  },
+  {
+    "id": "waar-of-niet-waar-029",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "volwassen",
+    "onderwerp": "Aardrijkskunde",
+    "vraag": "In Finland staan miljoenen sauna's.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Er zijn naar schatting ongeveer drie miljoen sauna's voor 5,6 miljoen Finnen."
+  },
+  {
+    "id": "waar-of-niet-waar-030",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Dieren en natuur",
+    "vraag": "De tong van een blauwe vinvis kan zo zwaar zijn als een olifant.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "De tong kan enkele tonnen wegen."
+  },
+  {
+    "id": "waar-of-niet-waar-031",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "makkelijk",
+    "type": "waarnietwaar",
+    "doelgroep": "jong",
+    "onderwerp": "Minecraft, Roblox en Fortnite",
+    "vraag": "In Minecraft vallen zandblokken naar beneden als er niets onder zit.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Grind valt ook, maar de meeste andere blokken blijven zweven."
+  },
+  {
+    "id": "waar-of-niet-waar-032",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "makkelijk",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Lichaam en gezondheid",
+    "vraag": "Suiker maakt kinderen bewezen hyperactief.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "In onderzoeken is dat verband niet gevonden. De drukte komt vaak door het feestje."
+  },
+  {
+    "id": "waar-of-niet-waar-033",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "volwassen",
+    "onderwerp": "Geschiedenis",
+    "vraag": "Vincent van Gogh verkocht tijdens zijn leven honderden schilderijen.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "Hij verkocht er maar heel weinig en werd pas na zijn dood beroemd."
+  },
+  {
+    "id": "waar-of-niet-waar-034",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Wetenschap en technologie",
+    "vraag": "Water kan tegelijk koken en bevriezen.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Dat kan bij een heel lage druk, op het zogeheten tripelpunt."
+  },
+  {
+    "id": "waar-of-niet-waar-035",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "moeilijk",
+    "type": "waarnietwaar",
+    "doelgroep": "oud",
+    "onderwerp": "Nederlandse tradities",
+    "vraag": "De eerste Elfstedentocht als officiële wedstrijd was in 1909.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "De winnaar was Minne Hoekstra."
+  },
+  {
+    "id": "waar-of-niet-waar-036",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "jong",
+    "onderwerp": "Films en televisie",
+    "vraag": "SpongeBob woont in een ananas onder de zee.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Zijn buurman Octo woont in een stenen hoofd."
+  },
+  {
+    "id": "waar-of-niet-waar-037",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "makkelijk",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Dieren en natuur",
+    "vraag": "Een olifant gebruikt zijn slurf bij het ruiken én bij het drinken.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Hij zuigt water op en spuit het daarna in zijn bek."
+  },
+  {
+    "id": "waar-of-niet-waar-038",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Dieren en natuur",
+    "vraag": "Kamelen bewaren water in hun bulten.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "In de bulten zit vet, geen water."
+  },
+  {
+    "id": "waar-of-niet-waar-039",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "oud",
+    "onderwerp": "Merken en bekende producten",
+    "vraag": "De Fiat 500 bestond al voor de jaren 60.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "De beroemde Nuova 500 kwam uit in 1957."
+  },
+  {
+    "id": "waar-of-niet-waar-040",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Aardrijkskunde",
+    "vraag": "Er bestaan roze meren.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Lake Hillier in Australië is er een. De kleur komt door algen en bacteriën."
+  },
+  {
+    "id": "waar-of-niet-waar-041",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "volwassen",
+    "onderwerp": "Films en televisie",
+    "vraag": "Frankenstein is in het boek de naam van het monster.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "Frankenstein is de wetenschapper. Het monster heeft geen naam."
+  },
+  {
+    "id": "waar-of-niet-waar-042",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "moeilijk",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Dieren en natuur",
+    "vraag": "Koala's hebben vingerafdrukken die sterk op die van mensen lijken.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Zelfs onder een microscoop zijn ze lastig te onderscheiden."
+  },
+  {
+    "id": "waar-of-niet-waar-043",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "makkelijk",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Wetenschap en technologie",
+    "vraag": "De zon draait om de aarde.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "De aarde draait in ongeveer 365 dagen om de zon."
+  },
+  {
+    "id": "waar-of-niet-waar-044",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "moeilijk",
+    "type": "waarnietwaar",
+    "doelgroep": "volwassen",
+    "onderwerp": "Grappige feiten",
+    "vraag": "Schotland heeft honderden woorden voor sneeuw verzameld in een woordenboek.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Onderzoekers in Glasgow telden er 421."
+  },
+  {
+    "id": "waar-of-niet-waar-045",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "gemiddeld",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Eten en drinken",
+    "vraag": "Een aardbei heeft haar 'zaadjes' aan de buitenkant.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Waar",
+    "weetje": "Elk pitje is eigenlijk zelf een vruchtje."
+  },
+  {
+    "id": "waar-of-niet-waar-046",
+    "categorie": "Waar of niet waar",
+    "moeilijkheid": "moeilijk",
+    "type": "waarnietwaar",
+    "doelgroep": "iedereen",
+    "onderwerp": "Aardrijkskunde",
+    "vraag": "Het Suezkanaal heeft grote sluizen, net als het Panamakanaal.",
+    "antwoorden": [
+      "Waar",
+      "Niet waar"
+    ],
+    "juist": "Niet waar",
+    "weetje": "Het Suezkanaal heeft geen sluizen, omdat het water overal op zeeniveau ligt."
+  }
+]

@@ -1,0 +1,274 @@
+[
+  {
+    "id": "logica-en-raadsels-001",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat wordt natter naarmate het meer droogt?",
+    "antwoorden": [
+      "Een handdoek",
+      "Een spons in de zon",
+      "De was",
+      "Zand"
+    ],
+    "juist": "Een handdoek",
+    "weetje": "Een handdoek droogt jou af en wordt daardoor zelf nat."
+  },
+  {
+    "id": "logica-en-raadsels-002",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat heeft tanden maar kan niet bijten?",
+    "antwoorden": [
+      "Een kam",
+      "Een lepel",
+      "Een kussen",
+      "Een klok"
+    ],
+    "juist": "Een kam",
+    "weetje": "Ook een zaag en een rits hebben tanden."
+  },
+  {
+    "id": "logica-en-raadsels-003",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk getal komt hierna: 2, 4, 8, 16, ...?",
+    "antwoorden": [
+      "32",
+      "24",
+      "18",
+      "30"
+    ],
+    "juist": "32",
+    "weetje": "Elk getal is het dubbele van het vorige."
+  },
+  {
+    "id": "logica-en-raadsels-004",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Je haalt de nummer twee in. Op welke plek lig je nu?",
+    "antwoorden": [
+      "Tweede",
+      "Eerste",
+      "Derde",
+      "Laatste"
+    ],
+    "juist": "Tweede",
+    "weetje": "Je neemt de plek van nummer twee over."
+  },
+  {
+    "id": "logica-en-raadsels-005",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoeveel maanden hebben 28 dagen?",
+    "antwoorden": [
+      "Alle twaalf",
+      "Eén",
+      "Zes",
+      "Geen"
+    ],
+    "juist": "Alle twaalf",
+    "weetje": "Elke maand heeft minstens 28 dagen."
+  },
+  {
+    "id": "logica-en-raadsels-006",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Een boer heeft 17 schapen. Op 9 na gaan ze weg. Hoeveel blijven er?",
+    "antwoorden": [
+      "9",
+      "8",
+      "17",
+      "0"
+    ],
+    "juist": "9",
+    "weetje": "Op 9 na betekent dat er 9 overblijven."
+  },
+  {
+    "id": "logica-en-raadsels-007",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk getal komt hierna: 1, 1, 2, 3, 5, 8, ...?",
+    "antwoorden": [
+      "13",
+      "11",
+      "12",
+      "16"
+    ],
+    "juist": "13",
+    "weetje": "Dit is de rij van Fibonacci: steeds de laatste twee optellen."
+  },
+  {
+    "id": "logica-en-raadsels-008",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat weegt meer: een kilo veren of een kilo stenen?",
+    "antwoorden": [
+      "Ze wegen evenveel",
+      "De stenen",
+      "De veren",
+      "Dat hangt van het weer af"
+    ],
+    "juist": "Ze wegen evenveel",
+    "weetje": "Een kilo is een kilo. De veren nemen wel veel meer ruimte in."
+  },
+  {
+    "id": "logica-en-raadsels-009",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat gaat omhoog maar komt nooit naar beneden?",
+    "antwoorden": [
+      "Je leeftijd",
+      "Een vlieger",
+      "Een lift",
+      "Een bal"
+    ],
+    "juist": "Je leeftijd",
+    "weetje": "Gefeliciteerd, je bent nu weer een paar seconden ouder."
+  },
+  {
+    "id": "logica-en-raadsels-010",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Anna's moeder heeft vier kinderen: Noord, Oost, Zuid en ...?",
+    "antwoorden": [
+      "Anna",
+      "West",
+      "Midden",
+      "Boven"
+    ],
+    "juist": "Anna",
+    "weetje": "Lees de eerste twee woorden nog maar eens."
+  },
+  {
+    "id": "logica-en-raadsels-011",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoe vaak kun je 5 aftrekken van 25?",
+    "antwoorden": [
+      "Eén keer",
+      "Vijf keer",
+      "Vier keer",
+      "Oneindig vaak"
+    ],
+    "juist": "Eén keer",
+    "weetje": "Daarna trek je af van 20, en niet meer van 25."
+  },
+  {
+    "id": "logica-en-raadsels-012",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Een slak klimt per dag 3 meter en zakt 's nachts 2 meter. Na hoeveel dagen is hij uit een put van 5 meter?",
+    "antwoorden": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "juist": "3",
+    "weetje": "Na twee nachten zit hij op 2 meter. Op dag drie klimt hij naar 5 meter."
+  },
+  {
+    "id": "logica-en-raadsels-013",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Een bal en een pet kosten samen 1,10 euro. De pet is 1 euro duurder. Wat kost de bal?",
+    "antwoorden": [
+      "5 cent",
+      "10 cent",
+      "1 euro",
+      "15 cent"
+    ],
+    "juist": "5 cent",
+    "weetje": "De bal kost 0,05 en de pet 1,05. Samen is dat 1,10."
+  },
+  {
+    "id": "logica-en-raadsels-014",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoe vaak zie je het cijfer 9 als je van 1 tot en met 20 telt?",
+    "antwoorden": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "juist": "2",
+    "weetje": "Alleen in 9 en 19."
+  },
+  {
+    "id": "logica-en-raadsels-015",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat heeft een hals maar geen hoofd?",
+    "antwoorden": [
+      "Een fles",
+      "Een giraffe",
+      "Een slang",
+      "Een hoed"
+    ],
+    "juist": "Een fles",
+    "weetje": "Ook een gitaar heeft een hals zonder hoofd."
+  },
+  {
+    "id": "logica-en-raadsels-016",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoeveel hoeken heeft een vierkant?",
+    "antwoorden": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "juist": "4",
+    "weetje": "Alle vier de hoeken zijn precies 90 graden."
+  },
+  {
+    "id": "logica-en-raadsels-017",
+    "categorie": "Logica en raadsels",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat kun je breken zonder het aan te raken?",
+    "antwoorden": [
+      "Een belofte",
+      "Een glas",
+      "Een potlood",
+      "Een ei"
+    ],
+    "juist": "Een belofte",
+    "weetje": "Ook een record kun je zo breken."
+  }
+]

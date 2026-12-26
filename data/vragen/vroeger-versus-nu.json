@@ -1,0 +1,274 @@
+[
+  {
+    "id": "vroeger-versus-nu-001",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Hoeveel gulden was één euro ongeveer waard?",
+    "antwoorden": [
+      "2,20",
+      "1,50",
+      "3,40",
+      "2,75"
+    ],
+    "juist": "2,20",
+    "weetje": "De precieze koers was 2,20371 gulden."
+  },
+  {
+    "id": "vroeger-versus-nu-002",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Waarvoor gebruikte je vroeger een walkman?",
+    "antwoorden": [
+      "Onderweg muziek luisteren",
+      "Stappen tellen",
+      "Bellen op straat",
+      "De hond uitlaten"
+    ],
+    "juist": "Onderweg muziek luisteren",
+    "weetje": "De eerste walkman van Sony verscheen in 1979."
+  },
+  {
+    "id": "vroeger-versus-nu-003",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat deed je vroeger met een telefoon met draaischijf?",
+    "antwoorden": [
+      "Een nummer draaien",
+      "Muziek afspelen",
+      "Een plaatje draaien",
+      "De tijd instellen"
+    ],
+    "juist": "Een nummer draaien",
+    "weetje": "Daarom zeggen we nog altijd dat je een nummer draait."
+  },
+  {
+    "id": "vroeger-versus-nu-004",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Hoe heette een munt van 25 cent in guldentijd?",
+    "antwoorden": [
+      "Kwartje",
+      "Dubbeltje",
+      "Stuiver",
+      "Rijksdaalder"
+    ],
+    "juist": "Kwartje",
+    "weetje": "Een rijksdaalder was 2,50 gulden waard."
+  },
+  {
+    "id": "vroeger-versus-nu-005",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Hoeveel cent was een stuiver waard?",
+    "antwoorden": [
+      "5",
+      "10",
+      "25",
+      "1"
+    ],
+    "juist": "5",
+    "weetje": "Een dubbeltje was twee stuivers waard."
+  },
+  {
+    "id": "vroeger-versus-nu-006",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat zat er op een floppydisk?",
+    "antwoorden": [
+      "Computerbestanden",
+      "Muziek voor de platenspeler",
+      "Een filmrolletje",
+      "Batterijen"
+    ],
+    "juist": "Computerbestanden",
+    "weetje": "Het pictogram om op te slaan is nog steeds vaak een floppydisk."
+  },
+  {
+    "id": "vroeger-versus-nu-007",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welk dier stond op het briefje van 100 gulden uit 1977?",
+    "antwoorden": [
+      "Een snip",
+      "Een vuurtoren",
+      "Een zonnebloem",
+      "Een kievit"
+    ],
+    "juist": "Een snip",
+    "weetje": "Daarom noemden mensen honderd gulden een snip."
+  },
+  {
+    "id": "vroeger-versus-nu-008",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Wat deed je met een telefoonkaart?",
+    "antwoorden": [
+      "Bellen in een telefooncel",
+      "Je mobiel ontgrendelen",
+      "Een nummer opzoeken",
+      "De rekening betalen"
+    ],
+    "juist": "Bellen in een telefooncel",
+    "weetje": "Veel mensen verzamelden de kaarten."
+  },
+  {
+    "id": "vroeger-versus-nu-009",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wat bracht de melkboer vroeger aan huis?",
+    "antwoorden": [
+      "Melk en zuivel",
+      "Post",
+      "Kolen",
+      "Kranten"
+    ],
+    "juist": "Melk en zuivel",
+    "weetje": "De kolenboer bracht brandstof voor de kachel."
+  },
+  {
+    "id": "vroeger-versus-nu-010",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat moest je vroeger doen voordat je vakantiefoto's kon zien?",
+    "antwoorden": [
+      "Een filmpje laten ontwikkelen",
+      "Ze uploaden",
+      "Een app installeren",
+      "De camera opladen"
+    ],
+    "juist": "Een filmpje laten ontwikkelen",
+    "weetje": "Op een filmrolletje pasten vaak 24 of 36 foto's."
+  },
+  {
+    "id": "vroeger-versus-nu-011",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Hoe zocht je vroeger thuis een telefoonnummer op?",
+    "antwoorden": [
+      "In het telefoonboek",
+      "In de encyclopedie",
+      "Op teletekst pagina 101",
+      "In de spoorgids"
+    ],
+    "juist": "In het telefoonboek",
+    "weetje": "De laatste papieren telefoongids verscheen in Nederland in 2018."
+  },
+  {
+    "id": "vroeger-versus-nu-012",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welke bloem stond op het briefje van 50 gulden?",
+    "antwoorden": [
+      "De zonnebloem",
+      "De tulp",
+      "De roos",
+      "De narcis"
+    ],
+    "juist": "De zonnebloem",
+    "weetje": "Het biljet werd ontworpen door Ootje Oxenaar."
+  },
+  {
+    "id": "vroeger-versus-nu-013",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wat is een griffel?",
+    "antwoorden": [
+      "Een schrijfstift voor een lei",
+      "Een houten sandaal",
+      "Een olielamp",
+      "Een soort slee"
+    ],
+    "juist": "Een schrijfstift voor een lei",
+    "weetje": "Op een lei kon je schrijven en weer uitvegen."
+  },
+  {
+    "id": "vroeger-versus-nu-014",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Wat bestond eerder?",
+    "antwoorden": [
+      "De eerste aansteker",
+      "De lucifer",
+      "De gloeilamp",
+      "De telefoon"
+    ],
+    "juist": "De eerste aansteker",
+    "weetje": "De aansteker van Döbereiner stamt uit 1823, de strijklucifer uit 1826."
+  },
+  {
+    "id": "vroeger-versus-nu-015",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wat zat er in een kolenkit?",
+    "antwoorden": [
+      "Kolen voor de kachel",
+      "Koolbladeren",
+      "Gereedschap",
+      "Naaigaren"
+    ],
+    "juist": "Kolen voor de kachel",
+    "weetje": "Met een kolenschep vulde je de kachel bij."
+  },
+  {
+    "id": "vroeger-versus-nu-016",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat had je nodig om vroeger een brief te versturen?",
+    "antwoorden": [
+      "Een postzegel",
+      "Een wachtwoord",
+      "Een oplader",
+      "Een streepjescode"
+    ],
+    "juist": "Een postzegel",
+    "weetje": "De eerste Nederlandse postzegel kwam uit in 1852, met koning Willem III erop."
+  },
+  {
+    "id": "vroeger-versus-nu-017",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat deed je vroeger op een typemachine?",
+    "antwoorden": [
+      "Teksten typen",
+      "Foto's maken",
+      "Muziek draaien",
+      "Eten koken"
+    ],
+    "juist": "Teksten typen",
+    "weetje": "De indeling van je toetsenbord komt nog van de typemachine."
+  }
+]

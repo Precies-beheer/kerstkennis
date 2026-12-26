@@ -1,0 +1,290 @@
+[
+  {
+    "id": "nederland-001",
+    "categorie": "Nederland",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoeveel provincies heeft Nederland?",
+    "antwoorden": [
+      "12",
+      "11",
+      "10",
+      "14"
+    ],
+    "juist": "12",
+    "weetje": "Flevoland kwam er in 1986 als jongste provincie bij."
+  },
+  {
+    "id": "nederland-002",
+    "categorie": "Nederland",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat is de hoofdstad van Nederland?",
+    "antwoorden": [
+      "Amsterdam",
+      "Den Haag",
+      "Rotterdam",
+      "Utrecht"
+    ],
+    "juist": "Amsterdam",
+    "weetje": "De regering zit in Den Haag, maar volgens de Grondwet is Amsterdam de hoofdstad."
+  },
+  {
+    "id": "nederland-003",
+    "categorie": "Nederland",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welke stad staat bekend om de Domtoren?",
+    "antwoorden": [
+      "Utrecht",
+      "Groningen",
+      "Maastricht",
+      "Zwolle"
+    ],
+    "juist": "Utrecht",
+    "weetje": "De Domtoren is ruim 112 meter hoog en daarmee de hoogste kerktoren van Nederland."
+  },
+  {
+    "id": "nederland-004",
+    "categorie": "Nederland",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoe heet de hoogste heuvel van het Europese deel van Nederland?",
+    "antwoorden": [
+      "Vaalserberg",
+      "Cauberg",
+      "Holterberg",
+      "Grebbeberg"
+    ],
+    "juist": "Vaalserberg",
+    "weetje": "De Vaalserberg is 322 meter hoog. Op Saba ligt Mount Scenery, die is veel hoger."
+  },
+  {
+    "id": "nederland-005",
+    "categorie": "Nederland",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke rivier stroomt door Maastricht?",
+    "antwoorden": [
+      "De Maas",
+      "De Rijn",
+      "De Waal",
+      "De IJssel"
+    ],
+    "juist": "De Maas",
+    "weetje": "De naam Maastricht verwijst naar een oversteekplaats in de Maas."
+  },
+  {
+    "id": "nederland-006",
+    "categorie": "Nederland",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat is de hoofdstad van Friesland?",
+    "antwoorden": [
+      "Leeuwarden",
+      "Sneek",
+      "Heerenveen",
+      "Drachten"
+    ],
+    "juist": "Leeuwarden",
+    "weetje": "Leeuwarden was in 2018 culturele hoofdstad van Europa."
+  },
+  {
+    "id": "nederland-007",
+    "categorie": "Nederland",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welk waddeneiland ligt het meest westelijk?",
+    "antwoorden": [
+      "Texel",
+      "Vlieland",
+      "Terschelling",
+      "Ameland"
+    ],
+    "juist": "Texel",
+    "weetje": "Het bekende ezelsbruggetje is TVTAS: Texel, Vlieland, Terschelling, Ameland, Schiermonnikoog."
+  },
+  {
+    "id": "nederland-008",
+    "categorie": "Nederland",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "In welke stad staat het Rijksmuseum?",
+    "antwoorden": [
+      "Amsterdam",
+      "Den Haag",
+      "Haarlem",
+      "Leiden"
+    ],
+    "juist": "Amsterdam",
+    "weetje": "De Nachtwacht van Rembrandt is er het beroemdste schilderij."
+  },
+  {
+    "id": "nederland-009",
+    "categorie": "Nederland",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk dier staat in het wapen van Nederland?",
+    "antwoorden": [
+      "Een leeuw",
+      "Een adelaar",
+      "Een beer",
+      "Een hert"
+    ],
+    "juist": "Een leeuw",
+    "weetje": "De tekst eronder is 'Je maintiendrai', ofwel: ik zal handhaven."
+  },
+  {
+    "id": "nederland-010",
+    "categorie": "Nederland",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welke stad heeft de Erasmusbrug?",
+    "antwoorden": [
+      "Rotterdam",
+      "Nijmegen",
+      "Arnhem",
+      "Dordrecht"
+    ],
+    "juist": "Rotterdam",
+    "weetje": "De brug heeft de bijnaam De Zwaan."
+  },
+  {
+    "id": "nederland-011",
+    "categorie": "Nederland",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "In welk jaar vond de Watersnoodramp in Zeeland plaats?",
+    "antwoorden": [
+      "1953",
+      "1947",
+      "1963",
+      "1939"
+    ],
+    "juist": "1953",
+    "weetje": "Na deze ramp werden de Deltawerken gebouwd."
+  },
+  {
+    "id": "nederland-012",
+    "categorie": "Nederland",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Wat is de hoofdstad van Drenthe?",
+    "antwoorden": [
+      "Assen",
+      "Emmen",
+      "Hoogeveen",
+      "Meppel"
+    ],
+    "juist": "Assen",
+    "weetje": "In Assen wordt elk jaar de beroemde TT voor motoren gereden."
+  },
+  {
+    "id": "nederland-013",
+    "categorie": "Nederland",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke provincie heeft de meeste inwoners?",
+    "antwoorden": [
+      "Zuid-Holland",
+      "Noord-Holland",
+      "Noord-Brabant",
+      "Gelderland"
+    ],
+    "juist": "Zuid-Holland",
+    "weetje": "Gelderland is juist de provincie met het meeste landoppervlak."
+  },
+  {
+    "id": "nederland-014",
+    "categorie": "Nederland",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoe heet de dijk tussen Noord-Holland en Friesland?",
+    "antwoorden": [
+      "De Afsluitdijk",
+      "De Houtribdijk",
+      "De Deltadijk",
+      "De Waddendijk"
+    ],
+    "juist": "De Afsluitdijk",
+    "weetje": "De Afsluitdijk is ongeveer 32 kilometer lang en werd in 1932 gesloten."
+  },
+  {
+    "id": "nederland-015",
+    "categorie": "Nederland",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke bloem hoort wereldwijd het meest bij Nederland?",
+    "antwoorden": [
+      "De tulp",
+      "De roos",
+      "De zonnebloem",
+      "De lelie"
+    ],
+    "juist": "De tulp",
+    "weetje": "De tulp kwam in de zestiende eeuw vanuit het Ottomaanse Rijk naar Nederland."
+  },
+  {
+    "id": "nederland-016",
+    "categorie": "Nederland",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke zee ligt er langs de Nederlandse kust?",
+    "antwoorden": [
+      "De Noordzee",
+      "De Oostzee",
+      "De Middellandse Zee",
+      "De Zwarte Zee"
+    ],
+    "juist": "De Noordzee",
+    "weetje": "De Noordzee is gemiddeld nog geen honderd meter diep."
+  },
+  {
+    "id": "nederland-017",
+    "categorie": "Nederland",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "In welk attractiepark woont Langnek?",
+    "antwoorden": [
+      "De Efteling",
+      "Duinrell",
+      "Walibi",
+      "Slagharen"
+    ],
+    "juist": "De Efteling",
+    "weetje": "Langnek staat al sinds de opening van het Sprookjesbos in 1952 in het park."
+  },
+  {
+    "id": "nederland-018",
+    "categorie": "Nederland",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welke plaats is beroemd om de kaasmarkt op het Waagplein?",
+    "antwoorden": [
+      "Alkmaar",
+      "Leerdam",
+      "Purmerend",
+      "Volendam"
+    ],
+    "juist": "Alkmaar",
+    "weetje": "De kaasdragers lopen met een speciaal ritme, zodat de kaas niet valt."
+  }
+]

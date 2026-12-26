@@ -1,0 +1,258 @@
+[
+  {
+    "id": "lichaam-en-gezondheid-001",
+    "categorie": "Lichaam en gezondheid",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk orgaan pompt je bloed rond?",
+    "antwoorden": [
+      "Het hart",
+      "De lever",
+      "De nieren",
+      "De longen"
+    ],
+    "juist": "Het hart",
+    "weetje": "Je hart klopt ongeveer 100.000 keer per dag."
+  },
+  {
+    "id": "lichaam-en-gezondheid-002",
+    "categorie": "Lichaam en gezondheid",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoeveel tenen hebben de meeste mensen samen aan twee voeten?",
+    "antwoorden": [
+      "10",
+      "8",
+      "12",
+      "20"
+    ],
+    "juist": "10",
+    "weetje": "Je grote teen helpt je vooral bij je evenwicht."
+  },
+  {
+    "id": "lichaam-en-gezondheid-003",
+    "categorie": "Lichaam en gezondheid",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat is het grootste orgaan van je lichaam?",
+    "antwoorden": [
+      "De huid",
+      "De lever",
+      "De darmen",
+      "De hersenen"
+    ],
+    "juist": "De huid",
+    "weetje": "De huid van een volwassene is ongeveer 1,5 tot 2 vierkante meter groot."
+  },
+  {
+    "id": "lichaam-en-gezondheid-004",
+    "categorie": "Lichaam en gezondheid",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke vitamine maakt je huid aan door zonlicht?",
+    "antwoorden": [
+      "Vitamine D",
+      "Vitamine C",
+      "Vitamine A",
+      "Vitamine K"
+    ],
+    "juist": "Vitamine D",
+    "weetje": "Vitamine D is belangrijk voor sterke botten."
+  },
+  {
+    "id": "lichaam-en-gezondheid-005",
+    "categorie": "Lichaam en gezondheid",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Waar zit het kleinste botje van je lichaam?",
+    "antwoorden": [
+      "In je oor",
+      "In je neus",
+      "In je pink",
+      "In je teen"
+    ],
+    "juist": "In je oor",
+    "weetje": "Het heet de stijgbeugel en is ongeveer 3 millimeter groot."
+  },
+  {
+    "id": "lichaam-en-gezondheid-006",
+    "categorie": "Lichaam en gezondheid",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Hoeveel tanden en kiezen heeft een volwassene met verstandskiezen meestal?",
+    "antwoorden": [
+      "32",
+      "28",
+      "30",
+      "36"
+    ],
+    "juist": "32",
+    "weetje": "Een melkgebit heeft er 20."
+  },
+  {
+    "id": "lichaam-en-gezondheid-007",
+    "categorie": "Lichaam en gezondheid",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welk orgaan maakt insuline?",
+    "antwoorden": [
+      "De alvleesklier",
+      "De lever",
+      "De milt",
+      "De schildklier"
+    ],
+    "juist": "De alvleesklier",
+    "weetje": "Insuline regelt de bloedsuiker."
+  },
+  {
+    "id": "lichaam-en-gezondheid-008",
+    "categorie": "Lichaam en gezondheid",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat laat je pupillen kleiner worden?",
+    "antwoorden": [
+      "Fel licht",
+      "Harde muziek",
+      "Koud water",
+      "Zoet eten"
+    ],
+    "juist": "Fel licht",
+    "weetje": "In het donker worden je pupillen juist groter."
+  },
+  {
+    "id": "lichaam-en-gezondheid-009",
+    "categorie": "Lichaam en gezondheid",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Wat is een normale lichaamstemperatuur ongeveer?",
+    "antwoorden": [
+      "37 graden",
+      "35 graden",
+      "39 graden",
+      "40 graden"
+    ],
+    "juist": "37 graden",
+    "weetje": "Vanaf 38 graden spreken we van koorts."
+  },
+  {
+    "id": "lichaam-en-gezondheid-010",
+    "categorie": "Lichaam en gezondheid",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk deel van je lichaam heeft geen eigen bloedvaten?",
+    "antwoorden": [
+      "Het hoornvlies",
+      "De oorlel",
+      "De lip",
+      "De tong"
+    ],
+    "juist": "Het hoornvlies",
+    "weetje": "Het hoornvlies krijgt zuurstof uit de lucht en uit traanvocht."
+  },
+  {
+    "id": "lichaam-en-gezondheid-011",
+    "categorie": "Lichaam en gezondheid",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoeveel kamers en boezems heeft het hart samen?",
+    "antwoorden": [
+      "4",
+      "2",
+      "3",
+      "6"
+    ],
+    "juist": "4",
+    "weetje": "Er zijn twee boezems en twee kamers."
+  },
+  {
+    "id": "lichaam-en-gezondheid-012",
+    "categorie": "Lichaam en gezondheid",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke bloedgroep heet de universele donor voor rode bloedcellen?",
+    "antwoorden": [
+      "O-negatief",
+      "AB-positief",
+      "A-positief",
+      "B-negatief"
+    ],
+    "juist": "O-negatief",
+    "weetje": "AB-positief kan juist van alle groepen rode bloedcellen ontvangen."
+  },
+  {
+    "id": "lichaam-en-gezondheid-013",
+    "categorie": "Lichaam en gezondheid",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wat is het langste bot van je lichaam?",
+    "antwoorden": [
+      "Het dijbeen",
+      "Het scheenbeen",
+      "Het opperarmbeen",
+      "Het borstbeen"
+    ],
+    "juist": "Het dijbeen",
+    "weetje": "Het dijbeen is ongeveer een kwart van je lengte."
+  },
+  {
+    "id": "lichaam-en-gezondheid-014",
+    "categorie": "Lichaam en gezondheid",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat gebeurt er als je kippenvel krijgt?",
+    "antwoorden": [
+      "Kleine haartjes gaan overeind staan",
+      "Je huid wordt dikker",
+      "Je botten krimpen",
+      "Je bloed bevriest"
+    ],
+    "juist": "Kleine haartjes gaan overeind staan",
+    "weetje": "Bij onze behaarde voorouders hield dat de warmte beter vast."
+  },
+  {
+    "id": "lichaam-en-gezondheid-015",
+    "categorie": "Lichaam en gezondheid",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Met welk orgaan adem je?",
+    "antwoorden": [
+      "De longen",
+      "De maag",
+      "De nieren",
+      "De lever"
+    ],
+    "juist": "De longen",
+    "weetje": "Je ademt zo'n 20.000 keer per dag in en uit."
+  },
+  {
+    "id": "lichaam-en-gezondheid-016",
+    "categorie": "Lichaam en gezondheid",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welk advies hoort bij een beroemd Engels spreekwoord over de dokter?",
+    "antwoorden": [
+      "Eet elke dag een appel",
+      "Drink elke dag thee",
+      "Slaap met een muts",
+      "Loop op blote voeten"
+    ],
+    "juist": "Eet elke dag een appel",
+    "weetje": "An apple a day keeps the doctor away."
+  }
+]

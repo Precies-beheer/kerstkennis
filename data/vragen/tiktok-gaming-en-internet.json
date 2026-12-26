@@ -1,0 +1,226 @@
+[
+  {
+    "id": "tiktok-gaming-en-internet-001",
+    "categorie": "TikTok, gaming en internet",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat is het doel van een emoji?",
+    "antwoorden": [
+      "Een gevoel of ding als plaatje tonen",
+      "Je batterij opladen",
+      "Een virus verwijderen",
+      "Je wachtwoord opslaan"
+    ],
+    "juist": "Een gevoel of ding als plaatje tonen",
+    "weetje": "Het woord komt uit het Japans: e is plaatje, moji is letterteken."
+  },
+  {
+    "id": "tiktok-gaming-en-internet-002",
+    "categorie": "TikTok, gaming en internet",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat is de naam van Mario's broer?",
+    "antwoorden": [
+      "Luigi",
+      "Wario",
+      "Toad",
+      "Yoshi"
+    ],
+    "juist": "Luigi",
+    "weetje": "Luigi draagt groen en is langer dan Mario."
+  },
+  {
+    "id": "tiktok-gaming-en-internet-003",
+    "categorie": "TikTok, gaming en internet",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat is phishing?",
+    "antwoorden": [
+      "Oplichting met nepberichten",
+      "Een visspel",
+      "Snel typen",
+      "Muziek downloaden"
+    ],
+    "juist": "Oplichting met nepberichten",
+    "weetje": "Banken vragen nooit per e-mail om je pincode."
+  },
+  {
+    "id": "tiktok-gaming-en-internet-004",
+    "categorie": "TikTok, gaming en internet",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoe heet de prinses die Mario steeds redt?",
+    "antwoorden": [
+      "Peach",
+      "Daisy",
+      "Zelda",
+      "Rosalina"
+    ],
+    "juist": "Peach",
+    "weetje": "Prinses Zelda komt uit een andere spelserie."
+  },
+  {
+    "id": "tiktok-gaming-en-internet-005",
+    "categorie": "TikTok, gaming en internet",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat betekent 'GG' na een potje gamen?",
+    "antwoorden": [
+      "Good game",
+      "Go girl",
+      "Get going",
+      "Great graphics"
+    ],
+    "juist": "Good game",
+    "weetje": "Het is een sportieve afsluiting van een wedstrijd."
+  },
+  {
+    "id": "tiktok-gaming-en-internet-006",
+    "categorie": "TikTok, gaming en internet",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Hoe heet de bekende zoekmachine met een kleurrijk logo?",
+    "antwoorden": [
+      "Google",
+      "Bing",
+      "Yahoo",
+      "DuckDuckGo"
+    ],
+    "juist": "Google",
+    "weetje": "De naam komt van googol: een 1 met honderd nullen."
+  },
+  {
+    "id": "tiktok-gaming-en-internet-007",
+    "categorie": "TikTok, gaming en internet",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk bedrijf maakt de PlayStation?",
+    "antwoorden": [
+      "Sony",
+      "Microsoft",
+      "Nintendo",
+      "Sega"
+    ],
+    "juist": "Sony",
+    "weetje": "De eerste PlayStation verscheen in 1994 in Japan."
+  },
+  {
+    "id": "tiktok-gaming-en-internet-008",
+    "categorie": "TikTok, gaming en internet",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "In welk spel zoek je een bedrieger op een ruimteschip?",
+    "antwoorden": [
+      "Among Us",
+      "Fall Guys",
+      "Roblox",
+      "Overwatch"
+    ],
+    "juist": "Among Us",
+    "weetje": "Het spel kwam uit in 2018, maar werd pas in 2020 een enorme hit."
+  },
+  {
+    "id": "tiktok-gaming-en-internet-009",
+    "categorie": "TikTok, gaming en internet",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Waar staat 'www' voor?",
+    "antwoorden": [
+      "World Wide Web",
+      "World Web Window",
+      "Wide Web World",
+      "Web Without Wires"
+    ],
+    "juist": "World Wide Web",
+    "weetje": "Tim Berners-Lee bedacht het web in 1989."
+  },
+  {
+    "id": "tiktok-gaming-en-internet-010",
+    "categorie": "TikTok, gaming en internet",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat voor wezentjes vang je in een rood-witte bal?",
+    "antwoorden": [
+      "Pokémon",
+      "Digimon",
+      "Kirby",
+      "Pikmin"
+    ],
+    "juist": "Pokémon",
+    "weetje": "Pokémon is kort voor Pocket Monsters."
+  },
+  {
+    "id": "tiktok-gaming-en-internet-011",
+    "categorie": "TikTok, gaming en internet",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Uit welk land komt het bedrijf achter TikTok?",
+    "antwoorden": [
+      "China",
+      "Verenigde Staten",
+      "Japan",
+      "Zuid-Korea"
+    ],
+    "juist": "China",
+    "weetje": "Het moederbedrijf heet ByteDance."
+  },
+  {
+    "id": "tiktok-gaming-en-internet-012",
+    "categorie": "TikTok, gaming en internet",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welk symbool staat in elk e-mailadres?",
+    "antwoorden": [
+      "Het apenstaartje",
+      "Het hekje",
+      "De ampersand",
+      "Het sterretje"
+    ],
+    "juist": "Het apenstaartje",
+    "weetje": "In het Italiaans noemen ze het teken een slak."
+  },
+  {
+    "id": "tiktok-gaming-en-internet-013",
+    "categorie": "TikTok, gaming en internet",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk blokkenspel uit 1984 werd bedacht door Aleksej Pazjitnov?",
+    "antwoorden": [
+      "Tetris",
+      "Minecraft",
+      "Jenga",
+      "Bejeweled"
+    ],
+    "juist": "Tetris",
+    "weetje": "Tetris werd wereldberoemd op de Game Boy."
+  },
+  {
+    "id": "tiktok-gaming-en-internet-014",
+    "categorie": "TikTok, gaming en internet",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat doe je met een zoekmachine?",
+    "antwoorden": [
+      "Informatie op internet vinden",
+      "Verloren sleutels opsporen",
+      "Foto's afdrukken",
+      "De wifi sneller maken"
+    ],
+    "juist": "Informatie op internet vinden",
+    "weetje": "Zet zoekwoorden tussen aanhalingstekens om op de precieze tekst te zoeken."
+  }
+]

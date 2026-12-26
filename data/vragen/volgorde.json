@@ -1,0 +1,362 @@
+[
+  {
+    "id": "volgorde-001",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "iedereen",
+    "vraag": "Van oudste naar nieuwste uitvinding",
+    "antwoorden": [
+      "Boekdrukkunst",
+      "Stoommachine",
+      "Telefoon",
+      "Televisie"
+    ],
+    "weetje": "De boekdrukkunst kwam in Europa rond 1450 op, de televisie pas in de jaren 1920."
+  },
+  {
+    "id": "volgorde-002",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "makkelijk",
+    "type": "volgorde",
+    "doelgroep": "iedereen",
+    "vraag": "Van klein naar groot",
+    "antwoorden": [
+      "Muis",
+      "Kat",
+      "Paard",
+      "Olifant"
+    ],
+    "weetje": "Een olifant weegt net zoveel als een paar honderdduizend muizen."
+  },
+  {
+    "id": "volgorde-003",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "makkelijk",
+    "type": "volgorde",
+    "doelgroep": "iedereen",
+    "vraag": "Van dichtst bij de zon naar verst",
+    "antwoorden": [
+      "Mercurius",
+      "Aarde",
+      "Jupiter",
+      "Neptunus"
+    ],
+    "weetje": "Neptunus doet er 165 jaar over om één rondje te draaien."
+  },
+  {
+    "id": "volgorde-004",
+    "categorie": "TikTok, gaming en internet",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "volwassen",
+    "vraag": "Van oudste naar nieuwste sociale app",
+    "antwoorden": [
+      "Facebook",
+      "WhatsApp",
+      "Instagram",
+      "Snapchat"
+    ],
+    "weetje": "Ze komen uit 2004, 2009, 2010 en 2011."
+  },
+  {
+    "id": "volgorde-005",
+    "categorie": "Vroeger versus nu",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "oud",
+    "vraag": "Van laagste naar hoogste waarde",
+    "antwoorden": [
+      "Stuiver",
+      "Dubbeltje",
+      "Kwartje",
+      "Rijksdaalder"
+    ],
+    "weetje": "5 cent, 10 cent, 25 cent en 2,50 gulden."
+  },
+  {
+    "id": "volgorde-006",
+    "categorie": "Nederlandse tradities",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "iedereen",
+    "vraag": "Van vroeg naar laat in het jaar",
+    "antwoorden": [
+      "Valentijnsdag",
+      "Koningsdag",
+      "Dierendag",
+      "Sinterklaas"
+    ],
+    "weetje": "14 februari, 27 april, 4 oktober en 5 december."
+  },
+  {
+    "id": "volgorde-007",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "oud",
+    "vraag": "Van eerste naar laatste Nederlandse vorst",
+    "antwoorden": [
+      "Wilhelmina",
+      "Juliana",
+      "Beatrix",
+      "Willem-Alexander"
+    ],
+    "weetje": "Samen zijn ze al sinds 1890 aan de beurt."
+  },
+  {
+    "id": "volgorde-008",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "iedereen",
+    "vraag": "Van laagste naar hoogste gebouw",
+    "antwoorden": [
+      "Domtoren",
+      "Eiffeltoren",
+      "Empire State Building",
+      "Burj Khalifa"
+    ],
+    "weetje": "De Burj Khalifa is ruim zeven keer zo hoog als de Domtoren."
+  },
+  {
+    "id": "volgorde-009",
+    "categorie": "Muziek",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "volwassen",
+    "vraag": "Van oudste naar nieuwste geluidsdrager",
+    "antwoorden": [
+      "Langspeelplaat",
+      "Cassettebandje",
+      "Cd",
+      "Mp3-speler"
+    ],
+    "weetje": "De lp kwam uit in 1948, de cassette in 1963 en de cd in 1982."
+  },
+  {
+    "id": "volgorde-010",
+    "categorie": "TikTok, gaming en internet",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "jong",
+    "vraag": "Van oudste naar nieuwste spel",
+    "antwoorden": [
+      "Tetris",
+      "Minecraft",
+      "Fortnite",
+      "Among Us"
+    ],
+    "weetje": "1984, 2011, 2017 en 2018."
+  },
+  {
+    "id": "volgorde-011",
+    "categorie": "Disney en animatiefilms",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "jong",
+    "vraag": "Van oudste naar nieuwste film",
+    "antwoorden": [
+      "Sneeuwwitje",
+      "De Leeuwenkoning",
+      "Finding Nemo",
+      "Frozen"
+    ],
+    "weetje": "1937, 1994, 2003 en 2013."
+  },
+  {
+    "id": "volgorde-012",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "makkelijk",
+    "type": "volgorde",
+    "doelgroep": "iedereen",
+    "vraag": "Van minste naar meeste poten",
+    "antwoorden": [
+      "Vogel",
+      "Hond",
+      "Mier",
+      "Spin"
+    ],
+    "weetje": "2, 4, 6 en 8 poten."
+  },
+  {
+    "id": "volgorde-013",
+    "categorie": "Nederland",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "iedereen",
+    "vraag": "Van noord naar zuid in Nederland",
+    "antwoorden": [
+      "Groningen",
+      "Zwolle",
+      "Utrecht",
+      "Maastricht"
+    ],
+    "weetje": "Tussen Groningen en Maastricht is het ruim 300 kilometer rijden."
+  },
+  {
+    "id": "volgorde-014",
+    "categorie": "Algemene kennis",
+    "moeilijkheid": "makkelijk",
+    "type": "volgorde",
+    "doelgroep": "iedereen",
+    "vraag": "Van kort naar lang",
+    "antwoorden": [
+      "Seconde",
+      "Uur",
+      "Etmaal",
+      "Decennium"
+    ],
+    "weetje": "Een decennium duurt tien jaar."
+  },
+  {
+    "id": "volgorde-015",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "iedereen",
+    "vraag": "Van vroeg naar laat in de geschiedenis",
+    "antwoorden": [
+      "Farao's in Egypte",
+      "Romeinse keizers",
+      "Ridders in kastelen",
+      "Eerste maanlanding"
+    ],
+    "weetje": "Tussen de grote piramide en de maanlanding zit ongeveer 4.500 jaar."
+  },
+  {
+    "id": "volgorde-016",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "moeilijk",
+    "type": "volgorde",
+    "doelgroep": "iedereen",
+    "vraag": "Van klein naar groot land",
+    "antwoorden": [
+      "Vaticaanstad",
+      "Luxemburg",
+      "Nederland",
+      "Frankrijk"
+    ],
+    "weetje": "Frankrijk past ruim dertien keer om Nederland heen."
+  },
+  {
+    "id": "volgorde-017",
+    "categorie": "Dieren en natuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "iedereen",
+    "vraag": "Van langzaam naar snel",
+    "antwoorden": [
+      "Slak",
+      "Mens te voet",
+      "Paard in galop",
+      "Jachtluipaard"
+    ],
+    "weetje": "Een slak doet al gauw meer dan een week over één kilometer."
+  },
+  {
+    "id": "volgorde-018",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "iedereen",
+    "vraag": "Van weinig naar veel spelers per team op het veld",
+    "antwoorden": [
+      "Tennis enkelspel",
+      "Basketbal",
+      "Volleybal",
+      "Voetbal"
+    ],
+    "weetje": "1, 5, 6 en 11 spelers."
+  },
+  {
+    "id": "volgorde-019",
+    "categorie": "Geschiedenis",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "volwassen",
+    "vraag": "Van oudste naar nieuwste gebeurtenis",
+    "antwoorden": [
+      "Val van de Berlijnse Muur",
+      "Invoering van eurobiljetten",
+      "Troonswisseling naar Willem-Alexander",
+      "Coronalockdown"
+    ],
+    "weetje": "1989, 2002, 2013 en 2020."
+  },
+  {
+    "id": "volgorde-020",
+    "categorie": "Nederlandse televisieprogramma's",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "oud",
+    "vraag": "Van oudste naar nieuwste Nederlandse tv-hit",
+    "antwoorden": [
+      "Swiebertje",
+      "Fabeltjeskrant",
+      "Sesamstraat in Nederland",
+      "Goede Tijden, Slechte Tijden"
+    ],
+    "weetje": "Ze begonnen in 1955, 1968, 1976 en 1990."
+  },
+  {
+    "id": "volgorde-021",
+    "categorie": "Wetenschap en technologie",
+    "moeilijkheid": "makkelijk",
+    "type": "volgorde",
+    "doelgroep": "jong",
+    "vraag": "Van koud naar heet",
+    "antwoorden": [
+      "IJsklontje",
+      "Lichaam van een mens",
+      "Kokend water",
+      "Oppervlak van de zon"
+    ],
+    "weetje": "Het oppervlak van de zon is ongeveer 5.500 graden."
+  },
+  {
+    "id": "volgorde-022",
+    "categorie": "Algemene kennis",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "iedereen",
+    "vraag": "Van klein naar groot aantal",
+    "antwoorden": [
+      "Een paar",
+      "Een half dozijn",
+      "Een dozijn",
+      "Een gros"
+    ],
+    "weetje": "2, 6, 12 en 144."
+  },
+  {
+    "id": "volgorde-023",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "gemiddeld",
+    "type": "volgorde",
+    "doelgroep": "volwassen",
+    "vraag": "Van licht naar zwaar",
+    "antwoorden": [
+      "Tafeltennisbal",
+      "Tennisbal",
+      "Voetbal",
+      "Bowlingbal"
+    ],
+    "weetje": "Een tafeltennisbal weegt maar 2,7 gram."
+  },
+  {
+    "id": "volgorde-024",
+    "categorie": "Muziek",
+    "moeilijkheid": "moeilijk",
+    "type": "volgorde",
+    "doelgroep": "volwassen",
+    "vraag": "Van oudste naar nieuwste artiest qua eerste hit",
+    "antwoorden": [
+      "Elvis Presley",
+      "ABBA",
+      "Spice Girls",
+      "Billie Eilish"
+    ],
+    "weetje": "Elvis brak door in de jaren 50, Billie Eilish pas ruim zestig jaar later."
+  }
+]

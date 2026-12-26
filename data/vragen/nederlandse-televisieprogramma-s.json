@@ -1,0 +1,242 @@
+[
+  {
+    "id": "nederlandse-televisieprogramma-s-001",
+    "categorie": "Nederlandse televisieprogramma's",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "In welk programma moet je een saboteur ontmaskeren?",
+    "antwoorden": [
+      "Wie is de Mol?",
+      "Expeditie Robinson",
+      "De Slimste Mens",
+      "Kamp van Koningsbrugge"
+    ],
+    "juist": "Wie is de Mol?",
+    "weetje": "Wie is de Mol? begon in 1999."
+  },
+  {
+    "id": "nederlandse-televisieprogramma-s-002",
+    "categorie": "Nederlandse televisieprogramma's",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoe heet het nieuwsprogramma voor kinderen?",
+    "antwoorden": [
+      "Jeugdjournaal",
+      "Klokhuis",
+      "Willem Wever",
+      "Zappsport"
+    ],
+    "juist": "Jeugdjournaal",
+    "weetje": "Het Jeugdjournaal begon in 1981."
+  },
+  {
+    "id": "nederlandse-televisieprogramma-s-003",
+    "categorie": "Nederlandse televisieprogramma's",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wat is Kinderen voor Kinderen?",
+    "antwoorden": [
+      "Een kinderkoor",
+      "Een clown",
+      "Een poppenspeler",
+      "Een buikspreker"
+    ],
+    "juist": "Een kinderkoor",
+    "weetje": "Het eerste album kwam uit in 1980."
+  },
+  {
+    "id": "nederlandse-televisieprogramma-s-004",
+    "categorie": "Nederlandse televisieprogramma's",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Hoe heet de chaotische familie in de villawijk Zonnedael?",
+    "antwoorden": [
+      "Flodder",
+      "Doorzon",
+      "Kegge",
+      "Bellemans"
+    ],
+    "juist": "Flodder",
+    "weetje": "De wijk Zonnedael bestaat niet echt."
+  },
+  {
+    "id": "nederlandse-televisieprogramma-s-005",
+    "categorie": "Nederlandse televisieprogramma's",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "In welk programma zoeken boeren een partner?",
+    "antwoorden": [
+      "Boer zoekt Vrouw",
+      "Ik Vertrek",
+      "Hello Goodbye",
+      "Memories"
+    ],
+    "juist": "Boer zoekt Vrouw",
+    "weetje": "Yvon Jaspers is het bekendste gezicht van het programma."
+  },
+  {
+    "id": "nederlandse-televisieprogramma-s-006",
+    "categorie": "Nederlandse televisieprogramma's",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Hoe heette de vogel van Sesamstraat in Nederland?",
+    "antwoorden": [
+      "Pino",
+      "Tommie",
+      "Ieniemienie",
+      "Purk"
+    ],
+    "juist": "Pino",
+    "weetje": "Pino is blauw, terwijl de Amerikaanse Big Bird geel is."
+  },
+  {
+    "id": "nederlandse-televisieprogramma-s-007",
+    "categorie": "Nederlandse televisieprogramma's",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wie speelde Swiebertje?",
+    "antwoorden": [
+      "Joop Doderer",
+      "Ko van Dijk",
+      "Piet Römer",
+      "Johnny Kraaijkamp"
+    ],
+    "juist": "Joop Doderer",
+    "weetje": "Saartje schonk hem altijd koffie in."
+  },
+  {
+    "id": "nederlandse-televisieprogramma-s-008",
+    "categorie": "Nederlandse televisieprogramma's",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke rechercheur werd gespeeld door Piet Römer?",
+    "antwoorden": [
+      "De Cock",
+      "Maigret",
+      "Vledder",
+      "Van der Valk"
+    ],
+    "juist": "De Cock",
+    "weetje": "Hij stelde zich altijd voor als De Cock, met ceeooceekaa, in de serie Baantjer."
+  },
+  {
+    "id": "nederlandse-televisieprogramma-s-009",
+    "categorie": "Nederlandse televisieprogramma's",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "In welk programma bakken amateurs in een grote tent?",
+    "antwoorden": [
+      "Heel Holland Bakt",
+      "Smaakt naar Meer",
+      "Koffietijd",
+      "Masterchef"
+    ],
+    "juist": "Heel Holland Bakt",
+    "weetje": "Het programma is gebaseerd op The Great British Bake Off."
+  },
+  {
+    "id": "nederlandse-televisieprogramma-s-010",
+    "categorie": "Nederlandse televisieprogramma's",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk programma legt al jaren uit hoe dingen werken voor kinderen?",
+    "antwoorden": [
+      "Het Klokhuis",
+      "Spoorloos",
+      "Zembla",
+      "Kassa"
+    ],
+    "juist": "Het Klokhuis",
+    "weetje": "Het Klokhuis begon in 1988."
+  },
+  {
+    "id": "nederlandse-televisieprogramma-s-011",
+    "categorie": "Nederlandse televisieprogramma's",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Hoe heette de fabeltjeskrant-uil die het verhaal voorlas?",
+    "antwoorden": [
+      "Meneer de Uil",
+      "Oehoeboeroe",
+      "Professor Uil",
+      "Ome Uil"
+    ],
+    "juist": "Meneer de Uil",
+    "weetje": "Hij sloot af met 'Oogjes dicht en snaveltjes toe'."
+  },
+  {
+    "id": "nederlandse-televisieprogramma-s-012",
+    "categorie": "Nederlandse televisieprogramma's",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Wat zag je bij Ter land, ter zee en in de lucht?",
+    "antwoorden": [
+      "Zelfgebouwde, gekke voertuigen",
+      "Nieuwe vliegtuigen",
+      "Vissersboten in de storm",
+      "Verre rondreizen"
+    ],
+    "juist": "Zelfgebouwde, gekke voertuigen",
+    "weetje": "Deelnemers moesten vaak de bel luiden voordat ze in het water vielen."
+  },
+  {
+    "id": "nederlandse-televisieprogramma-s-013",
+    "categorie": "Nederlandse televisieprogramma's",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk talentenprogramma met draaiende stoelen komt oorspronkelijk uit Nederland?",
+    "antwoorden": [
+      "The Voice",
+      "Idols",
+      "X Factor",
+      "Got Talent"
+    ],
+    "juist": "The Voice",
+    "weetje": "John de Mol bedacht The Voice of Holland, dat in 2010 begon."
+  },
+  {
+    "id": "nederlandse-televisieprogramma-s-014",
+    "categorie": "Nederlandse televisieprogramma's",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welk Nederlands realityprogramma met camera's in huis werd een wereldhit?",
+    "antwoorden": [
+      "Big Brother",
+      "De Bus",
+      "Utopia",
+      "Temptation Island"
+    ],
+    "juist": "Big Brother",
+    "weetje": "De eerste uitzending was in 1999."
+  },
+  {
+    "id": "nederlandse-televisieprogramma-s-015",
+    "categorie": "Nederlandse televisieprogramma's",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "In welk programma vielen miljoenen stenen achter elkaar om?",
+    "antwoorden": [
+      "Domino Day",
+      "Wedden Dat..?",
+      "Zeskamp",
+      "Willem Ruis Show"
+    ],
+    "juist": "Domino Day",
+    "weetje": "Domino Day werd uitgezonden tussen 1998 en 2009."
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "de-jaren-80-en-90-001",
+    "categorie": "De jaren 80 en 90",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welk digitaal huisdier moest je in de jaren 90 voeren met knopjes?",
+    "antwoorden": [
+      "Tamagotchi",
+      "Furby",
+      "Pokémon",
+      "Gizmo"
+    ],
+    "juist": "Tamagotchi",
+    "weetje": "De Tamagotchi kwam in 1996 uit in Japan."
+  },
+  {
+    "id": "de-jaren-80-en-90-002",
+    "categorie": "De jaren 80 en 90",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Waar speelde je een videoband op af?",
+    "antwoorden": [
+      "Een videorecorder",
+      "Een platenspeler",
+      "Een cd-speler",
+      "Een fax"
+    ],
+    "juist": "Een videorecorder",
+    "weetje": "De bekendste videobanden waren van het type VHS."
+  },
+  {
+    "id": "de-jaren-80-en-90-003",
+    "categorie": "De jaren 80 en 90",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke kubus met gekleurde vlakjes was een rage in de jaren 80?",
+    "antwoorden": [
+      "Rubiks kubus",
+      "Tetris",
+      "Mikado",
+      "Mastermind"
+    ],
+    "juist": "Rubiks kubus",
+    "weetje": "De bedenker was de Hongaar Ernő Rubik."
+  },
+  {
+    "id": "de-jaren-80-en-90-004",
+    "categorie": "De jaren 80 en 90",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Wat verzamelden kinderen in de jaren 90 uit zakken chips?",
+    "antwoorden": [
+      "Flippo's",
+      "Knikkers",
+      "Postzegels",
+      "Sleutelhangers"
+    ],
+    "juist": "Flippo's",
+    "weetje": "De flippo's zaten vanaf 1995 in de zakken van Smiths."
+  },
+  {
+    "id": "de-jaren-80-en-90-005",
+    "categorie": "De jaren 80 en 90",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welke gele spelfiguur eet bolletjes in een doolhof?",
+    "antwoorden": [
+      "Pac-Man",
+      "Mario",
+      "Kirby",
+      "Bomberman"
+    ],
+    "juist": "Pac-Man",
+    "weetje": "Pac-Man verscheen in 1980 in de speelhallen."
+  },
+  {
+    "id": "de-jaren-80-en-90-006",
+    "categorie": "De jaren 80 en 90",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke groep zong Wannabe?",
+    "antwoorden": [
+      "Spice Girls",
+      "Destiny's Child",
+      "All Saints",
+      "TLC"
+    ],
+    "juist": "Spice Girls",
+    "weetje": "De vijf Spice Girls braken door in 1996."
+  },
+  {
+    "id": "de-jaren-80-en-90-007",
+    "categorie": "De jaren 80 en 90",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welke kernramp vond plaats in 1986?",
+    "antwoorden": [
+      "Tsjernobyl",
+      "Fukushima",
+      "Three Mile Island",
+      "Windscale"
+    ],
+    "juist": "Tsjernobyl",
+    "weetje": "In Nederland mochten koeien daarna even niet in de wei."
+  },
+  {
+    "id": "de-jaren-80-en-90-008",
+    "categorie": "De jaren 80 en 90",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke Nederlandse band zong Is Dit Alles?",
+    "antwoorden": [
+      "Doe Maar",
+      "Het Goede Doel",
+      "Frank Boeijen Groep",
+      "Normaal"
+    ],
+    "juist": "Doe Maar",
+    "weetje": "De band kleurde de jaren 80 felroze en groen."
+  },
+  {
+    "id": "de-jaren-80-en-90-009",
+    "categorie": "De jaren 80 en 90",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk schaap was het eerste gekloonde zoogdier uit een volwassen cel?",
+    "antwoorden": [
+      "Dolly",
+      "Molly",
+      "Polly",
+      "Shaun"
+    ],
+    "juist": "Dolly",
+    "weetje": "Dolly werd geboren in 1996 in Schotland."
+  },
+  {
+    "id": "de-jaren-80-en-90-010",
+    "categorie": "De jaren 80 en 90",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "In welk jaar werd Beatrix koningin?",
+    "antwoorden": [
+      "1980",
+      "1975",
+      "1984",
+      "1990"
+    ],
+    "juist": "1980",
+    "weetje": "Ze trad af in 2013."
+  },
+  {
+    "id": "de-jaren-80-en-90-011",
+    "categorie": "De jaren 80 en 90",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke telefoonmaker maakte de 3210 met het spelletje Snake?",
+    "antwoorden": [
+      "Nokia",
+      "Motorola",
+      "Ericsson",
+      "Siemens"
+    ],
+    "juist": "Nokia",
+    "weetje": "De Nokia 3210 kwam uit in 1999."
+  },
+  {
+    "id": "de-jaren-80-en-90-012",
+    "categorie": "De jaren 80 en 90",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welk Nederlands internetproject begon in 1994 in Amsterdam?",
+    "antwoorden": [
+      "De Digitale Stad",
+      "Hyves",
+      "Ilse",
+      "Startpagina"
+    ],
+    "juist": "De Digitale Stad",
+    "weetje": "Het project gaf veel mensen hun eerste stukje internet."
+  },
+  {
+    "id": "de-jaren-80-en-90-013",
+    "categorie": "De jaren 80 en 90",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welk concert voor Afrika werd in 1985 wereldwijd uitgezonden?",
+    "antwoorden": [
+      "Live Aid",
+      "Woodstock",
+      "Band on the Run",
+      "Night of the Proms"
+    ],
+    "juist": "Live Aid",
+    "weetje": "Queen gaf er een legendarisch optreden."
+  },
+  {
+    "id": "de-jaren-80-en-90-014",
+    "categorie": "De jaren 80 en 90",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke harige sprekende pop met grote ogen was een hit eind jaren 90?",
+    "antwoorden": [
+      "Furby",
+      "Barbie",
+      "Action Man",
+      "Baby Born"
+    ],
+    "juist": "Furby",
+    "weetje": "Een Furby sprak eerst zijn eigen taaltje: Furbish."
+  },
+  {
+    "id": "de-jaren-80-en-90-015",
+    "categorie": "De jaren 80 en 90",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Met welk apparaat van Nintendo speelden kinderen vanaf 1990 onderweg?",
+    "antwoorden": [
+      "De Game Boy",
+      "De Xbox",
+      "De iPad",
+      "De Walkman"
+    ],
+    "juist": "De Game Boy",
+    "weetje": "De Game Boy kwam in 1989 uit in Japan en in 1990 in Europa."
+  }
+]

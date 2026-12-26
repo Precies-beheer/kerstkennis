@@ -1,0 +1,226 @@
+[
+  {
+    "id": "moderne-popcultuur-001",
+    "categorie": "Moderne popcultuur",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welke kleur is vooral verbonden aan Barbie?",
+    "antwoorden": [
+      "Roze",
+      "Groen",
+      "Oranje",
+      "Grijs"
+    ],
+    "juist": "Roze",
+    "weetje": "De Barbiefilm uit 2023 gebruikte heel veel roze verf."
+  },
+  {
+    "id": "moderne-popcultuur-002",
+    "categorie": "Moderne popcultuur",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Met welke app stuur je in Nederland de meeste berichtjes?",
+    "antwoorden": [
+      "WhatsApp",
+      "Telegram",
+      "Signal",
+      "Skype"
+    ],
+    "juist": "WhatsApp",
+    "weetje": "WhatsApp bestaat sinds 2009."
+  },
+  {
+    "id": "moderne-popcultuur-003",
+    "categorie": "Moderne popcultuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat is een 'selfie'?",
+    "antwoorden": [
+      "Een foto die je van jezelf maakt",
+      "Een videogesprek",
+      "Een soort hoed",
+      "Een korte dans"
+    ],
+    "juist": "Een foto die je van jezelf maakt",
+    "weetje": "Oxford koos 'selfie' in 2013 tot woord van het jaar."
+  },
+  {
+    "id": "moderne-popcultuur-004",
+    "categorie": "Moderne popcultuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welke zangeres zong Bad Guy?",
+    "antwoorden": [
+      "Billie Eilish",
+      "Olivia Rodrigo",
+      "Dua Lipa",
+      "Rihanna"
+    ],
+    "juist": "Billie Eilish",
+    "weetje": "Ze maakt veel muziek samen met haar broer Finneas."
+  },
+  {
+    "id": "moderne-popcultuur-005",
+    "categorie": "Moderne popcultuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Op welke streamingdienst staat Squid Game?",
+    "antwoorden": [
+      "Netflix",
+      "Disney+",
+      "HBO Max",
+      "Videoland"
+    ],
+    "juist": "Netflix",
+    "weetje": "Squid Game komt uit Zuid-Korea en begon in 2021."
+  },
+  {
+    "id": "moderne-popcultuur-006",
+    "categorie": "Moderne popcultuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat is BTS?",
+    "antwoorden": [
+      "Een Zuid-Koreaanse popgroep",
+      "Een treinmaatschappij",
+      "Een videogame",
+      "Een kledingmerk"
+    ],
+    "juist": "Een Zuid-Koreaanse popgroep",
+    "weetje": "Hun fans heten ARMY."
+  },
+  {
+    "id": "moderne-popcultuur-007",
+    "categorie": "Moderne popcultuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat doet een influencer vooral?",
+    "antwoorden": [
+      "Volgers beïnvloeden via sociale media",
+      "Griepprikken geven",
+      "Water zuiveren",
+      "Computers repareren"
+    ],
+    "juist": "Volgers beïnvloeden via sociale media",
+    "weetje": "Betaalde reclame moet duidelijk als reclame worden gemeld."
+  },
+  {
+    "id": "moderne-popcultuur-008",
+    "categorie": "Moderne popcultuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welk Nederlands dj-talent uit Breda heet eigenlijk Tijs Verwest?",
+    "antwoorden": [
+      "Tiësto",
+      "Armin van Buuren",
+      "Hardwell",
+      "Martin Garrix"
+    ],
+    "juist": "Tiësto",
+    "weetje": "Hij draaide in 2004 bij de opening van de Olympische Spelen."
+  },
+  {
+    "id": "moderne-popcultuur-009",
+    "categorie": "Moderne popcultuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat bekijk je als je 'bingewatcht'?",
+    "antwoorden": [
+      "Veel afleveringen achter elkaar",
+      "Alleen de aftiteling",
+      "Een film zonder geluid",
+      "Een wedstrijd in slow motion"
+    ],
+    "juist": "Veel afleveringen achter elkaar",
+    "weetje": "Het woord betekent letterlijk zoiets als vreetkijken."
+  },
+  {
+    "id": "moderne-popcultuur-010",
+    "categorie": "Moderne popcultuur",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke Nederlandse dj maakte Animals toen hij 17 was?",
+    "antwoorden": [
+      "Martin Garrix",
+      "Afrojack",
+      "Oliver Heldens",
+      "Don Diablo"
+    ],
+    "juist": "Martin Garrix",
+    "weetje": "Animals werd in 2013 een wereldhit."
+  },
+  {
+    "id": "moderne-popcultuur-011",
+    "categorie": "Moderne popcultuur",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welke gele wezentjes werken voor Gru?",
+    "antwoorden": [
+      "Minions",
+      "Smurfen",
+      "Teletubbies",
+      "Emoji's"
+    ],
+    "juist": "Minions",
+    "weetje": "Ze zijn dol op bananen."
+  },
+  {
+    "id": "moderne-popcultuur-012",
+    "categorie": "Moderne popcultuur",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat betekent 'LOL' in een appje?",
+    "antwoorden": [
+      "Hardop lachen",
+      "Tot later",
+      "Geen idee",
+      "Veel liefs"
+    ],
+    "juist": "Hardop lachen",
+    "weetje": "Het is kort voor 'laughing out loud'."
+  },
+  {
+    "id": "moderne-popcultuur-013",
+    "categorie": "Moderne popcultuur",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke Engelse prins trouwde in 2018 met Meghan Markle?",
+    "antwoorden": [
+      "Harry",
+      "William",
+      "Edward",
+      "Andrew"
+    ],
+    "juist": "Harry",
+    "weetje": "De bruiloft was op Windsor Castle."
+  },
+  {
+    "id": "moderne-popcultuur-014",
+    "categorie": "Moderne popcultuur",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welke tovenaarsleerling heeft een bliksemlitteken?",
+    "antwoorden": [
+      "Harry Potter",
+      "Merlijn",
+      "Gandalf",
+      "Percy Jackson"
+    ],
+    "juist": "Harry Potter",
+    "weetje": "De eerste roman verscheen in 1997."
+  }
+]

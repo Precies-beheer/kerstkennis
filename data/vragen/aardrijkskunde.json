@@ -1,0 +1,290 @@
+[
+  {
+    "id": "aardrijkskunde-001",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat is de hoofdstad van Frankrijk?",
+    "antwoorden": [
+      "Parijs",
+      "Lyon",
+      "Marseille",
+      "Nice"
+    ],
+    "juist": "Parijs",
+    "weetje": "De bijnaam van Parijs is de Lichtstad."
+  },
+  {
+    "id": "aardrijkskunde-002",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Op welk werelddeel ligt Egypte grotendeels?",
+    "antwoorden": [
+      "Afrika",
+      "Azië",
+      "Europa",
+      "Zuid-Amerika"
+    ],
+    "juist": "Afrika",
+    "weetje": "Het schiereiland Sinaï van Egypte ligt in Azië."
+  },
+  {
+    "id": "aardrijkskunde-003",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk land heeft de vorm van een laars?",
+    "antwoorden": [
+      "Italië",
+      "Spanje",
+      "Griekenland",
+      "Portugal"
+    ],
+    "juist": "Italië",
+    "weetje": "Sicilië lijkt op de bal waar de laars tegenaan trapt."
+  },
+  {
+    "id": "aardrijkskunde-004",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat is de grootste oceaan?",
+    "antwoorden": [
+      "De Grote of Stille Oceaan",
+      "De Atlantische Oceaan",
+      "De Indische Oceaan",
+      "De Noordelijke IJszee"
+    ],
+    "juist": "De Grote of Stille Oceaan",
+    "weetje": "De Stille Oceaan is groter dan al het land op aarde bij elkaar."
+  },
+  {
+    "id": "aardrijkskunde-005",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat is de hoofdstad van Australië?",
+    "antwoorden": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Perth"
+    ],
+    "juist": "Canberra",
+    "weetje": "Canberra werd speciaal gebouwd als compromis tussen Sydney en Melbourne."
+  },
+  {
+    "id": "aardrijkskunde-006",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk land heeft een esdoornblad op de vlag?",
+    "antwoorden": [
+      "Canada",
+      "Zwitserland",
+      "Finland",
+      "Ierland"
+    ],
+    "juist": "Canada",
+    "weetje": "Canada kreeg deze vlag pas in 1965."
+  },
+  {
+    "id": "aardrijkskunde-007",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Wat is de hoofdstad van Turkije?",
+    "antwoorden": [
+      "Ankara",
+      "Istanbul",
+      "Izmir",
+      "Antalya"
+    ],
+    "juist": "Ankara",
+    "weetje": "Istanbul is wel de grootste stad van het land."
+  },
+  {
+    "id": "aardrijkskunde-008",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "In welk land ligt de Kilimanjaro?",
+    "antwoorden": [
+      "Tanzania",
+      "Kenia",
+      "Ethiopië",
+      "Zuid-Afrika"
+    ],
+    "juist": "Tanzania",
+    "weetje": "De Kilimanjaro is met 5.895 meter de hoogste berg van Afrika."
+  },
+  {
+    "id": "aardrijkskunde-009",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat is het kleinste land ter wereld?",
+    "antwoorden": [
+      "Vaticaanstad",
+      "Monaco",
+      "San Marino",
+      "Liechtenstein"
+    ],
+    "juist": "Vaticaanstad",
+    "weetje": "Vaticaanstad is maar ongeveer een halve vierkante kilometer groot."
+  },
+  {
+    "id": "aardrijkskunde-010",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk land heeft de meeste inwoners van deze vier?",
+    "antwoorden": [
+      "India",
+      "Verenigde Staten",
+      "Brazilië",
+      "Rusland"
+    ],
+    "juist": "India",
+    "weetje": "In 2023 haalde India volgens de Verenigde Naties China in."
+  },
+  {
+    "id": "aardrijkskunde-011",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke rivier stroomt door Londen?",
+    "antwoorden": [
+      "De Theems",
+      "De Seine",
+      "De Donau",
+      "De Taag"
+    ],
+    "juist": "De Theems",
+    "weetje": "De Seine stroomt door Parijs."
+  },
+  {
+    "id": "aardrijkskunde-012",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat is de hoofdstad van Canada?",
+    "antwoorden": [
+      "Ottawa",
+      "Toronto",
+      "Vancouver",
+      "Montreal"
+    ],
+    "juist": "Ottawa",
+    "weetje": "Koningin Victoria koos Ottawa in 1857 als hoofdstad."
+  },
+  {
+    "id": "aardrijkskunde-013",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Hoeveel buurlanden heeft Portugal?",
+    "antwoorden": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "juist": "1",
+    "weetje": "Portugal grenst alleen aan Spanje en aan de oceaan."
+  },
+  {
+    "id": "aardrijkskunde-014",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk land is qua oppervlakte het grootst na Rusland?",
+    "antwoorden": [
+      "Canada",
+      "China",
+      "Verenigde Staten",
+      "Brazilië"
+    ],
+    "juist": "Canada",
+    "weetje": "Canada heeft ook de langste kustlijn van alle landen."
+  },
+  {
+    "id": "aardrijkskunde-015",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Hoe heette Istanbul vroeger?",
+    "antwoorden": [
+      "Constantinopel",
+      "Alexandrië",
+      "Babylon",
+      "Carthago"
+    ],
+    "juist": "Constantinopel",
+    "weetje": "Nog daarvoor heette de stad Byzantium."
+  },
+  {
+    "id": "aardrijkskunde-016",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "In welk land staat de scheve toren van Pisa?",
+    "antwoorden": [
+      "Italië",
+      "Spanje",
+      "Frankrijk",
+      "Griekenland"
+    ],
+    "juist": "Italië",
+    "weetje": "De toren begon al tijdens de bouw te zakken."
+  },
+  {
+    "id": "aardrijkskunde-017",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk land ligt direct ten oosten van Nederland?",
+    "antwoorden": [
+      "Duitsland",
+      "België",
+      "Denemarken",
+      "Polen"
+    ],
+    "juist": "Duitsland",
+    "weetje": "De grens met Duitsland is ongeveer 570 kilometer lang."
+  },
+  {
+    "id": "aardrijkskunde-018",
+    "categorie": "Aardrijkskunde",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welke vlag heeft een rode cirkel op een wit vlak?",
+    "antwoorden": [
+      "Japan",
+      "Turkije",
+      "China",
+      "Zwitserland"
+    ],
+    "juist": "Japan",
+    "weetje": "De cirkel stelt de zon voor."
+  }
+]

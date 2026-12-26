@@ -1,0 +1,19 @@
+# Voorbeeld voor een eigen subdomein met HTTPS. Zet in .env: TRUST_PROXY=1 en PUBLIC_URL=https://kerst.voorbeeld.nl
+server {
+    listen 443 ssl;
+    server_name kerst.voorbeeld.nl;
+    ssl_certificate     /etc/letsencrypt/live/kerst.voorbeeld.nl/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/kerst.voorbeeld.nl/privkey.pem;
+
+    location / {
+        proxy_pass http://127.0.0.1:3090;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_read_timeout 120s;
+    }
+}
+# Caddy doet hetzelfde met:   kerst.voorbeeld.nl { reverse_proxy 127.0.0.1:3090 }

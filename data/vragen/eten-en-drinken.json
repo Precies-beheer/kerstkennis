@@ -1,0 +1,290 @@
+[
+  {
+    "id": "eten-en-drinken-001",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Van welke vrucht wordt guacamole gemaakt?",
+    "antwoorden": [
+      "Avocado",
+      "Komkommer",
+      "Kiwi",
+      "Limoen"
+    ],
+    "juist": "Avocado",
+    "weetje": "Botanisch gezien is een avocado een bes."
+  },
+  {
+    "id": "eten-en-drinken-002",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Uit welk land komt pizza oorspronkelijk?",
+    "antwoorden": [
+      "Italië",
+      "Griekenland",
+      "Verenigde Staten",
+      "Turkije"
+    ],
+    "juist": "Italië",
+    "weetje": "De moderne pizza ontstond in Napels."
+  },
+  {
+    "id": "eten-en-drinken-003",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Waarvan wordt friet gemaakt?",
+    "antwoorden": [
+      "Aardappel",
+      "Maïs",
+      "Rijst",
+      "Wortel"
+    ],
+    "juist": "Aardappel",
+    "weetje": "In Nederland eindigt de discussie nooit: is het friet of patat?"
+  },
+  {
+    "id": "eten-en-drinken-004",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke noot zit in marsepein?",
+    "antwoorden": [
+      "Amandel",
+      "Hazelnoot",
+      "Walnoot",
+      "Cashewnoot"
+    ],
+    "juist": "Amandel",
+    "weetje": "Banketbakkersspijs bestaat ook uit amandelen en suiker."
+  },
+  {
+    "id": "eten-en-drinken-005",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welke groenten zitten naast aardappel in hutspot?",
+    "antwoorden": [
+      "Wortel en ui",
+      "Spinazie en prei",
+      "Boerenkool en ui",
+      "Rode kool en appel"
+    ],
+    "juist": "Wortel en ui",
+    "weetje": "Hutspot hoort bij Leidens Ontzet op 3 oktober."
+  },
+  {
+    "id": "eten-en-drinken-006",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat is het hoofdbestanddeel van hummus?",
+    "antwoorden": [
+      "Kikkererwten",
+      "Linzen",
+      "Bruine bonen",
+      "Sesamzaad"
+    ],
+    "juist": "Kikkererwten",
+    "weetje": "Er gaat ook tahin in, en dat is pasta van sesamzaad."
+  },
+  {
+    "id": "eten-en-drinken-007",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke sterkedrank zit traditioneel in een mojito?",
+    "antwoorden": [
+      "Rum",
+      "Wodka",
+      "Gin",
+      "Tequila"
+    ],
+    "juist": "Rum",
+    "weetje": "De mojito komt uit Cuba."
+  },
+  {
+    "id": "eten-en-drinken-008",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk Japans gerecht bestaat uit rijst met vaak rauwe vis?",
+    "antwoorden": [
+      "Sushi",
+      "Ramen",
+      "Tempura",
+      "Curry"
+    ],
+    "juist": "Sushi",
+    "weetje": "Rauwe vis zonder rijst heet sashimi."
+  },
+  {
+    "id": "eten-en-drinken-009",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke groente laat je huilen als je hem snijdt?",
+    "antwoorden": [
+      "De ui",
+      "De prei",
+      "De paprika",
+      "De radijs"
+    ],
+    "juist": "De ui",
+    "weetje": "Bij het snijden komt een gas vrij dat in je ogen prikt."
+  },
+  {
+    "id": "eten-en-drinken-010",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Een appel en een druif vallen in het water. Wat drijft meestal?",
+    "antwoorden": [
+      "De appel",
+      "De druif",
+      "Allebei",
+      "Geen van beide"
+    ],
+    "juist": "De appel",
+    "weetje": "Een appel bestaat voor ongeveer een kwart uit lucht."
+  },
+  {
+    "id": "eten-en-drinken-011",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welke kaas heeft van oudsher een ronde vorm en vaak een rode korst?",
+    "antwoorden": [
+      "Edammer",
+      "Goudse",
+      "Leerdammer",
+      "Brie"
+    ],
+    "juist": "Edammer",
+    "weetje": "Edammers waren vroeger populair op schepen, omdat ze lang goed bleven."
+  },
+  {
+    "id": "eten-en-drinken-012",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Van welk graan wordt couscous meestal gemaakt?",
+    "antwoorden": [
+      "Tarwe",
+      "Rijst",
+      "Maïs",
+      "Gerst"
+    ],
+    "juist": "Tarwe",
+    "weetje": "Couscous bestaat uit kleine korreltjes griesmeel."
+  },
+  {
+    "id": "eten-en-drinken-013",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke specerij is per gram meestal de duurste?",
+    "antwoorden": [
+      "Saffraan",
+      "Vanille",
+      "Kaneel",
+      "Kardemom"
+    ],
+    "juist": "Saffraan",
+    "weetje": "Voor een kilo saffraan zijn ruim honderdduizend bloemen nodig."
+  },
+  {
+    "id": "eten-en-drinken-014",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Uit welke plant wordt van oudsher tequila gemaakt?",
+    "antwoorden": [
+      "Agave",
+      "Cactus",
+      "Suikerriet",
+      "Aloë vera"
+    ],
+    "juist": "Agave",
+    "weetje": "Een agave lijkt op een cactus, maar hoort bij de aspergefamilie."
+  },
+  {
+    "id": "eten-en-drinken-015",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke ronde snack bestel je vaak per schaal bij de borrel?",
+    "antwoorden": [
+      "Bitterballen",
+      "Loempia's",
+      "Kaasstengels",
+      "Frikandellen"
+    ],
+    "juist": "Bitterballen",
+    "weetje": "Bitterballen danken hun naam aan het bittertje dat erbij werd gedronken."
+  },
+  {
+    "id": "eten-en-drinken-016",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Van welke vrucht wordt wijn gemaakt?",
+    "antwoorden": [
+      "De druif",
+      "De appel",
+      "De pruim",
+      "De kers"
+    ],
+    "juist": "De druif",
+    "weetje": "Rode wijn krijgt zijn kleur van de schillen."
+  },
+  {
+    "id": "eten-en-drinken-017",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Wat komt er van nature uit een kokosnoot?",
+    "antwoorden": [
+      "Kokoswater",
+      "Appelsap",
+      "Chocola",
+      "Limonade"
+    ],
+    "juist": "Kokoswater",
+    "weetje": "Kokosmelk maak je van het witte vruchtvlees."
+  },
+  {
+    "id": "eten-en-drinken-018",
+    "categorie": "Eten en drinken",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wat gaat er van oudsher in erwtensoep?",
+    "antwoorden": [
+      "Spliterwten",
+      "Witte bonen",
+      "Kikkererwten",
+      "Linzen"
+    ],
+    "juist": "Spliterwten",
+    "weetje": "Goede snert is zo dik dat de lepel rechtop blijft staan."
+  }
+]

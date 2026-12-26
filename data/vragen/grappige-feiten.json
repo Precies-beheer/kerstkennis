@@ -1,0 +1,290 @@
+[
+  {
+    "id": "grappige-feiten-001",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat gebeurt er als je in de ruimte huilt?",
+    "antwoorden": [
+      "De tranen blijven als bolletje plakken",
+      "Je tranen bevriezen meteen",
+      "De tranen vliegen omhoog weg",
+      "Je kunt niet huilen"
+    ],
+    "juist": "De tranen blijven als bolletje plakken",
+    "weetje": "Zonder zwaartekracht rollen tranen niet over je wangen."
+  },
+  {
+    "id": "grappige-feiten-002",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke kleur hebben de 'zwarte dozen' in vliegtuigen meestal?",
+    "antwoorden": [
+      "Oranje",
+      "Zwart",
+      "Wit",
+      "Blauw"
+    ],
+    "juist": "Oranje",
+    "weetje": "Door de felle kleur zijn ze na een ongeluk makkelijker te vinden."
+  },
+  {
+    "id": "grappige-feiten-003",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk fruit is botanisch gezien een bes?",
+    "antwoorden": [
+      "De banaan",
+      "De aardbei",
+      "De framboos",
+      "De braam"
+    ],
+    "juist": "De banaan",
+    "weetje": "Een aardbei is geen bes, maar een schijnvrucht."
+  },
+  {
+    "id": "grappige-feiten-004",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat is een groep flamingo's in het Engels?",
+    "antwoorden": [
+      "A flamboyance",
+      "A pinkness",
+      "A party",
+      "A balletclass"
+    ],
+    "juist": "A flamboyance",
+    "weetje": "Ze krijgen hun roze kleur door hun voedsel."
+  },
+  {
+    "id": "grappige-feiten-005",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk land heeft meer schapen dan mensen?",
+    "antwoorden": [
+      "Nieuw-Zeeland",
+      "Duitsland",
+      "Italië",
+      "Japan"
+    ],
+    "juist": "Nieuw-Zeeland",
+    "weetje": "Er zijn ongeveer vier tot vijf schapen per inwoner."
+  },
+  {
+    "id": "grappige-feiten-006",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat is het nationale dier van Schotland?",
+    "antwoorden": [
+      "De eenhoorn",
+      "De draak",
+      "De das",
+      "De arend"
+    ],
+    "juist": "De eenhoorn",
+    "weetje": "De eenhoorn staat ook in het Britse koninklijke wapen."
+  },
+  {
+    "id": "grappige-feiten-007",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat gebeurt er met de Eiffeltoren in de zomer?",
+    "antwoorden": [
+      "Hij wordt iets hoger",
+      "Hij verandert van kleur",
+      "Hij gaat scheef hangen",
+      "Hij krimpt een meter"
+    ],
+    "juist": "Hij wordt iets hoger",
+    "weetje": "Het metaal zet uit, waardoor de toren tot zo'n 15 centimeter groeit."
+  },
+  {
+    "id": "grappige-feiten-008",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Waar proeven vlinders mee?",
+    "antwoorden": [
+      "Hun poten",
+      "Hun vleugels",
+      "Hun ogen",
+      "Hun buik"
+    ],
+    "juist": "Hun poten",
+    "weetje": "Zo weten ze of een blad geschikt is voor hun eitjes."
+  },
+  {
+    "id": "grappige-feiten-009",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoe lang duurde de kortste oorlog ooit ongeveer?",
+    "antwoorden": [
+      "Nog geen uur",
+      "Drie dagen",
+      "Een week",
+      "Tien dagen"
+    ],
+    "juist": "Nog geen uur",
+    "weetje": "De oorlog tussen Zanzibar en Groot-Brittannië in 1896 duurde ongeveer 40 minuten."
+  },
+  {
+    "id": "grappige-feiten-010",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat werd in de jaren 1830 in Amerika als medicijn verkocht?",
+    "antwoorden": [
+      "Ketchup",
+      "Mayonaise",
+      "Pindakaas",
+      "Cola met ijs"
+    ],
+    "juist": "Ketchup",
+    "weetje": "Een arts beweerde dat tomaten goed waren tegen maagklachten."
+  },
+  {
+    "id": "grappige-feiten-011",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat kreeg een winnaar op de oude Griekse Olympische Spelen?",
+    "antwoorden": [
+      "Een krans van olijftakken",
+      "Een gouden medaille",
+      "Een paard",
+      "Een zak zout"
+    ],
+    "juist": "Een krans van olijftakken",
+    "weetje": "Gouden medailles kwamen pas in 1904 in gebruik."
+  },
+  {
+    "id": "grappige-feiten-012",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk dier kan niet springen?",
+    "antwoorden": [
+      "De olifant",
+      "De kangoeroe",
+      "De kikker",
+      "De vlo"
+    ],
+    "juist": "De olifant",
+    "weetje": "Een olifant houdt altijd minstens één poot aan de grond."
+  },
+  {
+    "id": "grappige-feiten-013",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Waarmee poetsten de oude Romeinen soms hun tanden?",
+    "antwoorden": [
+      "Urine",
+      "Honing",
+      "Azijn met zand",
+      "Wijn"
+    ],
+    "juist": "Urine",
+    "weetje": "De ammoniak in urine werkt bleekend. Niet thuis proberen."
+  },
+  {
+    "id": "grappige-feiten-014",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoe lang kunnen sommige slakken slapen als het droog is?",
+    "antwoorden": [
+      "Tot drie jaar",
+      "Een nacht",
+      "Een week",
+      "Een maand"
+    ],
+    "juist": "Tot drie jaar",
+    "weetje": "Sommige soorten sluiten hun huisje af en wachten op regen."
+  },
+  {
+    "id": "grappige-feiten-015",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk geluid maakt een giraffe 's nachts volgens onderzoekers?",
+    "antwoorden": [
+      "Zacht brommen",
+      "Loeien",
+      "Fluiten",
+      "Blaffen"
+    ],
+    "juist": "Zacht brommen",
+    "weetje": "Onderzoekers namen het lage gebrom op in dierentuinen."
+  },
+  {
+    "id": "grappige-feiten-016",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Waarvan is de maan volgens een oud grapje gemaakt?",
+    "antwoorden": [
+      "Kaas",
+      "Marsepein",
+      "Pannenkoek",
+      "Suikerspin"
+    ],
+    "juist": "Kaas",
+    "weetje": "De echte maan bestaat vooral uit gesteente."
+  },
+  {
+    "id": "grappige-feiten-017",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welk dier kan rechtop slapen?",
+    "antwoorden": [
+      "Het paard",
+      "De mol",
+      "De goudhamster",
+      "De zeehond"
+    ],
+    "juist": "Het paard",
+    "weetje": "Voor een diepe slaap gaan paarden wel even liggen."
+  },
+  {
+    "id": "grappige-feiten-018",
+    "categorie": "Grappige feiten",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Wat doen koeien met hun eten na het doorslikken?",
+    "antwoorden": [
+      "Ze herkauwen het",
+      "Ze begraven het",
+      "Ze bevriezen het",
+      "Ze delen het met vogels"
+    ],
+    "juist": "Ze herkauwen het",
+    "weetje": "Een koe herkauwt vaak wel zes tot acht uur per dag."
+  }
+]

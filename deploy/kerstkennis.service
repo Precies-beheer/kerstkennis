@@ -1,0 +1,22 @@
+[Unit]
+Description=KerstKennis familiequiz
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=kerstkennis
+WorkingDirectory=/opt/kerstkennis/app
+ExecStart=/opt/kerstkennis/node --max-old-space-size=96 --max-semi-space-size=2 src/server.js
+Restart=always
+RestartSec=2
+# Bij geheugentekort op de server stopt eerst het spel en niet een andere dienst
+OOMScoreAdjust=900
+MemoryMax=220M
+CPUWeight=50
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,274 @@
+[
+  {
+    "id": "sport-en-voetbal-001",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoeveel spelers van één team staan er op een voetbalveld?",
+    "antwoorden": [
+      "11",
+      "10",
+      "12",
+      "9"
+    ],
+    "juist": "11",
+    "weetje": "De keeper telt gewoon mee."
+  },
+  {
+    "id": "sport-en-voetbal-002",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke Nederlandse voetballer droeg vaak nummer 14?",
+    "antwoorden": [
+      "Johan Cruijff",
+      "Marco van Basten",
+      "Ruud Gullit",
+      "Dennis Bergkamp"
+    ],
+    "juist": "Johan Cruijff",
+    "weetje": "Ajax gebruikt rugnummer 14 niet meer, als eerbetoon."
+  },
+  {
+    "id": "sport-en-voetbal-003",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welke kleur heeft de leiderstrui in de Tour de France?",
+    "antwoorden": [
+      "Geel",
+      "Groen",
+      "Roze",
+      "Wit"
+    ],
+    "juist": "Geel",
+    "weetje": "In de Ronde van Italië is de leiderstrui juist roze."
+  },
+  {
+    "id": "sport-en-voetbal-004",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "In welk jaar werd Oranje Europees kampioen bij de mannen?",
+    "antwoorden": [
+      "1988",
+      "1974",
+      "1992",
+      "2000"
+    ],
+    "juist": "1988",
+    "weetje": "In de finale werd de Sovjet-Unie met 2-0 verslagen."
+  },
+  {
+    "id": "sport-en-voetbal-005",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "In welke sport werd Max Verstappen wereldkampioen?",
+    "antwoorden": [
+      "Formule 1",
+      "MotoGP",
+      "Rally",
+      "Superbike"
+    ],
+    "juist": "Formule 1",
+    "weetje": "Zijn eerste wereldtitel won hij in 2021."
+  },
+  {
+    "id": "sport-en-voetbal-006",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke sport beoefende Sven Kramer?",
+    "antwoorden": [
+      "Schaatsen",
+      "Wielrennen",
+      "Roeien",
+      "Zwemmen"
+    ],
+    "juist": "Schaatsen",
+    "weetje": "Hij won drie keer op rij olympisch goud op de 5.000 meter."
+  },
+  {
+    "id": "sport-en-voetbal-007",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Welke Nederlandse atlete won vier keer goud in 1948?",
+    "antwoorden": [
+      "Fanny Blankers-Koen",
+      "Ellen van Langen",
+      "Nelli Cooman",
+      "Ria Stalman"
+    ],
+    "juist": "Fanny Blankers-Koen",
+    "weetje": "Ze kreeg de bijnaam De Vliegende Huisvrouw."
+  },
+  {
+    "id": "sport-en-voetbal-008",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Hoeveel punten is een vrije worp waard bij basketbal?",
+    "antwoorden": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "juist": "1",
+    "weetje": "Een schot van achter de driepuntslijn levert er drie op."
+  },
+  {
+    "id": "sport-en-voetbal-009",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke Nederlandse club heeft het stadion De Kuip?",
+    "antwoorden": [
+      "Feyenoord",
+      "Sparta",
+      "PSV",
+      "FC Utrecht"
+    ],
+    "juist": "Feyenoord",
+    "weetje": "De Kuip werd geopend in 1937."
+  },
+  {
+    "id": "sport-en-voetbal-010",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoe noem je drie doelpunten van één speler in een wedstrijd?",
+    "antwoorden": [
+      "Een hattrick",
+      "Een penalty",
+      "Een triatlon",
+      "Een strafcorner"
+    ],
+    "juist": "Een hattrick",
+    "weetje": "De term komt oorspronkelijk uit het cricket."
+  },
+  {
+    "id": "sport-en-voetbal-011",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "oud",
+    "vraag": "Wie won als enige Nederlander naast Jan Janssen de Tour de France voor mannen?",
+    "antwoorden": [
+      "Joop Zoetemelk",
+      "Gerrie Knetemann",
+      "Hennie Kuiper",
+      "Peter Winnen"
+    ],
+    "juist": "Joop Zoetemelk",
+    "weetje": "Jan Janssen won in 1968, Zoetemelk in 1980."
+  },
+  {
+    "id": "sport-en-voetbal-012",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "volwassen",
+    "vraag": "Welke zwemster heet 'Inky' met bijnaam?",
+    "antwoorden": [
+      "Inge de Bruijn",
+      "Ranomi Kromowidjojo",
+      "Marleen Veldhuis",
+      "Femke Heemskerk"
+    ],
+    "juist": "Inge de Bruijn",
+    "weetje": "Ze won in 2000 drie gouden medailles in Sydney."
+  },
+  {
+    "id": "sport-en-voetbal-013",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "moeilijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Hoe lang is een marathon ongeveer?",
+    "antwoorden": [
+      "42,2 kilometer",
+      "40 kilometer",
+      "45,5 kilometer",
+      "38,7 kilometer"
+    ],
+    "juist": "42,2 kilometer",
+    "weetje": "De officiële afstand is 42,195 kilometer."
+  },
+  {
+    "id": "sport-en-voetbal-014",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "gemiddeld",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Welk land won de meeste WK's voetbal bij de mannen?",
+    "antwoorden": [
+      "Brazilië",
+      "Duitsland",
+      "Italië",
+      "Argentinië"
+    ],
+    "juist": "Brazilië",
+    "weetje": "Brazilië won er vijf: in 1958, 1962, 1970, 1994 en 2002."
+  },
+  {
+    "id": "sport-en-voetbal-015",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Met welke sport gooi je drie pijlen op een bord?",
+    "antwoorden": [
+      "Darten",
+      "Boogschieten",
+      "Bowlen",
+      "Curling"
+    ],
+    "juist": "Darten",
+    "weetje": "De hoogste score met drie pijlen is 180."
+  },
+  {
+    "id": "sport-en-voetbal-016",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "iedereen",
+    "vraag": "Welke kleur kaart krijgt een voetballer die het veld af moet?",
+    "antwoorden": [
+      "Rood",
+      "Geel",
+      "Blauw",
+      "Wit"
+    ],
+    "juist": "Rood",
+    "weetje": "Gele en rode kaarten werden voor het eerst gebruikt op het WK van 1970."
+  },
+  {
+    "id": "sport-en-voetbal-017",
+    "categorie": "Sport en voetbal",
+    "moeilijkheid": "makkelijk",
+    "type": "meerkeuze",
+    "doelgroep": "jong",
+    "vraag": "Bij welke sport smash je over een net met een shuttle?",
+    "antwoorden": [
+      "Badminton",
+      "Tennis",
+      "Volleybal",
+      "Tafeltennis"
+    ],
+    "juist": "Badminton",
+    "weetje": "Een geslagen shuttle kan harder gaan dan 400 kilometer per uur."
+  }
+]
